@@ -2,16 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/432207",
-    "https://t.me/mehrnews/432208",
-    "https://t.me/irna_1313/474378",
-    "https://t.me/irna_1313/474380",
-    "https://t.me/irna_1313/474381",
-    "https://t.me/mehrnews/432209",
-    "https://t.me/tehranpress1/132752",
-    "https://t.me/isna94/413654",
-    "https://t.me/irna_1313/474382",
-    "https://t.me/mehrnews/432210",
     "https://t.me/mehrnews/432211",
     "https://t.me/isna94/413656",
     "https://t.me/irna_1313/474383",
@@ -5001,37 +4991,19 @@
     "https://t.me/isna94/415694",
     "https://t.me/tehranpress1/133441",
     "https://t.me/irna_1313/479091",
-    "https://t.me/mehrnews/436061"
+    "https://t.me/mehrnews/436061",
+    "https://t.me/irna_1313/479092",
+    "https://t.me/isna94/415696",
+    "https://t.me/irna_1313/479093",
+    "https://t.me/irna_1313/479094",
+    "https://t.me/isna94/415697",
+    "https://t.me/irna_1313/479095",
+    "https://t.me/mehrnews/436062",
+    "https://t.me/irna_1313/479096",
+    "https://t.me/irna_1313/479097",
+    "https://t.me/isna94/415698"
   ],
   "queue": [
-    {
-      "url": "https://shahr.ir/news/88738/%D8%AF%D9%88-%D9%82%D9%84%D9%85-%DA%A9%D8%A7%D9%84%D8%A7-%D8%A8%D9%87-%D8%A7%D9%82%D9%84%D8%A7%D9%85-%D8%B7%D8%B1%D8%AD-%D8%AA%D9%88%D8%B1%D9%85-%D8%B5%D9%81%D8%B1-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D8%B4%D8%AF",
-      "source_post_id": "%D8%AF%D9%88-%D9%82%D9%84%D9%85-%DA%A9%D8%A7%D9%84%D8%A7-%D8%A8%D9%87-%D8%A7%D9%82%D9%84%D8%A7%D9%85-%D8%B7%D8%B1%D8%AD-%D8%AA%D9%88%D8%B1%D9%85-%D8%B5%D9%81%D8%B1-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D8%B4%D8%AF",
-      "title": "دو قلم کالا به اقلام طرح «تورم صفر» اضافه شد",
-      "excerpt": "مدیرعامل سازمان میادین میوه و تره‌بار شهرداری تهران از افزایش دو قلم کالا به اقلام اساسی کالاهای مصرفی طرح «تورم صفر» خبر داد.",
-      "paragraphs": [
-        "مدیرعامل سازمان میادین میوه و تره‌بار شهرداری تهران از افزایش دو قلم کالا به اقلام اساسی کالاهای مصرفی طرح «تورم صفر» خبر داد."
-      ],
-      "published_at": "2026-11-22T12:27:49+00:00",
-      "media": null,
-      "source": "شهر",
-      "source_handle": "web_shahr",
-      "id": "dd5fd86ddb5c99ee",
-      "media_repost_allowed": false,
-      "source_hashtag": "شهر",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-11-22T14:51:15.492074+00:00",
-      "other_sources": [
-        {
-          "name": "تهران‌پرس",
-          "url": "https://t.me/tehranpress1/133159"
-        }
-      ],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://t.me/tehranpress1/133158",
       "source_post_id": "133158",
@@ -13621,16 +13593,42 @@
       "status": "ready",
       "detected_at": "2026-11-28T21:27:41.800098+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/479095",
+      "source_post_id": "479095",
+      "title": "طوفان اینتر در جوزپه مه‌آتزا؛ جنوا قربانی قدرت‌نمایی نراتزوری شد",
+      "excerpt": "طوفان اینتر در جوزپه مه‌آتزا؛ جنوا قربانی قدرت‌نمایی نراتزوری شد تیم فوتبال اینترمیلان در هفته سیزدهم سری آ ایتالیا موفق شد در خانه به پیروزی برسد.",
+      "paragraphs": [
+        "طوفان اینتر در جوزپه مه‌آتزا؛ جنوا قربانی قدرت‌نمایی نراتزوری شد",
+        "تیم فوتبال اینترمیلان در هفته سیزدهم سری آ ایتالیا موفق شد در خانه به پیروزی برسد."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/J025foBHjexeGMt8RnIkb2eYDU3wQOPThppgTXWLBQiVQT6HArHluRK2XFNnNsZcudoqP4BBxM0M5qYg-F3cgZ3Z3yrxa70HR4ayQIX_bY6esci5kR1F2gSi03lMPHmguZT174b4iCOgs08r7wOTn1fcbQwizQtO-MqP2FgZsxECRl7B7CFI3-cBWMtpUq72cX4sBIjpvU6hvJqIkTfA_VEL4WwsAV0anCB49SyOYz0GxXFnOfLCUeC8pfA1gt25mUuL1-a12Vybvj5A7vxk-qhbAS119XBqF9q3AS1_fYEouNg7iyx9Sv4Gm9mHvYUI3CXLQLsWlDOWoPBEkJiNLQ.jpg"
+      },
+      "published_at": "2026-11-28T22:23:46+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "7773fc1c0c010c1f",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-11-28T22:47:08.879197+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-11-28T21:54:47.663571+00:00",
+  "saved_at": "2026-11-28T22:48:16.275246+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-11-28T21:53:45.072866+00:00",
-    "tehran_tel": "2026-11-28T21:53:45.072866+00:00",
-    "irna_1313": "2026-11-28T21:53:45.072866+00:00",
-    "isna94": "2026-11-28T21:53:45.072866+00:00",
-    "mehrnews": "2026-11-28T21:53:45.072866+00:00",
-    "web_shahr": "2026-11-28T21:27:41.800098+00:00",
-    "web_mehr_tehran": "2026-11-28T21:27:41.800098+00:00"
+    "tehranpress1": "2026-11-28T22:47:08.879197+00:00",
+    "tehran_tel": "2026-11-28T22:47:08.879197+00:00",
+    "irna_1313": "2026-11-28T22:47:08.879197+00:00",
+    "isna94": "2026-11-28T22:47:08.879197+00:00",
+    "mehrnews": "2026-11-28T22:47:08.879197+00:00",
+    "web_shahr": "2026-11-28T22:47:08.879197+00:00",
+    "web_mehr_tehran": "2026-11-28T22:47:08.879197+00:00"
   }
 }
