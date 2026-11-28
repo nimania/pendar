@@ -13368,9 +13368,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-28T20:20:33.159774+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-28T22:48:18.955641+00:00"
     },
     {
       "url": "https://t.me/irna_1313/479068",
@@ -13398,9 +13399,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-28T20:20:33.159774+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-28T22:48:18.955641+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/133439",
@@ -13621,7 +13623,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-11-28T22:48:16.275246+00:00",
+  "saved_at": "2026-11-28T22:48:18.955665+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-11-28T22:47:08.879197+00:00",
     "tehran_tel": "2026-11-28T22:47:08.879197+00:00",
