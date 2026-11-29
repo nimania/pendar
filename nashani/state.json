@@ -12072,9 +12072,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/kermane_no/59969",
@@ -12129,9 +12130,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59970",
@@ -12277,9 +12279,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59974",
@@ -12392,14 +12395,15 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
       "other_sources": [
         {
           "name": "آخرین خبر کرمان",
           "url": "https://t.me/Kerman_akhbar/66712"
         }
-      ]
+      ],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59978",
@@ -12421,9 +12425,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10858",
@@ -12474,9 +12479,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141475",
@@ -12526,9 +12532,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141479",
@@ -12553,9 +12560,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59980",
@@ -12577,9 +12585,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T13:23:15.735139+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10860",
@@ -12716,7 +12725,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-11-29T13:23:13.743153+00:00",
+  "saved_at": "2026-11-29T13:23:15.735159+00:00",
   "source_last_checked": {
     "kermane_no": "2026-11-29T13:23:03.598706+00:00",
     "fardaayekerman": "2026-11-29T13:23:03.598706+00:00",
