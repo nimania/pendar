@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:34:01.331123+00:00",
+  "generated_at": "2026-11-29T15:36:17.326678+00:00",
   "channels": [
     {
       "id": "stream-filmnet",
@@ -704,6 +704,22 @@
       "group": "series",
       "confidence": "aggregated",
       "logo": "https://image.tmdb.org/t/p/w185/cIMyE9cw1W4kMFGxmC17HKTnVz9.png"
+    },
+    {
+      "id": "tmdb-network-44",
+      "name_fa": "Disney XD",
+      "platform_type": "world_stream",
+      "group": "series",
+      "confidence": "aggregated",
+      "logo": "https://image.tmdb.org/t/p/w185/nKM9EnV7jTpt3MKRbhBusJ03lAY.png"
+    },
+    {
+      "id": "tmdb-network-54",
+      "name_fa": "Disney Channel",
+      "platform_type": "world_stream",
+      "group": "series",
+      "confidence": "aggregated",
+      "logo": "https://image.tmdb.org/t/p/w185/9AxUB1RdRnm0r5ki8Thb69Jo9Ma.png"
     }
   ],
   "programmes": [
@@ -1348,16 +1364,6 @@
       "desc_fa": "قسمت 7 از فصل 28؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
-      "channel_id": "tmdb-network-103",
-      "title_fa": "ドラえもん",
-      "start": "2026-11-28T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/65733",
-      "icon": "https://image.tmdb.org/t/p/w500/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1551 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
       "channel_id": "tmdb-network-6",
       "title_fa": "قانون و نظم",
       "start": "2026-12-03T00:00:00+03:30",
@@ -1496,6 +1502,36 @@
       "icon": "https://image.tmdb.org/t/p/w500/dhEN7hDJ3TR86JK36VyySEoPFok.jpg",
       "quality_score": 85,
       "desc_fa": "قسمت 254 از فصل 8؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-44",
+      "title_fa": "Phineas and Ferb",
+      "start": "2026-12-01T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/1877",
+      "icon": "https://image.tmdb.org/t/p/w500/brFYiivvyJMMif5rifaFedx3SaL.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 3 از فصل 6؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-54",
+      "title_fa": "Phineas and Ferb",
+      "start": "2026-12-01T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/1877",
+      "icon": "https://image.tmdb.org/t/p/w500/brFYiivvyJMMif5rifaFedx3SaL.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 3 از فصل 6؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "کلی‌فیس",
+      "start": "2026-12-08T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/1400940",
+      "icon": "https://image.tmdb.org/t/p/w500/uYK9NCGbpy1BTdZ5Ga9N6xhQIYV.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     }
   ]
 }
