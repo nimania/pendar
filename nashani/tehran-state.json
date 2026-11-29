@@ -13634,13 +13634,16 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-11-29T03:17:46.560917+00:00",
       "other_sources": [],
-      "reserved_at": "2026-11-29T03:18:46.257058+00:00"
+      "reserved_at": "2026-11-29T03:18:46.257058+00:00",
+      "delivery_kind": "photo",
+      "telegram_message_id": 558,
+      "sent_at": "2026-11-29T03:18:50.186484+00:00"
     }
   ],
-  "saved_at": "2026-11-29T03:18:46.257076+00:00",
+  "saved_at": "2026-11-29T03:18:50.186503+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-11-29T03:17:46.560917+00:00",
     "tehran_tel": "2026-11-29T03:17:46.560917+00:00",
