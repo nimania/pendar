@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T00:31:45+00:00",
+  "updated_at": "2026-11-29T22:38:52+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-105cfaf0eb687be67c",
+      "date": "2026-11-27",
+      "country": "other",
+      "region": "westpac",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "انتشار گزارش تحولات دریایی غرب اقیانوس آرام",
+      "original_title": "USNI News Western Pacific Pulse: Nov. 27, 2026",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026"
+    },
     {
       "id": "usni-163bb7186fdac14a2f",
       "date": "2026-11-24",
