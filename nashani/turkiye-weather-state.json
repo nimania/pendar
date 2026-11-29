@@ -216,7 +216,8 @@
       "at": "2026-11-29T00:13:32.518550+03:00"
     },
     "2026-11-30-morning": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 79,
       "at": "2026-11-30T00:25:52.850065+03:00"
     }
   }
