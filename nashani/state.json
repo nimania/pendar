@@ -11633,9 +11633,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/kerman_news/141473",
@@ -11723,9 +11724,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/kermane_no/59979",
@@ -11900,9 +11902,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/Kerman_akhbar/66715",
@@ -11925,9 +11928,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T12:38:08.975616+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/kerman_news/141485",
@@ -11948,14 +11952,15 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T13:23:03.598706+00:00",
       "other_sources": [
         {
           "name": "آخرین خبر کرمان",
           "url": "https://t.me/Kerman_akhbar/66716"
         }
-      ]
+      ],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/kermane_no/59981",
@@ -11983,9 +11988,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-11-29T13:23:03.598706+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/kerman_news/141486",
@@ -12008,14 +12014,15 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T13:23:03.598706+00:00",
       "other_sources": [
         {
           "name": "آخرین خبر کرمان",
           "url": "https://t.me/Kerman_akhbar/66719"
         }
-      ]
+      ],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/irna_kerman/30512",
@@ -12040,14 +12047,15 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
       "other_sources": [
         {
           "name": "آخرین خبر کرمان",
           "url": "https://t.me/Kerman_akhbar/66721"
         }
-      ]
+      ],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141489",
@@ -12068,9 +12076,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10861",
@@ -12097,9 +12106,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141490",
@@ -12122,9 +12132,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141491",
@@ -12181,9 +12192,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141492",
@@ -12229,9 +12241,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59983",
@@ -12256,9 +12269,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T18:05:51.667390+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T18:06:09.473183+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59984",
@@ -12771,7 +12785,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-11-29T18:06:07.272683+00:00",
+  "saved_at": "2026-11-29T18:06:09.473203+00:00",
   "source_last_checked": {
     "kermane_no": "2026-11-29T18:05:51.667390+00:00",
     "fardaayekerman": "2026-11-29T18:05:51.667390+00:00",
