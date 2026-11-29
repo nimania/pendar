@@ -11778,9 +11778,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141454",
@@ -11801,9 +11802,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141455",
@@ -11825,9 +11827,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/fardaayekerman/35119",
@@ -11857,9 +11860,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10851",
@@ -11980,9 +11984,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141457",
@@ -12056,9 +12061,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10854",
@@ -12111,9 +12117,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141462",
@@ -12136,9 +12143,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-11-29T09:23:11.956523+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-11-29T09:23:24.196084+00:00"
     },
     {
       "url": "https://t.me/kermane_no/59964",
@@ -12676,7 +12684,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-11-29T09:23:22.189470+00:00",
+  "saved_at": "2026-11-29T09:23:24.196108+00:00",
   "source_last_checked": {
     "kermane_no": "2026-11-29T09:23:11.956523+00:00",
     "fardaayekerman": "2026-11-29T09:23:11.956523+00:00",
