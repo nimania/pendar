@@ -2,11 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/irna_1313/474386",
-    "https://t.me/isna94/413658",
-    "https://t.me/tehranpress1/132754",
-    "https://t.me/mehrnews/432213",
-    "https://t.me/isna94/413659",
     "https://t.me/irna_1313/474387",
     "https://t.me/mehrnews/432214",
     "https://t.me/mehrnews/432215",
@@ -5001,41 +4996,14 @@
     "https://t.me/irna_1313/479101",
     "https://t.me/mehrnews/436064",
     "https://t.me/irna_1313/479102",
-    "https://t.me/irna_1313/479103"
+    "https://t.me/irna_1313/479103",
+    "https://t.me/irna_1313/479104",
+    "https://t.me/mehrnews/436065",
+    "https://t.me/irna_1313/479113",
+    "https://t.me/mehrnews/436066",
+    "https://t.me/irna_1313/479114"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/133160",
-      "source_post_id": "133160",
-      "title": "پزشکیان در نشست هم‌اندیشی با وعاظ و روحانیون",
-      "excerpt": "پزشکیان در نشست هم‌اندیشی با وعاظ و روحانیون روحانیون در تبیین شرایط کشور و تقویت همدلی، همراهی و همکاری مردم نقش مهمی دارند/ مساجد باید دوباره به کانون فعالیت‌های اجتماعی و محله‌محور تبدیل شوند رئیس‌جمهور با تأکید بر جایگاه روحانیون در تقویت انسجام اجتماعی و همراهی مردم با برنامه‌های اصلاحی، خواستار بهره‌گیری از ظرفیت مساجد و محلات برای بهبود شرایط معیشتی، مدیریت مصرف انرژی و حل مسائل اجتماعی شد و بر تشکیل کارگروهی مشورتی متشکل از وعاظ و روحانیون برای همکاری با دولت تأکید کرد. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "پزشکیان در نشست هم‌اندیشی با وعاظ و روحانیون",
-        "روحانیون در تبیین شرایط کشور و تقویت همدلی، همراهی و همکاری مردم نقش مهمی دارند/ مساجد باید دوباره به کانون فعالیت‌های اجتماعی و محله‌محور تبدیل شوند",
-        "رئیس‌جمهور با تأکید بر جایگاه روحانیون در تقویت انسجام اجتماعی و همراهی مردم با برنامه‌های اصلاحی، خواستار بهره‌گیری از ظرفیت مساجد و محلات برای بهبود شرایط معیشتی، مدیریت مصرف انرژی و حل مسائل اجتماعی شد و بر تشکیل کارگروهی مشورتی متشکل از وعاظ و روحانیون برای همکاری با دولت تأکید کرد.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/RhQMqY78UMaD5J6pGtw5Ob4gME4Hhgg_vgTy_GsCuD1omuxE3kTwQ9KqdImqquUkvX3tiCDB43AsnsykgZ-4s8fN4ivYGXpLxx-WydoHr8SDifnpgdCMbW2SQJunEeVD3ZlmFJvPU6E67E53520w3g5siz08mAEqPpqBAml--ybDiFjNov3xDE600uqTN5MQvWmua9z226eZBJbD9uN_4HgQvsKOBukMCOIcq31DM8VUOMK06gg9g3adijkICa9ABsn4zdmy78mfELgZj1-oGE_oIiIDQZk7q74mrmOpXbSHjqHAkHk0gby_MTac-syZ0EQwVEvVUx-X-nuauebzWg.jpg"
-      },
-      "published_at": "2026-11-22T13:10:24+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "20cedf72baa640bc",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-11-22T14:51:15.492074+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-11-22T18:05:03.358198+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 426,
-      "sent_at": "2026-11-22T18:05:06.331993+00:00"
-    },
     {
       "url": "https://t.me/isna94/414671",
       "source_post_id": "414671",
@@ -13642,16 +13610,43 @@
       "status": "review",
       "detected_at": "2026-11-29T01:27:24.012657+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/479113",
+      "source_post_id": "479113",
+      "title": "محدودیت تردد در بزرگراه یادگار امام به سمت خیابان کچویی/ اعلام مسیر جایگزین",
+      "excerpt": "محدودیت تردد در بزرگراه یادگار امام به سمت خیابان کچویی/ اعلام مسیر جایگزین پلیس راهور تهران اعلام کرد به‌دلیل عملیات عمرانی، تردد از مسیر جنوب به شمال بزرگراه یادگار امام (ره) به سمت خیابان کچویی ممنوع است. مسیر جایگزین از خیابان سئول، مسیر شهید چمران و دورگرد نمایشگاه می‌گذرد. رانندگان پس از دورگرد، در مسیر شرق به غرب وارد خیابان کچویی شوند.",
+      "paragraphs": [
+        "محدودیت تردد در بزرگراه یادگار امام به سمت خیابان کچویی/ اعلام مسیر جایگزین",
+        "پلیس راهور تهران اعلام کرد به‌دلیل عملیات عمرانی، تردد از مسیر جنوب به شمال بزرگراه یادگار امام (ره) به سمت خیابان کچویی ممنوع است.",
+        "مسیر جایگزین از خیابان سئول، مسیر شهید چمران و دورگرد نمایشگاه می‌گذرد. رانندگان پس از دورگرد، در مسیر شرق به غرب وارد خیابان کچویی شوند."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/P5SsT9tf7_wXLCy72yo4F7xPdaqQzGhS-kY4-vXUDID2jtgbW5Ef0xA7CvPOmgNK6UtyQMcEinfeTUL9W8BWD_oLHvK-hZNEjsGTbxR0l-Tt2dG1ltEpjNtr0EKVFj56mX4alNo0xmFrWoXBYOZ5Vpi707ymiKKBO41_AeZKWA8Bi6uW9GuaN7Qjopdsk-0IvIRN6T58Qt1ziSRkYEEyJkqWKvcgn4BegiOUzG8FF1giSexVHN7-T5WpvbzxqgYyD4n0s0QS8lHYxSRp_Z4_EXj3c8bp5yf7HfgwRQCC8EIg06G66n8gjexKwopaIMumGNaFHRUkPyjBx0R_-ZC5hQ.jpg"
+      },
+      "published_at": "2026-11-29T02:47:54+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "a24c1f3a7756e21b",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-11-29T03:17:46.560917+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-11-29T02:13:38.924584+00:00",
+  "saved_at": "2026-11-29T03:18:43.870409+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-11-29T02:12:34.666547+00:00",
-    "tehran_tel": "2026-11-29T02:12:34.666547+00:00",
-    "irna_1313": "2026-11-29T02:12:34.666547+00:00",
-    "isna94": "2026-11-29T02:12:34.666547+00:00",
-    "mehrnews": "2026-11-29T02:12:34.666547+00:00",
-    "web_shahr": "2026-11-29T02:12:34.666547+00:00",
-    "web_mehr_tehran": "2026-11-29T02:12:34.666547+00:00"
+    "tehranpress1": "2026-11-29T03:17:46.560917+00:00",
+    "tehran_tel": "2026-11-29T03:17:46.560917+00:00",
+    "irna_1313": "2026-11-29T03:17:46.560917+00:00",
+    "isna94": "2026-11-29T03:17:46.560917+00:00",
+    "mehrnews": "2026-11-29T03:17:46.560917+00:00",
+    "web_shahr": "2026-11-29T03:17:46.560917+00:00",
+    "web_mehr_tehran": "2026-11-29T03:17:46.560917+00:00"
   }
 }
