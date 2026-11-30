@@ -390,7 +390,8 @@
       "at": "2026-11-30T16:29:03.383808+03:30"
     },
     "2026-11-30-afternoon-تهران": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 581,
       "at": "2026-11-30T16:29:03.383808+03:30"
     }
   }
