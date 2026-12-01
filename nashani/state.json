@@ -12201,9 +12201,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-01T05:08:39.709166+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/fardaayekerman/35135",
@@ -12234,9 +12235,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/fardaayekerman/35136",
@@ -12266,9 +12268,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/fardaayekerman/35137",
@@ -12348,9 +12351,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60032",
@@ -12375,9 +12379,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141588",
@@ -12434,9 +12439,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60034",
@@ -12461,9 +12467,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141590",
@@ -12486,9 +12493,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/Kerman_akhbar/66767",
@@ -12593,14 +12601,15 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-01T10:10:42.933404+00:00",
       "other_sources": [
         {
           "name": "آخرین خبر کرمان",
           "url": "https://t.me/Kerman_akhbar/66779"
         }
-      ]
+      ],
+      "reserved_at": "2026-12-01T10:10:56.102952+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141592",
@@ -13123,7 +13132,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-01T10:10:53.422502+00:00",
+  "saved_at": "2026-12-01T10:10:56.103006+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-01T10:10:42.933404+00:00",
     "fardaayekerman": "2026-12-01T10:10:42.933404+00:00",
