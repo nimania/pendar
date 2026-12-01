@@ -31,6 +31,9 @@
     "26.11.2026": {
       "status": "published",
       "message_id": 72
+    },
+    "30.11.2026": {
+      "status": "sending_uncertain"
     }
   },
   "last": {
