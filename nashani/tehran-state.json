@@ -13085,10 +13085,9 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "ready",
       "detected_at": "2026-12-01T09:59:23.184604+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-01T12:17:57.831279+00:00"
+      "other_sources": []
     },
     {
       "url": "https://t.me/isna94/416084",
@@ -13542,7 +13541,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-01T12:17:57.831295+00:00",
+  "saved_at": "2026-12-01T12:17:59.894148+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-01T12:16:48.889023+00:00",
     "tehran_tel": "2026-12-01T12:16:48.889023+00:00",
