@@ -4101,36 +4101,11 @@
     "https://t.me/kerman_gov/10881",
     "https://t.me/kermane_no/60026",
     "https://t.me/qh_qv/1347",
-    "https://t.me/qh_qv/1348"
+    "https://t.me/qh_qv/1348",
+    "https://t.me/qh_qv/1349",
+    "https://t.me/irna_kerman/30524"
   ],
   "queue": [
-    {
-      "url": "https://t.me/kerman_news/141282",
-      "source_post_id": "141282",
-      "title": "مرگ کودک ١٠ ساله در کوه‌های صاحب‌الزمان کرمان مدیرعامل جمعیت هلال‌احمر استان کرمان",
-      "excerpt": "مرگ کودک ١٠ ساله در کوه‌های صاحب‌الزمان کرمان مدیرعامل جمعیت هلال‌احمر استان کرمان پیکر کودک ۱۰ ساله‌ای که عصر چهارشنبه چهارم آذر در ارتفاعات شیوشگان کرمان مفقود شده بود، پس از سه ساعت جست‌وجو پیدا شد. پس از دریافت گزارش مردمی، سه تیم امداد و نجات…",
-      "paragraphs": [
-        "مرگ کودک ١٠ ساله در کوه‌های صاحب‌الزمان کرمان مدیرعامل جمعیت هلال‌احمر استان کرمان",
-        "پیکر کودک ۱۰ ساله‌ای که عصر چهارشنبه چهارم آذر در ارتفاعات شیوشگان کرمان مفقود شده بود، پس از سه ساعت جست‌وجو پیدا شد.",
-        "پس از دریافت گزارش مردمی، سه تیم امداد و نجات…"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/2bc4298e36.mp4?token=nriQJ3vpmZmm7Zf_GvkvKN_ARMXLB0zMqsN_RRa2ewN7QQSXykPmHMvjiqe_ZdC4B1rN29aOF9o6YPaVZoG_ar7kkOY1aHH9IK9Cthh-i1R5PTd2-KuMTGprneNRiYMe0qm-a6UDPsjcZbT57gZ3_a1dXdDzJEhKYWH_muT21xahfu3Hw6Q1TlUFrDuOUcQNKts3Pr7esEf-4q0wl_B3sh8E0qI14a7srLQ8v088bXzmrUAMeBaZrF6ZwsHvw-2FALMAjhrnEOi43HTjm1vVxismPSnsaeJAesrz2MzV8GbUjxqL3S313CkA3TroMUYhaKcwN1AqHhCTfh0nTxpTMY5t5NXWiuj_orEOSk3nXaTNxk4l5MWcnrA6IbpomTNoI0_fx6AngYgrwPOqFmNTgprXpeTNFreyTWgAB3U1Pr_NA-vL_fuq6yeIsWnseDndQdODrndngPEGpo0-1of_w8e8W-fiZDgwOSz4-DeJ-WbgKR8sAfxdTC0QmWPDJx7NNd_jEiTebV4vnotO1_rTofyt9PtlIIxBjJfzDmwO-2IEnga9K5mlvg3swCTValnuOY8ViHpnSm0Q7MHECtKfUVDmKv5ppOEj--OGgPPuxPjI6rNsG3sgVRwMEbj5IZpkHR-9rHnPp1IZjlDcvc3wJaay2kRqhmsMpPxje4P_rPw"
-      },
-      "published_at": "2026-11-26T10:12:36+00:00",
-      "source": "اخبار کرمان",
-      "source_handle": "kerman_news",
-      "id": "5c98a5e97f3e0cff",
-      "media_repost_allowed": true,
-      "source_hashtag": "اخبار_کرمان",
-      "risk": "sensitive",
-      "city_confidence": "high",
-      "geography": "kerman",
-      "status": "review",
-      "detected_at": "2026-11-26T11:25:48.404569+00:00",
-      "other_sources": []
-    },
     {
       "url": "https://t.me/irna_kerman/30491",
       "source_post_id": "30491",
@@ -13042,17 +13017,44 @@
       "delivery_kind": "photo",
       "telegram_message_id": 1203,
       "sent_at": "2026-11-30T21:33:53.251776+00:00"
+    },
+    {
+      "url": "https://t.me/irna_kerman/30524",
+      "source_post_id": "30524",
+      "title": "سرمربی گل‌گهر: پیشرفت تیم مشهود است",
+      "excerpt": "سرمربی گل‌گهر: پیشرفت تیم مشهود است سرمربی تیم فوتبال گل‌گهر سیرجان ضمن دفاع از عملکرد شاگردانش گفت: پیشرفت این تیم مشهود است و ما در خلق موقعیت‌های گلزنی پیشرفت کردیم اما در ضربات پایانی و برخی اتفاقات خارج از اختیار کادر فنی، امتیاز از دست می‌دهیم. irna_kerman",
+      "paragraphs": [
+        "سرمربی گل‌گهر: پیشرفت تیم مشهود است",
+        "سرمربی تیم فوتبال گل‌گهر سیرجان ضمن دفاع از عملکرد شاگردانش گفت: پیشرفت این تیم مشهود است و ما در خلق موقعیت‌های گلزنی پیشرفت کردیم اما در ضربات پایانی و برخی اتفاقات خارج از اختیار کادر فنی، امتیاز از دست می‌دهیم.",
+        "irna_kerman"
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/Bvgda6bswgtRKzezts2WILd06pmOqUQkIFLHetbLawGHNN2wcWbTYpilLqtwfMVcflrhgiZ2-FY7W01mWEini2ZVKbopUjTVpZEpsBBpC32BTbjfJDdT-8rjPH9ZCH0UnuPYFJF8S1fNqXJXNg-iL6v_z_tghxd7YWf3Y6JfLBdMd23A_jZUO6yku5-KXNkZQZgelbb74zqz3YLPIwYs5nhuTXiB0Sy_fZBgP1xsSJJdHDA82wCVaYw5tdVQ7Ahrl5QEKT4HCxzwvJD7OA-3YxFxcJSouSjvsReohV6HFlUGIzjEPb8yNdSth2QmTaSoCANAOuFB-Oz7WJ2hgRqzAQ.jpg"
+      },
+      "published_at": "2026-12-01T03:52:18+00:00",
+      "source": "ایرنا کرمان",
+      "source_handle": "irna_kerman",
+      "id": "14cff16e00b98db4",
+      "media_repost_allowed": false,
+      "source_hashtag": "",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "kerman",
+      "status": "ready",
+      "detected_at": "2026-12-01T04:15:11.362740+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-11-30T21:33:53.251793+00:00",
+  "saved_at": "2026-12-01T04:15:19.578441+00:00",
   "source_last_checked": {
-    "kermane_no": "2026-11-30T21:33:29.769040+00:00",
-    "fardaayekerman": "2026-11-30T21:33:29.769040+00:00",
-    "irna_kerman": "2026-11-30T21:33:29.769040+00:00",
-    "kerman_gov": "2026-11-30T21:33:29.769040+00:00",
-    "kerman_akhbar": "2026-11-30T21:33:29.769040+00:00",
-    "kerman_news": "2026-11-30T21:33:29.769040+00:00",
-    "kerman_rasaneh": "2026-11-30T21:33:29.769040+00:00",
-    "qh_qv": "2026-11-30T21:33:29.769040+00:00"
+    "kermane_no": "2026-12-01T04:15:11.362740+00:00",
+    "fardaayekerman": "2026-12-01T04:15:11.362740+00:00",
+    "irna_kerman": "2026-12-01T04:15:11.362740+00:00",
+    "kerman_gov": "2026-12-01T04:15:11.362740+00:00",
+    "kerman_akhbar": "2026-12-01T04:15:11.362740+00:00",
+    "kerman_news": "2026-12-01T04:15:11.362740+00:00",
+    "kerman_rasaneh": "2026-12-01T04:15:11.362740+00:00",
+    "qh_qv": "2026-12-01T04:15:11.362740+00:00"
   }
 }
