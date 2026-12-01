@@ -33,15 +33,16 @@
       "message_id": 72
     },
     "30.11.2026": {
-      "status": "sending_uncertain"
+      "status": "published",
+      "message_id": 81
     }
   },
   "last": {
-    "day": "27.11.2026",
+    "day": "30.11.2026",
     "mid": {
-      "USD": "50.64995",
-      "EUR": "55.5558",
-      "GBP": "66.48275"
+      "USD": "50.7652",
+      "EUR": "55.38445",
+      "GBP": "66.3518"
     }
   }
 }
