@@ -13244,9 +13244,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-01T23:12:51.426830+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://www.mehrnews.com/news/7029756/%D9%86%D9%82%D8%B4%D9%87-%D8%B1%D8%A7%D9%87-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B4%D9%85%DB%8C%D8%B1%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF-%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%B5%D9%88%D8%B1%D8%AA-%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D8%A8%D8%A7%D9%82%DB%8C-%D9%86%D9%85%D8%A7%D9%86%D8%AF",
@@ -13266,9 +13267,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-02T00:25:05.723571+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://shahr.ir/news/89185/%D8%AA%D9%88%D8%AC%D9%87-%D8%A8%D9%87-%D8%AA%D8%B1%D9%88%DB%8C%D8%AC-%D8%B3%D8%A8%DA%A9-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%B3%D8%A7%D9%84%D9%85-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C",
@@ -13288,9 +13290,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-02T07:51:59.461984+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-02T07:53:05.622247+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/133544",
@@ -13314,9 +13317,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-02T07:51:59.461984+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-02T07:53:05.622247+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/133545",
@@ -13530,7 +13534,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-02T07:53:02.903163+00:00",
+  "saved_at": "2026-12-02T07:53:05.622269+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-02T07:51:59.461984+00:00",
     "tehran_tel": "2026-12-02T07:51:59.461984+00:00",
