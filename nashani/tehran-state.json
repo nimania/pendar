@@ -2,15 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/irna_1313/475192",
-    "https://t.me/mehrnews/432959",
-    "https://t.me/irna_1313/475193",
-    "https://t.me/mehrnews/432960",
-    "https://t.me/mehrnews/432961",
-    "https://t.me/mehrnews/432962",
-    "https://t.me/irna_1313/475194",
-    "https://t.me/irna_1313/475195",
-    "https://t.me/mehrnews/432963",
     "https://t.me/mehrnews/432964",
     "https://t.me/mehrnews/432965",
     "https://t.me/irna_1313/475196",
@@ -5001,34 +4992,18 @@
     "https://t.me/irna_1313/480286",
     "https://t.me/irna_1313/480287",
     "https://t.me/irna_1313/480288",
-    "https://t.me/irna_1313/480289"
+    "https://t.me/irna_1313/480289",
+    "https://www.mehrnews.com/news/7029756/%D9%86%D9%82%D8%B4%D9%87-%D8%B1%D8%A7%D9%87-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B4%D9%85%DB%8C%D8%B1%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF-%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%B5%D9%88%D8%B1%D8%AA-%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D8%A8%D8%A7%D9%82%DB%8C-%D9%86%D9%85%D8%A7%D9%86%D8%AF",
+    "https://t.me/mehrnews/437041",
+    "https://t.me/mehrnews/437042",
+    "https://t.me/irna_1313/480290",
+    "https://t.me/mehrnews/437043",
+    "https://t.me/irna_1313/480291",
+    "https://t.me/mehrnews/437044",
+    "https://t.me/mehrnews/437045",
+    "https://t.me/irna_1313/480292"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/133273",
-      "source_post_id": "133273",
-      "title": "دومین پیروزی بانوان هندبال ایران در آسیا",
-      "excerpt": "دومین پیروزی بانوان هندبال ایران در آسیا تیم ملی هندبال بانوان ایران در سومین دیدار خود در مسابقات قهرمانی آسیا ۲۰۲۶ قزاقستان، امروز، رو در روی تیم ملی تایلند قرار گرفت و موفق شد دومین برد خود را در این رقابت‌ها به دست آورد. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "دومین پیروزی بانوان هندبال ایران در آسیا",
-        "تیم ملی هندبال بانوان ایران در سومین دیدار خود در مسابقات قهرمانی آسیا ۲۰۲۶ قزاقستان، امروز، رو در روی تیم ملی تایلند قرار گرفت و موفق شد دومین برد خود را در این رقابت‌ها به دست آورد.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": null,
-      "published_at": "2026-11-25T10:56:45+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "374ae406ce66ca28",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-11-25T12:09:46.495876+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://t.me/irna_1313/477998",
       "source_post_id": "477998",
@@ -13545,16 +13520,38 @@
       "status": "ready",
       "detected_at": "2026-12-01T23:12:51.426830+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://www.mehrnews.com/news/7029756/%D9%86%D9%82%D8%B4%D9%87-%D8%B1%D8%A7%D9%87-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B4%D9%85%DB%8C%D8%B1%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF-%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%B5%D9%88%D8%B1%D8%AA-%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D8%A8%D8%A7%D9%82%DB%8C-%D9%86%D9%85%D8%A7%D9%86%D8%AF",
+      "source_post_id": "%D9%86%D9%82%D8%B4%D9%87-%D8%B1%D8%A7%D9%87-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B4%D9%85%DB%8C%D8%B1%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF-%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%B5%D9%88%D8%B1%D8%AA-%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D8%A8%D8%A7%D9%82%DB%8C-%D9%86%D9%85%D8%A7%D9%86%D8%AF",
+      "title": "نقشه راه توسعه شمیرانات مشخص شد؛ مصوبات در صورت‌جلسات باقی نماند",
+      "excerpt": "شمیرانات- استاندار تهران گفت: ارزش تصمیمات مدیریتی به میزان گره‌گشایی از زندگی مردم است و نباید اجازه دهیم طولانی شدن فرآیندهای اجرایی یا تصمیمات نادرست، به تضییع حقوق شهروندان منجر شود.",
+      "paragraphs": [
+        "شمیرانات- استاندار تهران گفت: ارزش تصمیمات مدیریتی به میزان گره‌گشایی از زندگی مردم است و نباید اجازه دهیم طولانی شدن فرآیندهای اجرایی یا تصمیمات نادرست، به تضییع حقوق شهروندان منجر شود."
+      ],
+      "published_at": "2026-12-01T21:22:47+00:00",
+      "media": null,
+      "source": "مهر ـ تهران",
+      "source_handle": "web_mehr_tehran",
+      "id": "9b82dd3b8d1c349c",
+      "media_repost_allowed": true,
+      "source_hashtag": "مهر_تهران",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-02T00:25:05.723571+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-01T23:13:43.334235+00:00",
+  "saved_at": "2026-12-02T00:25:49.240063+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-01T23:12:51.426830+00:00",
-    "tehran_tel": "2026-12-01T23:12:51.426830+00:00",
-    "irna_1313": "2026-12-01T23:12:51.426830+00:00",
-    "isna94": "2026-12-01T23:12:51.426830+00:00",
-    "mehrnews": "2026-12-01T23:12:51.426830+00:00",
-    "web_shahr": "2026-12-01T23:12:51.426830+00:00",
-    "web_mehr_tehran": "2026-12-01T23:12:51.426830+00:00"
+    "tehranpress1": "2026-12-02T00:25:05.723571+00:00",
+    "tehran_tel": "2026-12-02T00:25:05.723571+00:00",
+    "irna_1313": "2026-12-02T00:25:05.723571+00:00",
+    "isna94": "2026-12-02T00:25:05.723571+00:00",
+    "mehrnews": "2026-12-02T00:25:05.723571+00:00",
+    "web_shahr": "2026-12-02T00:25:05.723571+00:00",
+    "web_mehr_tehran": "2026-12-02T00:25:05.723571+00:00"
   }
 }
