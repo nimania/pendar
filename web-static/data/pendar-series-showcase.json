@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-02",
   "sources": [
     {
       "name": "فیلیمو",
@@ -134,28 +134,6 @@
       "reason": "رتبهٔ جهانی FlixPatrol"
     },
     {
-      "title": "سرخ و سیاه همین‌حالا به‌صورت اختصاصی در #فیلیمو 🧡 کارگردان:",
-      "platform": "فیلیمو",
-      "region": "iran",
-      "checked_at": "2026-10-20",
-      "published_at": "2026-10-16",
-      "release_date": "2026-10-16",
-      "source_url": "https://t.me/filimo/20444",
-      "reason": "اعلان تازه در کانال رسمی",
-      "poster_url": "https://cdn4.telesco.pe/file/W3rzWDEq6fvP2J4acmldUa2ltFqmjTedWQ1Kp4KmBA_h4_3C0z4lYHp-svS28v8GKBBHpvJAGIhl4c6dfJz8CO593rmkhVxyXPypif3MBToNcT8myNxSyq0m53y9HJViAQPzM8Sks6D4HidF3ThUGhx50t3O95zF1f8KQWZBZ4xPsSCLLSaZuppQud9YAyoQlQqu-SYqUMwXdyzJAxRQcvg9xs_SMpdFIWDyUGCWyQ0tfHWVc0AIAUp6-eDRLHnpNzwrS2fEZavKm-vQU3eA8t8oIP3xA_vthZeryFmzmV6O2F0CJlBA9n2D8l-76FY_yfTHptxWfT6OhQlq9a76Cw.jpg"
-    },
-    {
-      "title": "سرخ و سیاه در فیلیمو سریال «سرخ و سیاه",
-      "platform": "فیلیمو",
-      "region": "iran",
-      "checked_at": "2026-10-20",
-      "published_at": "2026-10-16",
-      "release_date": "2026-10-16",
-      "source_url": "https://t.me/filimo/20447",
-      "reason": "اعلان تازه در کانال رسمی",
-      "poster_url": null
-    },
-    {
       "title": "یَلْ",
       "platform": "فیلم‌نت",
       "region": "iran",
@@ -165,6 +143,17 @@
       "source_url": "https://t.me/filmnetofficial/10900",
       "reason": "اعلان تازه در کانال رسمی",
       "poster_url": "https://cdn4.telesco.pe/file/Z67rvnwaYfpY11Dab7L2C-WFx9CWB2ILFoVqBThEtL4nbYFgAiICIgPUnSSdZlKzauS-WS4ypEIvfJLYhOTRGqT_kP-mbmjw5OXgUauydJ0AJ_KZfyGjhpN4gF0gFsLSg2DS-diMGYc3gP8Ha4nuSC0cu4Py_D3McmsYpCE6xAefbjlCM1tbJD9VUyvjMxSo5kM9tcSbXz7Wjo9CnWeOHXBbHVWCyxxkBQLh-EdJsC0ha04Yb4jDm6Ln53Fkk68miwgGyPGgZFC3Sq2vCkg0SWOngDhWHvMsMHpd3ZsV6m5kRPEQ_hEHFkJU46wErOBvOob-Th9pdMXHEXHVFK6nmA.jpg"
+    },
+    {
+      "title": "مردگی",
+      "platform": "فیلیمو",
+      "region": "iran",
+      "checked_at": "2026-12-02",
+      "published_at": "2026-12-01",
+      "release_date": "2026-12-01",
+      "source_url": "https://t.me/filimo/20670",
+      "reason": "اعلان تازه در کانال رسمی",
+      "poster_url": null
     }
   ]
 }
