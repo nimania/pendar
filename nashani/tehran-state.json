@@ -13240,10 +13240,9 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "ready",
       "detected_at": "2026-12-02T18:22:32.127586+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-02T18:24:17.046010+00:00"
+      "other_sources": []
     },
     {
       "url": "https://t.me/tehranpress1/133570",
@@ -13518,7 +13517,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-02T18:24:17.046032+00:00",
+  "saved_at": "2026-12-02T18:24:20.852490+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-02T18:22:32.127586+00:00",
     "tehran_tel": "2026-12-02T18:22:32.127586+00:00",
