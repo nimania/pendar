@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T22:38:52+00:00",
+  "updated_at": "2026-12-03T18:03:06+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-a46ce62533c5a9939f",
+      "date": "2026-11-30",
+      "country": "other",
+      "region": "westpac",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "George Washington Carrier Strike Group Now in the South China Sea",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
+    },
+    {
+      "id": "usni-7273a831212766ef00",
+      "date": "2026-11-30",
+      "country": "us",
+      "region": "global",
+      "type": "گزارش استقرار",
+      "sensitive": true,
+      "title": "انتشار گزارش دوره‌ای ناوگروه‌های آمریکا",
+      "original_title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026"
+    },
     {
       "id": "usni-105cfaf0eb687be67c",
       "date": "2026-11-27",
