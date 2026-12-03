@@ -1,5 +1,9 @@
 {
   "entries": {
+    "03.12.2026": {
+      "status": "published",
+      "message_id": 83
+    },
     "09.11.2026": {
       "status": "published",
       "message_id": 24
@@ -35,17 +39,14 @@
     "30.11.2026": {
       "status": "published",
       "message_id": 81
-    },
-    "03.12.2026": {
-      "status": "sending_uncertain"
     }
   },
   "last": {
-    "day": "01.12.2026",
+    "day": "03.12.2026",
     "mid": {
-      "USD": "50.7923",
-      "EUR": "55.4305",
-      "GBP": "66.39615"
+      "USD": "50.83935",
+      "EUR": "55.04205",
+      "GBP": "65.9594"
     }
   }
 }
