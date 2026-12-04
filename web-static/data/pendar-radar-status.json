@@ -2,7 +2,7 @@
   "countries": {
     "us": {
       "fingerprint": "57359ccd6b8686f02b3a5b85bc00fbef0c0062eba9bc1c4e4eba8fcbfd84dd0d",
-      "reviewed_at": "2026-12-03T18:03:03.084446+00:00",
+      "reviewed_at": "2026-12-04T09:37:49.159608+00:00",
       "poll_date": "2026-10-05",
       "election_date": "2026-11-03",
       "history": [
@@ -57,7 +57,7 @@
             "OH-09": "Toss Up",
             "IA-01": "Toss Up"
           },
-          "reviewed_at": "2026-12-03T18:03:03.084446+00:00",
+          "reviewed_at": "2026-12-04T09:37:49.159608+00:00",
           "election_date": "2026-11-03",
           "recorded_at": "2026-10-08T15:01:09.658618+00:00"
         }
@@ -73,11 +73,11 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-03T18:03:03.154171+00:00",
+        "checked_at": "2026-12-04T09:37:49.248368+00:00",
         "ok": true,
         "content_hash": "f2856370b97aac26488b3926a9ab038e5163bf79c1a4e2ba0b28caa8a202a40f",
         "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-11/Reuters%20Ipsos%20October%20Large%20Issue%20Topline_0.pdf",
-        "last_success_at": "2026-12-03T18:03:03.154171+00:00"
+        "last_success_at": "2026-12-04T09:37:49.248368+00:00"
       }
     },
     "israel": {
@@ -172,11 +172,11 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-03T18:03:03.154171+00:00",
+        "checked_at": "2026-12-04T09:37:49.248368+00:00",
         "ok": true,
-        "content_hash": "6dd6f473c8f0fc0202b67472c4ca719d21a408caa61eafba0dcf985c9dd5aad5",
+        "content_hash": "e91e7a559329856db44dc86b977b0005285ae1b89181bcb8b9feef4e7a211795",
         "url": "https://www.kan.org.il/content/kan-news/politic/1105927/",
-        "last_success_at": "2026-12-03T18:03:03.154171+00:00"
+        "last_success_at": "2026-12-04T09:37:49.248368+00:00"
       }
     }
   }
