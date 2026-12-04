@@ -13347,10 +13347,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-04T07:01:15.076615+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-04T07:02:18.144513+00:00"
+      "reserved_at": "2026-12-04T07:02:18.144513+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 609,
+      "sent_at": "2026-12-04T07:02:21.237250+00:00"
     },
     {
       "url": "https://shahr.ir/news/89219/%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%DA%86%D9%87-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AA%D9%81%D8%B1%DB%8C%D8%AD%DB%8C-%D9%88-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%81%D8%B1%D8%A7%D9%87%D9%85",
@@ -13370,10 +13373,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-04T07:01:15.076615+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-04T07:02:18.144513+00:00"
+      "reserved_at": "2026-12-04T07:02:18.144513+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 610,
+      "sent_at": "2026-12-04T07:02:22.688024+00:00"
     },
     {
       "url": "https://shahr.ir/news/89170/%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85-%D8%AF%D9%88%D8%B1%D9%87-%D8%B4%D8%B4%D9%85-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%B4%D9%87%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%81%D8%B9-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%DB%8C%D9%86-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D8%B1%D8%A7%D9%86%DB%8C",
@@ -13531,7 +13537,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-04T07:02:18.144521+00:00",
+  "saved_at": "2026-12-04T07:02:22.688031+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-04T07:01:15.076615+00:00",
     "tehran_tel": "2026-12-04T07:01:15.076615+00:00",
