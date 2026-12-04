@@ -13368,9 +13368,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-04T23:08:54.036553+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-04T23:47:21.761855+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60138",
@@ -13457,9 +13458,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-04T23:08:54.036553+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-04T23:47:21.761855+00:00"
     },
     {
       "url": "https://t.me/fardaayekerman/35159",
@@ -13519,7 +13521,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-04T23:47:18.621716+00:00",
+  "saved_at": "2026-12-04T23:47:21.761876+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-04T23:47:03.591196+00:00",
     "fardaayekerman": "2026-12-04T23:47:03.591196+00:00",
