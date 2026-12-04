@@ -2,22 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/tehranpress1/133019",
-    "https://t.me/mehrnews/433532",
-    "https://t.me/mehrnews/433533",
-    "https://t.me/mehrnews/433534",
-    "https://t.me/irna_1313/475993",
-    "https://t.me/tehranpress1/133020",
-    "https://www.mehrnews.com/news/7016795/%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D9%85%D9%84%D8%A7%D8%B1%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D9%87-%D8%A8%D8%A7-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DB%8C-%D8%A8%DB%8C%D9%86%D9%86%D8%AF",
-    "https://t.me/isna94/414305",
-    "https://t.me/mehrnews/433535",
-    "https://t.me/irna_1313/475994",
-    "https://t.me/mehrnews/433536",
-    "https://t.me/mehrnews/433537",
-    "https://t.me/irna_1313/475995",
-    "https://t.me/irna_1313/475996",
-    "https://t.me/mehrnews/433538",
-    "https://t.me/mehrnews/433539",
     "https://t.me/mehrnews/433540",
     "https://t.me/irna_1313/475997",
     "https://t.me/mehrnews/433541",
@@ -5001,67 +4985,25 @@
     "https://t.me/mehrnews/437821",
     "https://t.me/mehrnews/437822",
     "https://t.me/mehrnews/437823",
-    "https://t.me/mehrnews/437824"
+    "https://t.me/mehrnews/437824",
+    "https://t.me/tehranpress1/133696",
+    "https://t.me/isna94/416691",
+    "https://t.me/irna_1313/481234",
+    "https://t.me/mehrnews/437825",
+    "https://t.me/isna94/416692",
+    "https://t.me/irna_1313/481235",
+    "https://t.me/tehranpress1/133697",
+    "https://t.me/isna94/416693",
+    "https://t.me/irna_1313/481236",
+    "https://t.me/mehrnews/437826",
+    "https://t.me/irna_1313/481237",
+    "https://t.me/tehranpress1/133698",
+    "https://t.me/isna94/416694",
+    "https://t.me/irna_1313/481238",
+    "https://t.me/tehranpress1/133699",
+    "https://t.me/mehrnews/437827"
   ],
   "queue": [
-    {
-      "url": "https://www.mehrnews.com/news/7026051/%DB%B6-%D9%86%D9%81%D8%B1-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%AF%D8%AB%D9%87-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D8%B2-%D9%BE%D9%84%D9%87-%D8%A8%D8%B1%D9%82%DB%8C-%D9%85%D8%AA%D8%B1%D9%88-%D9%82%D9%84%D9%87%DA%A9-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%B4%D8%AF%D9%86%D8%AF",
-      "source_post_id": "%DB%B6-%D9%86%D9%81%D8%B1-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%AF%D8%AB%D9%87-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D8%B2-%D9%BE%D9%84%D9%87-%D8%A8%D8%B1%D9%82%DB%8C-%D9%85%D8%AA%D8%B1%D9%88-%D9%82%D9%84%D9%87%DA%A9-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%B4%D8%AF%D9%86%D8%AF",
-      "title": "۶ نفر در حادثه سقوط از پله‌برقی مترو قلهک مصدوم شدند",
-      "excerpt": "شمیرانات- سخنگوی اورژانس استان تهران از مصدومیت ۶ نفر در پی سقوط تعدادی از مسافران از پله‌برقی مترو قلهک خبر داد و گفت پنج مصدوم به بیمارستان منتقل شدند.",
-      "paragraphs": [
-        "شمیرانات- سخنگوی اورژانس استان تهران از مصدومیت ۶ نفر در پی سقوط تعدادی از مسافران از پله‌برقی مترو قلهک خبر داد و گفت پنج مصدوم به بیمارستان منتقل شدند."
-      ],
-      "published_at": "2026-11-28T15:26:00+00:00",
-      "media": null,
-      "source": "مهر ـ تهران",
-      "source_handle": "web_mehr_tehran",
-      "id": "0443c3c257729271",
-      "media_repost_allowed": true,
-      "source_hashtag": "مهر_تهران",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-11-28T16:52:46.436285+00:00",
-      "other_sources": [
-        {
-          "name": "اخبار تهران‌تل",
-          "url": "https://t.me/Tehran_Tel/115321"
-        }
-      ],
-      "reserved_at": "2026-11-28T20:21:34.664102+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 548,
-      "sent_at": "2026-11-28T20:21:38.462543+00:00"
-    },
-    {
-      "url": "https://t.me/tehranpress1/133429",
-      "source_post_id": "133429",
-      "title": "جدول لیگ برتر پس از پایان روز سوم از هفته چهاردهم",
-      "excerpt": "جدول لیگ برتر پس از پایان روز سوم از هفته چهاردهم تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "جدول لیگ برتر پس از پایان روز سوم از هفته چهاردهم",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/D4VAQ8rVZpwMUkDEXqhOk7ctJlyW1PipRs34HKKdD7HHmcB9gJyR7wCN5_1wP7eGcOmsaBPpEtnkBEm6WHoCeUvyKy2w6UEcIhiXmCkN5UPe-Jq98LyIQ5bSGpruXosrKz1XdCu-A6lk-KCDNGxEFSZ-6hvsiDOADyFVbpYrZiPEk-aUQa-3yTfxlOfyQqJdWGkDoqiYim6IbgsIEUBJl_CJIxeOyL1EKuLcUiClHn8L-F2BIUOwgiX6XsucZ0Kk0RSHdiIYyveMJoGztbogzMf4MTu3KVjIk4eV8TzS9Qq7tAdEhECxO4IXIByEpRELmn5Jf4ny6TuqtrBtOQSd6w.jpg"
-      },
-      "published_at": "2026-11-28T16:15:41+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "66286f3d481a7e97",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-11-28T16:52:46.436285+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://t.me/mehrnews/435970",
       "source_post_id": "435970",
@@ -13508,15 +13450,68 @@
       "status": "ready",
       "detected_at": "2026-12-04T19:27:55.661406+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/133698",
+      "source_post_id": "133698",
+      "title": "انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز",
+      "excerpt": "انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز روابط عمومی نیروی دریایی سپاه: ساعاتی پیش، در شرق تنگه هرمز، نفتکش متخلف در جریان انتقال نفت خام دچار انفجار شد. این نفتکش متخلف اقدام به انتقال نفت از مسیر غیرقانونی کرده و سپس قصد داشت با استفاده از روش انتقال کشتی‌به‌کشتی (STS)، محموله نفتی خود را از منطقه خارج کند که در جریان این اقدام دچار حادثه شد. همان‌طور که قبلاً اعلام شده است، مجدداً تأکید می‌کنیم: اگر نفت ایران صادر نشود، نفت هیچ کشوری صادر نخواهد شد. توقف کامل صادرات نفت از منطقه تا زمان رفع محاصره دریایی ظالمانه دشمن آمریکایی ادامه خواهد داشت. برای چندمین بار به شرکت‌های حمل‌ونقل دریایی و صاحبان کشتی‌ها هشدار می‌دهیم که فریب طرح‌های شکست‌خورده آمریکا را نخورند و سرمایه‌های خود را در معرض نابودی قرار ندهند. آمریکا به‌زودی شاهد شکست خود در همه عرصه‌ها، از جمله محاصره دریایی، خواهد بود. کافی است کارشناسان آمریکایی هزینه‌های هنگفت ارتش این کشور را برای اقدامات ناموفق در عبور دادن نفت محاسبه کنند تا به عمق شکست راهبردی آمریکا در محاصره دریایی ایران پی ببرند؛ و این تازه آغاز راه است. منتظر اقدامات بعدی باشید. ضمن تشکر از حضور حماسی و دشمن‌شکن ملت شریف ایران در صحنه، به آنان اطمینان می‌دهیم که هرگز نخواهیم گذاشت دشمنان ایران اسلامی با طرح‌های خیال‌بافانه خود، آسیبی به کشور، مردم و نظام مقدس جمهوری اسلامی وارد کنند. تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "انفجار نفتکش متخلف در جریان انتقال نفت خام در شرق تنگه هرمز",
+        "روابط عمومی نیروی دریایی سپاه: ساعاتی پیش، در شرق تنگه هرمز، نفتکش متخلف در جریان انتقال نفت خام دچار انفجار شد. این نفتکش متخلف اقدام به انتقال نفت از مسیر غیرقانونی کرده و سپس قصد داشت با استفاده از روش انتقال کشتی‌به‌کشتی (STS)، محموله نفتی خود را از منطقه خارج کند که در جریان این اقدام دچار حادثه شد.",
+        "همان‌طور که قبلاً اعلام شده است، مجدداً تأکید می‌کنیم: اگر نفت ایران صادر نشود، نفت هیچ کشوری صادر نخواهد شد. توقف کامل صادرات نفت از منطقه تا زمان رفع محاصره دریایی ظالمانه دشمن آمریکایی ادامه خواهد داشت.",
+        "برای چندمین بار به شرکت‌های حمل‌ونقل دریایی و صاحبان کشتی‌ها هشدار می‌دهیم که فریب طرح‌های شکست‌خورده آمریکا را نخورند و سرمایه‌های خود را در معرض نابودی قرار ندهند. آمریکا به‌زودی شاهد شکست خود در همه عرصه‌ها، از جمله محاصره دریایی، خواهد بود. کافی است کارشناسان آمریکایی هزینه‌های هنگفت ارتش این کشور را برای اقدامات ناموفق در عبور دادن نفت محاسبه کنند تا به عمق شکست راهبردی آمریکا در محاصره دریایی ایران پی ببرند؛ و این تازه آغاز راه است. منتظر اقدامات بعدی باشید.",
+        "ضمن تشکر از حضور حماسی و دشمن‌شکن ملت شریف ایران در صحنه، به آنان اطمینان می‌دهیم که هرگز نخواهیم گذاشت دشمنان ایران اسلامی با طرح‌های خیال‌بافانه خود، آسیبی به کشور، مردم و نظام مقدس جمهوری اسلامی وارد کنند.",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": null,
+      "published_at": "2026-12-04T19:45:09+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "efb721ef8632042e",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "sensitive",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "review",
+      "detected_at": "2026-12-04T19:54:47.508640+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/133699",
+      "source_post_id": "133699",
+      "title": "سوال از سخنگوی آموزش‌وپرورش: چرا فقط مدارس ابتدایی استان تهران شنبه و یکشنبه مجازی است؟",
+      "excerpt": "سوال از سخنگوی آموزش‌وپرورش: چرا فقط مدارس ابتدایی استان تهران شنبه و یکشنبه مجازی است؟ تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "سوال از سخنگوی آموزش‌وپرورش: چرا فقط مدارس ابتدایی استان تهران شنبه و یکشنبه مجازی است؟",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/f3dce271bb.mp4?token=DOobWRgbfjy0ORvdWP85fZixRDU9EZcnzygrteNHMmwMxkqMnL3lb1AWAkG2KfysoCzeZAof2qm1cBpBr1zVwGIU47ZfbwTYo6VLrwujipSZw4Lzwcwi_xf385M8h_E3o6LZGfC0qFFAW9fX7ZBw5ck7yiH-trYg0a2E42rPcQAEUc2FJaf86XNCD7_Hj3Mpeg73Eq2Oz6N-nNLy2xJQ34viDEQ1tpxximeGHJL4y11Rbw2FpkNr1TbMlG3X63JaCNv6BF3bbM3OWZfr8LO-tZ0TQXQssctSbJgQJD1ExC9Browv_LTa05TsENxRKqKnXPQWH_ihmYJU6NKhYpxSQQ"
+      },
+      "published_at": "2026-12-04T19:50:12+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "9245a7431077a303",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-04T19:54:47.508640+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-04T19:29:34.121838+00:00",
+  "saved_at": "2026-12-04T19:55:42.739813+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-04T19:27:55.661406+00:00",
-    "tehran_tel": "2026-12-04T19:27:55.661406+00:00",
-    "irna_1313": "2026-12-04T19:27:55.661406+00:00",
-    "isna94": "2026-12-04T19:27:55.661406+00:00",
-    "mehrnews": "2026-12-04T19:27:55.661406+00:00",
+    "tehranpress1": "2026-12-04T19:54:47.508640+00:00",
+    "tehran_tel": "2026-12-04T19:54:47.508640+00:00",
+    "irna_1313": "2026-12-04T19:54:47.508640+00:00",
+    "isna94": "2026-12-04T19:54:47.508640+00:00",
+    "mehrnews": "2026-12-04T19:54:47.508640+00:00",
     "web_shahr": "2026-12-04T19:27:55.661406+00:00",
     "web_mehr_tehran": "2026-12-04T19:27:55.661406+00:00"
   }
