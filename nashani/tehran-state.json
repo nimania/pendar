@@ -13529,13 +13529,16 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-04T22:55:52.865440+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T02:06:46.675445+00:00"
+      "reserved_at": "2026-12-05T02:06:46.675445+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 629,
+      "sent_at": "2026-12-05T02:06:49.092521+00:00"
     }
   ],
-  "saved_at": "2026-12-05T02:06:46.675462+00:00",
+  "saved_at": "2026-12-05T02:06:49.092541+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-05T02:05:34.171535+00:00",
     "tehran_tel": "2026-12-05T02:05:34.171535+00:00",
