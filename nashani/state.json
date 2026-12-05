@@ -13496,10 +13496,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-04T23:08:54.036553+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T02:05:52.594298+00:00"
+      "reserved_at": "2026-12-05T02:05:52.594298+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1282,
+      "sent_at": "2026-12-05T02:05:55.585979+00:00"
     },
     {
       "url": "https://t.me/Kerman_akhbar/66864",
@@ -13523,13 +13526,16 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-04T23:08:54.036553+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T02:05:52.594298+00:00"
+      "reserved_at": "2026-12-05T02:05:52.594298+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1283,
+      "sent_at": "2026-12-05T02:05:56.931566+00:00"
     }
   ],
-  "saved_at": "2026-12-05T02:05:52.594318+00:00",
+  "saved_at": "2026-12-05T02:05:56.931582+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-05T02:05:37.668874+00:00",
     "fardaayekerman": "2026-12-05T02:05:37.668874+00:00",
