@@ -13103,9 +13103,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T19:31:22.487284+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141867",
@@ -13223,9 +13224,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T19:31:22.487284+00:00"
     },
     {
       "url": "https://t.me/irna_kerman/30617",
@@ -13275,9 +13277,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T19:31:22.487284+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141870",
@@ -13407,9 +13410,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T19:31:22.487284+00:00"
     },
     {
       "url": "https://t.me/fardaayekerman/35170",
@@ -13604,9 +13608,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T19:31:07.343018+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T19:31:22.487284+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10989",
@@ -13659,12 +13664,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T19:31:07.343018+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T19:31:22.487284+00:00"
     }
   ],
-  "saved_at": "2026-12-05T19:31:18.434104+00:00",
+  "saved_at": "2026-12-05T19:31:22.487305+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-05T19:31:07.343018+00:00",
     "fardaayekerman": "2026-12-05T19:31:07.343018+00:00",
