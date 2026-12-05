@@ -13049,7 +13049,7 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [
         {
@@ -13057,7 +13057,10 @@
           "url": "https://t.me/Kerman_akhbar/66880"
         }
       ],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1308,
+      "sent_at": "2026-12-05T18:59:16.292571+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60172",
@@ -13081,10 +13084,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "video",
+      "telegram_message_id": 1309,
+      "sent_at": "2026-12-05T18:59:21.145622+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141862",
@@ -13146,10 +13152,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1310,
+      "sent_at": "2026-12-05T18:59:22.421996+00:00"
     },
     {
       "url": "https://t.me/irna_kerman/30615",
@@ -13174,10 +13183,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1311,
+      "sent_at": "2026-12-05T18:59:24.821025+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141864",
@@ -13199,10 +13211,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1312,
+      "sent_at": "2026-12-05T18:59:26.083551+00:00"
     },
     {
       "url": "https://t.me/Kerman_akhbar/66882",
@@ -13254,10 +13269,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1313,
+      "sent_at": "2026-12-05T18:59:27.460286+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141868",
@@ -13279,10 +13297,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1314,
+      "sent_at": "2026-12-05T18:59:28.832754+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60173",
@@ -13310,10 +13331,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T18:59:12.674891+00:00"
+      "reserved_at": "2026-12-05T18:59:12.674891+00:00",
+      "delivery_kind": "photo",
+      "telegram_message_id": 1315,
+      "sent_at": "2026-12-05T18:59:31.641702+00:00"
     },
     {
       "url": "https://t.me/irna_kerman/30616",
@@ -13639,7 +13663,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-05T18:59:12.674914+00:00",
+  "saved_at": "2026-12-05T18:59:31.641719+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-05T18:58:57.947950+00:00",
     "fardaayekerman": "2026-12-05T18:58:57.947950+00:00",
