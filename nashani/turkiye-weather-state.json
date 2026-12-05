@@ -235,14 +235,15 @@
       "message_id": 84,
       "at": "2026-12-03T19:02:16.054949+03:00"
     },
+    "2026-12-05-afternoon": {
+      "status": "published",
+      "message_id": 86,
+      "at": "2026-12-05T15:29:56.832865+03:00"
+    },
     "2026-12-05-morning": {
       "status": "published",
       "message_id": 85,
       "at": "2026-12-05T00:35:14.005489+03:00"
-    },
-    "2026-12-05-afternoon": {
-      "status": "sending_uncertain",
-      "at": "2026-12-05T15:29:56.832865+03:00"
     }
   }
 }
