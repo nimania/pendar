@@ -2,28 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/irna_1313/476038",
-    "https://t.me/isna94/414321",
-    "https://t.me/mehrnews/433567",
-    "https://t.me/isna94/414322",
-    "https://t.me/mehrnews/433568",
-    "https://t.me/irna_1313/476039",
-    "https://t.me/mehrnews/433569",
-    "https://t.me/tehranpress1/133028",
-    "https://t.me/irna_1313/476040",
-    "https://t.me/mehrnews/433570",
-    "https://t.me/irna_1313/476042",
-    "https://t.me/isna94/414323",
-    "https://t.me/irna_1313/476051",
-    "https://t.me/tehranpress1/133029",
-    "https://t.me/irna_1313/476052",
-    "https://t.me/mehrnews/433571",
-    "https://t.me/irna_1313/476053",
-    "https://t.me/irna_1313/476054",
-    "https://t.me/mehrnews/433572",
-    "https://t.me/isna94/414324",
-    "https://t.me/irna_1313/476055",
-    "https://t.me/irna_1313/476056",
     "https://t.me/mehrnews/433573",
     "https://t.me/mehrnews/433574",
     "https://t.me/isna94/414325",
@@ -5001,100 +4979,31 @@
     "https://t.me/tehranpress1/133706",
     "https://t.me/irna_1313/481282",
     "https://t.me/tehranpress1/133707",
-    "https://t.me/tehranpress1/133708"
+    "https://t.me/tehranpress1/133708",
+    "https://t.me/mehrnews/437855",
+    "https://t.me/irna_1313/481284",
+    "https://t.me/isna94/416706",
+    "https://t.me/irna_1313/481288",
+    "https://t.me/isna94/416707",
+    "https://t.me/isna94/416708",
+    "https://t.me/irna_1313/481289",
+    "https://t.me/isna94/416711",
+    "https://t.me/irna_1313/481296",
+    "https://t.me/irna_1313/481297",
+    "https://t.me/tehranpress1/133709",
+    "https://t.me/mehrnews/437856",
+    "https://t.me/mehrnews/437857",
+    "https://t.me/irna_1313/481300",
+    "https://t.me/isna94/416712",
+    "https://t.me/irna_1313/481301",
+    "https://t.me/mehrnews/437860",
+    "https://t.me/irna_1313/481302",
+    "https://t.me/irna_1313/481303",
+    "https://t.me/isna94/416713",
+    "https://t.me/irna_1313/481304",
+    "https://t.me/irna_1313/481305"
   ],
   "queue": [
-    {
-      "url": "https://t.me/irna_1313/479095",
-      "source_post_id": "479095",
-      "title": "طوفان اینتر در جوزپه مه‌آتزا؛ جنوا قربانی قدرت‌نمایی نراتزوری شد",
-      "excerpt": "طوفان اینتر در جوزپه مه‌آتزا؛ جنوا قربانی قدرت‌نمایی نراتزوری شد تیم فوتبال اینترمیلان در هفته سیزدهم سری آ ایتالیا موفق شد در خانه به پیروزی برسد.",
-      "paragraphs": [
-        "طوفان اینتر در جوزپه مه‌آتزا؛ جنوا قربانی قدرت‌نمایی نراتزوری شد",
-        "تیم فوتبال اینترمیلان در هفته سیزدهم سری آ ایتالیا موفق شد در خانه به پیروزی برسد."
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/J025foBHjexeGMt8RnIkb2eYDU3wQOPThppgTXWLBQiVQT6HArHluRK2XFNnNsZcudoqP4BBxM0M5qYg-F3cgZ3Z3yrxa70HR4ayQIX_bY6esci5kR1F2gSi03lMPHmguZT174b4iCOgs08r7wOTn1fcbQwizQtO-MqP2FgZsxECRl7B7CFI3-cBWMtpUq72cX4sBIjpvU6hvJqIkTfA_VEL4WwsAV0anCB49SyOYz0GxXFnOfLCUeC8pfA1gt25mUuL1-a12Vybvj5A7vxk-qhbAS119XBqF9q3AS1_fYEouNg7iyx9Sv4Gm9mHvYUI3CXLQLsWlDOWoPBEkJiNLQ.jpg"
-      },
-      "published_at": "2026-11-28T22:23:46+00:00",
-      "source": "ایرنا",
-      "source_handle": "irna_1313",
-      "id": "7773fc1c0c010c1f",
-      "media_repost_allowed": true,
-      "source_hashtag": "ایرنا",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-11-28T22:47:08.879197+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-11-29T01:28:45.630878+00:00",
-      "delivery_kind": "photo",
-      "telegram_message_id": 557,
-      "sent_at": "2026-11-29T01:28:53.200187+00:00"
-    },
-    {
-      "url": "https://t.me/mehrnews/436063",
-      "source_post_id": "436063",
-      "title": "جزییات دیدار العبودی و رضایی از زبان دفتر مشاور امنیت ملی عراق",
-      "excerpt": "جزییات دیدار العبودی و رضایی از زبان دفتر مشاور امنیت ملی عراق دفتر مشاور امنیت ملی عراق، جزییات دیدار مسئول این نهاد با دبیر شورای امنیت ملی ایران در تهران را منتشر کرد. بر اساس بیانیه دفتر مشاور امنیت ملی عراق، دو طرف در این دیدار راه‌های تقویت و توسعه روابط دوجانبه و شماری از موضوعات مورد اهتمام مشترک را با هدف تأمین منافع دو ملت همسایه و تقویت امنیت و ثبات منطقه بررسی کردند. در این دیدار همچنین سازوکارهای هماهنگی مشترک در زمینه مبارزه با تروریسم، تشدید تلاش‌ها برای کنترل مرزهای مشترک و جلوگیری از هرگونه نقض مرزی یا تهدید امنیتی مورد بحث قرار گرفت.",
-      "paragraphs": [
-        "جزییات دیدار العبودی و رضایی از زبان دفتر مشاور امنیت ملی عراق",
-        "دفتر مشاور امنیت ملی عراق، جزییات دیدار مسئول این نهاد با دبیر شورای امنیت ملی ایران در تهران را منتشر کرد.",
-        "بر اساس بیانیه دفتر مشاور امنیت ملی عراق، دو طرف در این دیدار راه‌های تقویت و توسعه روابط دوجانبه و شماری از موضوعات مورد اهتمام مشترک را با هدف تأمین منافع دو ملت همسایه و تقویت امنیت و ثبات منطقه بررسی کردند.",
-        "در این دیدار همچنین سازوکارهای هماهنگی مشترک در زمینه مبارزه با تروریسم، تشدید تلاش‌ها برای کنترل مرزهای مشترک و جلوگیری از هرگونه نقض مرزی یا تهدید امنیتی مورد بحث قرار گرفت."
-      ],
-      "media": null,
-      "published_at": "2026-11-28T23:37:15+00:00",
-      "source": "مهر",
-      "source_handle": "mehrnews",
-      "id": "7ee47b04b1378c3f",
-      "media_repost_allowed": true,
-      "source_hashtag": "مهر",
-      "risk": "sensitive",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "review",
-      "detected_at": "2026-11-29T01:27:24.012657+00:00",
-      "other_sources": []
-    },
-    {
-      "url": "https://t.me/irna_1313/479113",
-      "source_post_id": "479113",
-      "title": "محدودیت تردد در بزرگراه یادگار امام به سمت خیابان کچویی/ اعلام مسیر جایگزین",
-      "excerpt": "محدودیت تردد در بزرگراه یادگار امام به سمت خیابان کچویی/ اعلام مسیر جایگزین پلیس راهور تهران اعلام کرد به‌دلیل عملیات عمرانی، تردد از مسیر جنوب به شمال بزرگراه یادگار امام (ره) به سمت خیابان کچویی ممنوع است. مسیر جایگزین از خیابان سئول، مسیر شهید چمران و دورگرد نمایشگاه می‌گذرد. رانندگان پس از دورگرد، در مسیر شرق به غرب وارد خیابان کچویی شوند.",
-      "paragraphs": [
-        "محدودیت تردد در بزرگراه یادگار امام به سمت خیابان کچویی/ اعلام مسیر جایگزین",
-        "پلیس راهور تهران اعلام کرد به‌دلیل عملیات عمرانی، تردد از مسیر جنوب به شمال بزرگراه یادگار امام (ره) به سمت خیابان کچویی ممنوع است.",
-        "مسیر جایگزین از خیابان سئول، مسیر شهید چمران و دورگرد نمایشگاه می‌گذرد. رانندگان پس از دورگرد، در مسیر شرق به غرب وارد خیابان کچویی شوند."
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/P5SsT9tf7_wXLCy72yo4F7xPdaqQzGhS-kY4-vXUDID2jtgbW5Ef0xA7CvPOmgNK6UtyQMcEinfeTUL9W8BWD_oLHvK-hZNEjsGTbxR0l-Tt2dG1ltEpjNtr0EKVFj56mX4alNo0xmFrWoXBYOZ5Vpi707ymiKKBO41_AeZKWA8Bi6uW9GuaN7Qjopdsk-0IvIRN6T58Qt1ziSRkYEEyJkqWKvcgn4BegiOUzG8FF1giSexVHN7-T5WpvbzxqgYyD4n0s0QS8lHYxSRp_Z4_EXj3c8bp5yf7HfgwRQCC8EIg06G66n8gjexKwopaIMumGNaFHRUkPyjBx0R_-ZC5hQ.jpg"
-      },
-      "published_at": "2026-11-29T02:47:54+00:00",
-      "source": "ایرنا",
-      "source_handle": "irna_1313",
-      "id": "a24c1f3a7756e21b",
-      "media_repost_allowed": true,
-      "source_hashtag": "ایرنا",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-11-29T03:17:46.560917+00:00",
-      "other_sources": [
-        {
-          "name": "اخبار تهران‌تل",
-          "url": "https://t.me/Tehran_Tel/115327"
-        }
-      ],
-      "reserved_at": "2026-11-29T03:18:46.257058+00:00",
-      "delivery_kind": "photo",
-      "telegram_message_id": 558,
-      "sent_at": "2026-11-29T03:18:50.186484+00:00"
-    },
     {
       "url": "https://shahr.ir/news/89037/%D8%B4%D9%87%D8%B1%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C%D8%A7%D9%81%D8%AA-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AF%D9%88-%D8%AF%D9%87%D9%87-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%B1%D8%A7%D9%87-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1",
       "source_post_id": "%D8%B4%D9%87%D8%B1%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C%D8%A7%D9%81%D8%AA-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AF%D9%88-%D8%AF%D9%87%D9%87-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%B1%D8%A7%D9%87-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1",
@@ -13527,16 +13436,96 @@
       "status": "review",
       "detected_at": "2026-12-05T04:09:55.421911+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/481288",
+      "source_post_id": "481288",
+      "title": "رئیس مرکز اطلاعات و کنترل ترافیک پلیس راهور",
+      "excerpt": "رئیس مرکز اطلاعات و کنترل ترافیک پلیس راهور بارش برف و باران در ۸ استان/ ۱۰ محور مسدود است رئیس مرکز اطلاعات و کنترل ترافیک پلیس راهور فراجا از بارش پراکنده برف و باران در محورهای مواصلاتی هشت استان و ترافیک نیمه‌سنگین در برخی مسیرهای منتهی به تهران خبر داد. به گزارش ایرنا از پلیس اهور فراجا، سرهنگ ناصر قلی‌نیا روز شنبه ۱۴ آذر با تشریح آخرین وضعیت جوی و ترافیکی محورهای کشور اظهار کرد: در برخی محورهای استان‌های اردبیل، آذربایجان شرقی، آذربایجان غربی، کردستان، گیلان، مازندران، خراسان شمالی و گلستان بارش پراکنده برف و باران گزارش شده است.",
+      "paragraphs": [
+        "رئیس مرکز اطلاعات و کنترل ترافیک پلیس راهور",
+        "بارش برف و باران در ۸ استان/ ۱۰ محور مسدود است",
+        "رئیس مرکز اطلاعات و کنترل ترافیک پلیس راهور فراجا از بارش پراکنده برف و باران در محورهای مواصلاتی هشت استان و ترافیک نیمه‌سنگین در برخی مسیرهای منتهی به تهران خبر داد.",
+        "به گزارش ایرنا از پلیس اهور فراجا، سرهنگ ناصر قلی‌نیا روز شنبه ۱۴ آذر با تشریح آخرین وضعیت جوی و ترافیکی محورهای کشور اظهار کرد: در برخی محورهای استان‌های اردبیل، آذربایجان شرقی، آذربایجان غربی، کردستان، گیلان، مازندران، خراسان شمالی و گلستان بارش پراکنده برف و باران گزارش شده است."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/lHxt_69PPI6UikUlya0femuA__F1UGRAUXuH4i6LxbwgXdjcvnnHSKXnUmAnjdDY4agPaHnceh0oabet3dLiBDG3HhJ66KR6H-vbAl_7ON5nHgH8HKDUFPruRiesnVta8v9mAmSFZPMH0gtTfWyI1VEUARTyoG46R8rKYysUdKnCgncogXebf1MIU4m6qf1JBdCfxOVu--Rcm4_DOVfK9esp9Yod1QuHZPbA9p9WkCBc4MfcVkcBgIsKc9R_rb-jqiwq9sK991lfsLZuSp79X1bEKHOdrRS36V0wv0RGaIlK8sfAVlD-eBpNi-avLs6UPZr7QNc-Am7P3J_R8RSZWw.jpg"
+      },
+      "published_at": "2026-12-05T04:19:19+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "4c23325ee42cdee4",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-05T04:57:25.436239+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/133709",
+      "source_post_id": "133709",
+      "title": "توصیۀ قرآن برای در امان ماندن از یک شر خطرناک",
+      "excerpt": "توصیۀ قرآن برای در امان ماندن از یک شر خطرناک تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "توصیۀ قرآن برای در امان ماندن از یک شر خطرناک",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/ce9518b680.mp4?token=Dq-je07O4F4b-PZFr8hAHSif1Ks8_pJw1v19Let5NmaeaybqWard3oe32NyVg3h81UuFRydBAuGAL5bdUi0Sgt8AbA9yICWwVZGy12w1V2G-2JiHqUKwELg-DeAu7Gaio-GjbXzj16vkiGBPnxhkageBI2hHK4RJUHXgdw7giDtgJFBzUY8s1-mGWGGcl9tOdAks-8bHk6PnIQGATEJMOrJtXe0MsCB-K6k0qa7sc63dT-w1GfxAFxDfSUnkgdBhImbPWzK006NbnnR7yiISHD1mI1iyj-rQBZHK3T1I8mlKDTxmsoexN1nBNNyGBEGieRQFJpjwb5ipGLgBWCRw5g"
+      },
+      "published_at": "2026-12-05T04:40:03+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "567717a596c8f789",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-05T04:57:25.436239+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/481305",
+      "source_post_id": "481305",
+      "title": "بقائی: آینده منطقه را نمی‌توان با حذف یا منزوی‌سازی کشورهای آن ساخت",
+      "excerpt": "بقائی: آینده منطقه را نمی‌توان با حذف یا منزوی‌سازی کشورهای آن ساخت سخنگوی وزارت امور برگزاری موفق اجلاس سران اکو در تهران را نشانه عزم کشورهای عضو برای تداوم همکاری‌ها بر مبنای منافع مشترک ملت‌های منطقه و صیانت از استقلال سیاسی خود دانست و تصریح کرد: آینده منطقه را نمی‌توان با حذف یا منزوی‌سازی کشورهای آن ساخت.",
+      "paragraphs": [
+        "بقائی: آینده منطقه را نمی‌توان با حذف یا منزوی‌سازی کشورهای آن ساخت",
+        "سخنگوی وزارت امور برگزاری موفق اجلاس سران اکو در تهران را نشانه عزم کشورهای عضو برای تداوم همکاری‌ها بر مبنای منافع مشترک ملت‌های منطقه و صیانت از استقلال سیاسی خود دانست و تصریح کرد: آینده منطقه را نمی‌توان با حذف یا منزوی‌سازی کشورهای آن ساخت."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/mq6Q4lpq7TKsOGIPIrY0HvzOM3Fgavml17iGOmHlwy-2gJ8Fvwh0T1xoWveZEgQCnHGdlqb7j2piQN3oKDCK3X620MvL4pLHgpcIdQpWivHQyiQnD4vjKsfkjfal9VlXAiab6dCqnVhcAyg1vZbSTnA-kCde9tQl1CwnvpUod_-P_BVnUdBEOXXUWUORMQpdNUyj1GtzrKI42xL9ofrNGSrRkliqJprFJl3WqqCzOXk8uzqA7TTtAmm4NoW1QocWMtEdE2U0_u088NsXG9bc4JaqDW1LJh6f5mbNNOJ44L_7j_O2mNxC7F0o4zuSRrxk5nuNz9Zp8K9JqSMQtOo_Qg.jpg"
+      },
+      "published_at": "2026-12-05T04:55:11+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "27985288ffbd467a",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-05T04:57:25.436239+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-05T04:11:01.434997+00:00",
+  "saved_at": "2026-12-05T04:59:10.872928+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-05T04:09:55.421911+00:00",
-    "tehran_tel": "2026-12-05T04:09:55.421911+00:00",
-    "irna_1313": "2026-12-05T04:09:55.421911+00:00",
-    "isna94": "2026-12-05T04:09:55.421911+00:00",
-    "mehrnews": "2026-12-05T04:09:55.421911+00:00",
-    "web_shahr": "2026-12-05T04:09:55.421911+00:00",
-    "web_mehr_tehran": "2026-12-05T04:09:55.421911+00:00"
+    "tehranpress1": "2026-12-05T04:57:25.436239+00:00",
+    "tehran_tel": "2026-12-05T04:57:25.436239+00:00",
+    "irna_1313": "2026-12-05T04:57:25.436239+00:00",
+    "isna94": "2026-12-05T04:57:25.436239+00:00",
+    "mehrnews": "2026-12-05T04:57:25.436239+00:00",
+    "web_shahr": "2026-12-05T04:57:25.436239+00:00",
+    "web_mehr_tehran": "2026-12-05T04:57:25.436239+00:00"
   }
 }
