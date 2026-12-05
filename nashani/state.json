@@ -13238,10 +13238,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T21:53:07.185561+00:00"
+      "reserved_at": "2026-12-05T21:53:07.185561+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1323,
+      "sent_at": "2026-12-05T21:53:11.038102+00:00"
     },
     {
       "url": "https://t.me/kerman_gov/10987",
@@ -13268,10 +13271,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T18:58:57.947950+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-05T21:53:07.185561+00:00"
+      "reserved_at": "2026-12-05T21:53:07.185561+00:00",
+      "delivery_kind": "photo",
+      "telegram_message_id": 1324,
+      "sent_at": "2026-12-05T21:53:14.678418+00:00"
     },
     {
       "url": "https://t.me/Kerman_akhbar/66884",
@@ -13697,7 +13703,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-05T21:53:07.185581+00:00",
+  "saved_at": "2026-12-05T21:53:14.678440+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-05T21:32:00.617118+00:00",
     "fardaayekerman": "2026-12-05T21:52:53.436674+00:00",
