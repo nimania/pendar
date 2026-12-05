@@ -450,7 +450,8 @@
       "at": "2026-12-05T15:01:51.676053+03:30"
     },
     "2026-12-05-afternoon-تهران": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 638,
       "at": "2026-12-05T15:01:51.676053+03:30"
     }
   }
