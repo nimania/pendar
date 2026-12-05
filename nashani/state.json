@@ -12844,9 +12844,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-05T04:57:21.477625+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/fardaayekerman/35164",
@@ -12875,9 +12876,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-05T04:57:21.477625+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/irna_kerman/30613",
@@ -12902,9 +12904,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141829",
@@ -12956,9 +12959,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kerman_news/141832",
@@ -12981,9 +12985,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60147",
@@ -13005,9 +13010,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60149",
@@ -13032,9 +13038,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60150",
@@ -13056,9 +13063,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60151",
@@ -13080,9 +13088,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/kermane_no/60152",
@@ -13131,9 +13140,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T10:40:53.378861+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-05T10:41:07.478381+00:00"
     },
     {
       "url": "https://t.me/fardaayekerman/35167",
@@ -13517,7 +13527,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-05T10:41:04.728665+00:00",
+  "saved_at": "2026-12-05T10:41:07.478402+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-05T10:40:53.378861+00:00",
     "fardaayekerman": "2026-12-05T10:40:53.378861+00:00",
