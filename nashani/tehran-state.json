@@ -2,15 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/Tehran_Tel/115132",
-    "https://t.me/irna_1313/476025",
-    "https://t.me/mehrnews/433558",
-    "https://t.me/mehrnews/433559",
-    "https://t.me/irna_1313/476026",
-    "https://t.me/isna94/414317",
-    "https://t.me/irna_1313/476027",
-    "https://t.me/mehrnews/433560",
-    "https://t.me/irna_1313/476028",
     "https://t.me/tehranpress1/133026",
     "https://t.me/tehranpress1/133027",
     "https://t.me/irna_1313/476029",
@@ -5001,7 +4992,16 @@
     "https://t.me/irna_1313/481260",
     "https://t.me/irna_1313/481261",
     "https://t.me/mehrnews/437850",
-    "https://t.me/irna_1313/481262"
+    "https://t.me/irna_1313/481262",
+    "https://t.me/irna_1313/481263",
+    "https://t.me/irna_1313/481264",
+    "https://t.me/irna_1313/481265",
+    "https://t.me/mehrnews/437851",
+    "https://t.me/irna_1313/481266",
+    "https://t.me/irna_1313/481267",
+    "https://t.me/irna_1313/481268",
+    "https://t.me/irna_1313/481269",
+    "https://t.me/irna_1313/481270"
   ],
   "queue": [
     {
@@ -13521,14 +13521,14 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-04T23:48:14.773924+00:00",
+  "saved_at": "2026-12-05T02:06:44.348198+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-04T23:46:50.384904+00:00",
-    "tehran_tel": "2026-12-04T23:46:50.384904+00:00",
-    "irna_1313": "2026-12-04T23:46:50.384904+00:00",
-    "isna94": "2026-12-04T23:46:50.384904+00:00",
-    "mehrnews": "2026-12-04T23:46:50.384904+00:00",
-    "web_shahr": "2026-12-04T23:46:50.384904+00:00",
-    "web_mehr_tehran": "2026-12-04T23:46:50.384904+00:00"
+    "tehranpress1": "2026-12-05T02:05:34.171535+00:00",
+    "tehran_tel": "2026-12-05T02:05:34.171535+00:00",
+    "irna_1313": "2026-12-05T02:05:34.171535+00:00",
+    "isna94": "2026-12-05T02:05:34.171535+00:00",
+    "mehrnews": "2026-12-05T02:05:34.171535+00:00",
+    "web_shahr": "2026-12-05T02:05:34.171535+00:00",
+    "web_mehr_tehran": "2026-12-05T02:05:34.171535+00:00"
   }
 }
