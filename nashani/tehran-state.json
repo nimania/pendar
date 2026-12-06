@@ -2,23 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/433997",
-    "https://t.me/mehrnews/433998",
-    "https://t.me/mehrnews/433999",
-    "https://t.me/mehrnews/434000",
-    "https://t.me/irna_1313/476617",
-    "https://t.me/isna94/414565",
-    "https://t.me/irna_1313/476618",
-    "https://t.me/mehrnews/434001",
-    "https://t.me/tehranpress1/133121",
-    "https://t.me/isna94/414566",
-    "https://t.me/irna_1313/476619",
-    "https://t.me/tehranpress1/133122",
-    "https://t.me/irna_1313/476620",
-    "https://t.me/tehranpress1/133123",
-    "https://t.me/irna_1313/476621",
-    "https://t.me/isna94/414567",
-    "https://t.me/irna_1313/476622",
     "https://t.me/mehrnews/434002",
     "https://t.me/mehrnews/434003",
     "https://t.me/irna_1313/476623",
@@ -5001,35 +4984,26 @@
     "https://t.me/mehrnews/438466",
     "https://t.me/irna_1313/482023",
     "https://t.me/mehrnews/438467",
-    "https://t.me/isna94/417075"
+    "https://t.me/isna94/417075",
+    "https://t.me/irna_1313/482024",
+    "https://t.me/irna_1313/482032",
+    "https://t.me/irna_1313/482039",
+    "https://t.me/isna94/417077",
+    "https://t.me/isna94/417078",
+    "https://t.me/isna94/417079",
+    "https://t.me/irna_1313/482040",
+    "https://t.me/isna94/417080",
+    "https://t.me/tehranpress1/133781",
+    "https://t.me/mehrnews/438468",
+    "https://t.me/mehrnews/438469",
+    "https://t.me/isna94/417081",
+    "https://t.me/mehrnews/438470",
+    "https://t.me/irna_1313/482041",
+    "https://t.me/mehrnews/438471",
+    "https://t.me/mehrnews/438472",
+    "https://t.me/isna94/417082"
   ],
   "queue": [
-    {
-      "url": "https://t.me/irna_1313/479929",
-      "source_post_id": "479929",
-      "title": "پلیس راهور فراجا: در محورهای مواصلاتی ۱۸ استان باران پراکنده می‌بارد و ترافیک در برخی مسیرهای منتهی به تهران نیمه‌سنگین است.",
-      "excerpt": "پلیس راهور فراجا: در محورهای مواصلاتی ۱۸ استان باران پراکنده می‌بارد و ترافیک در برخی مسیرهای منتهی به تهران نیمه‌سنگین است.",
-      "paragraphs": [
-        "پلیس راهور فراجا: در محورهای مواصلاتی ۱۸ استان باران پراکنده می‌بارد و ترافیک در برخی مسیرهای منتهی به تهران نیمه‌سنگین است."
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/KeXI-T78dN8OBVghAez0006YJbngsyIH7FjZ2pSFv-Dnmcpsw1SUkzAyk1U5-nvouFYLzhacNsPvS_q6uUcr2B6ElklYBASqhUGtpLmdoux7RzN0LRBqTkYb8xrhUjdnzh3j7n2QpoicJ37v6M8EISfaV0_t9z5xLOTq30FG0kqDRoq5bge4pBIbDBJka-KrI0cSAyZNZRspLj832KFiH7FpCFpjONbUZ_zsT2Tb-dI-TiAZKU3UlvHPjZPg14PJiHVmmCOP9xJUw7QRnxrpAjo71i-I6KhXcRanujcIAhcsPcea99GDkN4xoQ1VjCAKKsQiJIEKJe1Cm9FhMZqFbg.jpg"
-      },
-      "published_at": "2026-12-01T04:58:55+00:00",
-      "source": "ایرنا",
-      "source_handle": "irna_1313",
-      "id": "c443a61eb19cb248",
-      "media_repost_allowed": true,
-      "source_hashtag": "ایرنا",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-01T05:08:36.746506+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://shahr.ir/news/89131/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%AC%D8%B4%D9%86-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86%DB%8C-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%81%D8%A7%D8%B7%D9%85%D9%87-%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3",
       "source_post_id": "%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%AC%D8%B4%D9%86-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86%DB%8C-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%81%D8%A7%D8%B7%D9%85%D9%87-%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3",
@@ -13497,15 +13471,41 @@
       "status": "ready",
       "detected_at": "2026-12-06T18:59:36.927032+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/133781",
+      "source_post_id": "133781",
+      "title": "درخواست اپوزیسیون برای عبور از ربع پهلوی",
+      "excerpt": "درخواست اپوزیسیون برای عبور از ربع پهلوی تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "درخواست اپوزیسیون برای عبور از ربع پهلوی",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/14522fc69f.mp4?token=PIaDacoI377oXL0rDjpKJVDp9pGTpCPbIUKhiAXZvHnlhg8wYJ-OAxdRhRiOHZQ9AwoEv_mkfeW00GJFfWZxCqAJiCsrECtbNaR-aovQCKB8Hd-CYYtYAlakPfL2WDZa-ymoPhXJB2bSKtA5PwyPRybry7OrQGLIe0mAgX2yfNsqOAdOQtYsGYC0Xq9uE8ve6OR0ZVdxGEutzPntIql5i_-yrv7qTaFy5YL3oaqZnQmnm81iU0XuTJxfL1l6_hcv8vTpPoMI8ooTSmGFfE4wNEAQ_YkwVMn73pHWO7mU46nsM_eQAJtfURKQDA59sAuJjRWyPIMI0jGvZEUV9ApXdw"
+      },
+      "published_at": "2026-12-06T19:13:14+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "af1a1e8f50be4cdb",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-06T19:24:44.561000+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-06T19:00:57.299195+00:00",
+  "saved_at": "2026-12-06T19:25:23.351864+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-06T18:59:36.927032+00:00",
-    "tehran_tel": "2026-12-06T18:59:36.927032+00:00",
-    "irna_1313": "2026-12-06T18:59:36.927032+00:00",
-    "isna94": "2026-12-06T18:59:36.927032+00:00",
-    "mehrnews": "2026-12-06T18:59:36.927032+00:00",
+    "tehranpress1": "2026-12-06T19:24:44.561000+00:00",
+    "tehran_tel": "2026-12-06T19:24:44.561000+00:00",
+    "irna_1313": "2026-12-06T19:24:44.561000+00:00",
+    "isna94": "2026-12-06T19:24:44.561000+00:00",
+    "mehrnews": "2026-12-06T19:24:44.561000+00:00",
     "web_shahr": "2026-12-06T18:59:36.927032+00:00",
     "web_mehr_tehran": "2026-12-06T18:59:36.927032+00:00"
   }
