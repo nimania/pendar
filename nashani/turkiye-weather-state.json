@@ -256,7 +256,8 @@
       "at": "2026-12-06T00:26:35.386238+03:00"
     },
     "2026-12-07-morning": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 89,
       "at": "2026-12-07T00:26:33.370646+03:00"
     }
   }
