@@ -13537,12 +13537,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-05T21:52:46.801693+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-06T01:16:38.159489+00:00"
     }
   ],
-  "saved_at": "2026-12-06T01:16:35.215431+00:00",
+  "saved_at": "2026-12-06T01:16:38.159507+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-06T01:15:15.120201+00:00",
     "tehran_tel": "2026-12-06T01:15:15.120201+00:00",
