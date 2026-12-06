@@ -2,26 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/irna_1313/476300",
-    "https://t.me/mehrnews/433755",
-    "https://t.me/irna_1313/476301",
-    "https://t.me/irna_1313/476302",
-    "https://t.me/irna_1313/476303",
-    "https://t.me/irna_1313/476304",
-    "https://t.me/mehrnews/433756",
-    "https://t.me/irna_1313/476305",
-    "https://t.me/irna_1313/476306",
-    "https://t.me/irna_1313/476308",
-    "https://t.me/irna_1313/476309",
-    "https://t.me/mehrnews/433758",
-    "https://t.me/isna94/414430",
-    "https://t.me/isna94/414431",
-    "https://shahr.ir/news/88641/%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A8%D9%86%DB%8C%D8%A7%D9%86-%D9%88-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AA%D8%B6%D9%85%DB%8C%D9%86%DB%8C-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%81%D9%86%D8%A7%D9%88%D8%B1%D8%A7%D9%86%D9%87-%D8%AF%D8%B1",
-    "https://t.me/mehrnews/433759",
-    "https://t.me/isna94/414432",
-    "https://t.me/mehrnews/433760",
-    "https://t.me/mehrnews/433761",
-    "https://shahr.ir/news/88637/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B7%D9%88%D8%B1-%DA%A9%D8%A7%D9%85%D9%84-%D8%A8%D8%A7-%D8%A7%D8%B3%DA%A9%D9%86-%D9%84%DB%8C%D8%B2%D8%B1%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%B3%D8%A7%D8%B2%DB%8C",
     "https://t.me/irna_1313/476318",
     "https://t.me/isna94/414433",
     "https://t.me/isna94/414434",
@@ -5001,7 +4981,27 @@
     "https://t.me/isna94/416916",
     "https://t.me/Tehran_Tel/115463",
     "https://t.me/irna_1313/481635",
-    "https://t.me/irna_1313/481636"
+    "https://t.me/irna_1313/481636",
+    "https://t.me/mehrnews/438164",
+    "https://t.me/irna_1313/481637",
+    "https://t.me/irna_1313/481638",
+    "https://t.me/mehrnews/438165",
+    "https://t.me/mehrnews/438166",
+    "https://t.me/irna_1313/481639",
+    "https://t.me/mehrnews/438167",
+    "https://t.me/irna_1313/481640",
+    "https://t.me/irna_1313/481641",
+    "https://t.me/mehrnews/438168",
+    "https://t.me/mehrnews/438169",
+    "https://t.me/irna_1313/481642",
+    "https://t.me/irna_1313/481643",
+    "https://t.me/irna_1313/481644",
+    "https://t.me/mehrnews/438170",
+    "https://t.me/mehrnews/438171",
+    "https://t.me/irna_1313/481645",
+    "https://t.me/mehrnews/438172",
+    "https://t.me/mehrnews/438173",
+    "https://t.me/irna_1313/481646"
   ],
   "queue": [
     {
@@ -13529,14 +13529,14 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-05T21:53:53.563576+00:00",
+  "saved_at": "2026-12-06T00:58:53.815984+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-05T21:52:46.801693+00:00",
-    "tehran_tel": "2026-12-05T21:52:46.801693+00:00",
-    "irna_1313": "2026-12-05T21:52:46.801693+00:00",
-    "isna94": "2026-12-05T21:52:46.801693+00:00",
-    "mehrnews": "2026-12-05T21:52:46.801693+00:00",
-    "web_shahr": "2026-12-05T21:23:59.843472+00:00",
-    "web_mehr_tehran": "2026-12-05T21:23:59.843472+00:00"
+    "tehranpress1": "2026-12-06T00:58:05.558236+00:00",
+    "tehran_tel": "2026-12-06T00:58:05.558236+00:00",
+    "irna_1313": "2026-12-06T00:58:05.558236+00:00",
+    "isna94": "2026-12-06T00:58:05.558236+00:00",
+    "mehrnews": "2026-12-06T00:58:05.558236+00:00",
+    "web_shahr": "2026-12-06T00:58:05.558236+00:00",
+    "web_mehr_tehran": "2026-12-06T00:58:05.558236+00:00"
   }
 }
