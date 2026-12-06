@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:40:14.853154+00:00",
+  "generated_at": "2026-12-06T15:42:11.179665+00:00",
   "channels": [
     {
       "id": "stream-filmnet",
@@ -795,16 +795,6 @@
     },
     {
       "channel_id": "digital-world",
-      "title_fa": "وریتی",
-      "start": "2026-12-05T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1283515",
-      "icon": "https://image.tmdb.org/t/p/w500/eIdmAHKn9DralSvlphWCQb2DCGg.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
       "title_fa": "لنگ‌دراز",
       "start": "2026-12-10T00:00:00+03:30",
       "date_only": true,
@@ -852,16 +842,6 @@
       "icon": "https://image.tmdb.org/t/p/w500/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
       "quality_score": 85,
       "desc_fa": "قسمت 830 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-103",
-      "title_fa": "ドラえもん",
-      "start": "2026-12-05T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/65733",
-      "icon": "https://image.tmdb.org/t/p/w500/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1552 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
       "channel_id": "tmdb-network-1",
@@ -1490,6 +1470,36 @@
       "date_only": true,
       "source_url": "https://www.themoviedb.org/movie/1389765",
       "icon": "https://image.tmdb.org/t/p/w500/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "tmdb-network-103",
+      "title_fa": "ドラえもん",
+      "start": "2026-12-12T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/65733",
+      "icon": "https://image.tmdb.org/t/p/w500/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 1553 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-885",
+      "title_fa": "아는 형님",
+      "start": "2026-12-12T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/70672",
+      "icon": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 555 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "ヱヴァンゲリヲン新劇場版：破",
+      "start": "2026-12-18T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/22843",
+      "icon": "https://image.tmdb.org/t/p/w500/7o2JoenPNslllUBtJkrVZcLKzWE.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     }
