@@ -470,7 +470,8 @@
       "at": "2026-12-06T14:56:24.508907+03:30"
     },
     "2026-12-06-afternoon-تهران": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 663,
       "at": "2026-12-06T14:56:24.508907+03:30"
     }
   }
