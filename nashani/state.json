@@ -13710,13 +13710,16 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "kerman",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-05T21:32:00.617118+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-06T00:58:22.821637+00:00"
+      "reserved_at": "2026-12-06T00:58:22.821637+00:00",
+      "delivery_kind": "photo",
+      "telegram_message_id": 1325,
+      "sent_at": "2026-12-06T00:58:30.613395+00:00"
     }
   ],
-  "saved_at": "2026-12-06T00:58:22.821657+00:00",
+  "saved_at": "2026-12-06T00:58:30.613414+00:00",
   "source_last_checked": {
     "kermane_no": "2026-12-06T00:58:06.702823+00:00",
     "fardaayekerman": "2026-12-06T00:58:06.702823+00:00",
