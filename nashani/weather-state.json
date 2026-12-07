@@ -488,6 +488,10 @@
       "status": "published",
       "message_id": 1344,
       "at": "2026-12-07T16:14:26.872318+03:30"
+    },
+    "2026-12-07-afternoon-تهران": {
+      "status": "sending_uncertain",
+      "at": "2026-12-07T16:14:26.872318+03:30"
     }
   }
 }
