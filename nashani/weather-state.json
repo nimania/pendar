@@ -483,6 +483,10 @@
       "status": "published",
       "message_id": 672,
       "at": "2026-12-07T00:35:41.419812+03:30"
+    },
+    "2026-12-07-afternoon-کرمان": {
+      "status": "sending_uncertain",
+      "at": "2026-12-07T16:14:26.872318+03:30"
     }
   }
 }
