@@ -2,15 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/irna_1313/476830",
-    "https://t.me/isna94/414635",
-    "https://t.me/irna_1313/476831",
-    "https://t.me/irna_1313/476832",
-    "https://t.me/isna94/414636",
-    "https://t.me/irna_1313/476833",
-    "https://t.me/mehrnews/434187",
-    "https://t.me/isna94/414637",
-    "https://t.me/irna_1313/476834",
     "https://t.me/mehrnews/434188",
     "https://t.me/mehrnews/434189",
     "https://t.me/isna94/414638",
@@ -5001,7 +4992,16 @@
     "https://t.me/mehrnews/438908",
     "https://t.me/mehrnews/438909",
     "https://t.me/irna_1313/482495",
-    "https://t.me/irna_1313/482496"
+    "https://t.me/irna_1313/482496",
+    "https://t.me/irna_1313/482497",
+    "https://t.me/irna_1313/482498",
+    "https://t.me/mehrnews/438910",
+    "https://t.me/mehrnews/438911",
+    "https://t.me/mehrnews/438912",
+    "https://t.me/mehrnews/438913",
+    "https://t.me/mehrnews/438914",
+    "https://t.me/irna_1313/482499",
+    "https://t.me/mehrnews/438915"
   ],
   "queue": [
     {
@@ -13554,14 +13554,14 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-07T22:09:49.782850+00:00",
+  "saved_at": "2026-12-07T23:20:06.916928+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-07T22:08:49.782302+00:00",
-    "tehran_tel": "2026-12-07T22:08:49.782302+00:00",
-    "irna_1313": "2026-12-07T22:08:49.782302+00:00",
-    "isna94": "2026-12-07T22:08:49.782302+00:00",
-    "mehrnews": "2026-12-07T22:08:49.782302+00:00",
-    "web_shahr": "2026-12-07T22:08:49.782302+00:00",
-    "web_mehr_tehran": "2026-12-07T22:08:49.782302+00:00"
+    "tehranpress1": "2026-12-07T23:19:14.757480+00:00",
+    "tehran_tel": "2026-12-07T23:19:14.757480+00:00",
+    "irna_1313": "2026-12-07T23:19:14.757480+00:00",
+    "isna94": "2026-12-07T23:19:14.757480+00:00",
+    "mehrnews": "2026-12-07T23:19:14.757480+00:00",
+    "web_shahr": "2026-12-07T23:19:14.757480+00:00",
+    "web_mehr_tehran": "2026-12-07T23:19:14.757480+00:00"
   }
 }
