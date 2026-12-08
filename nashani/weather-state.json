@@ -508,6 +508,10 @@
       "status": "published",
       "message_id": 1346,
       "at": "2026-12-08T17:28:09.564219+03:30"
+    },
+    "2026-12-08-afternoon-تهران": {
+      "status": "sending_uncertain",
+      "at": "2026-12-08T17:28:09.564219+03:30"
     }
   }
 }
