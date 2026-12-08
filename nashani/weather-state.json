@@ -505,7 +505,8 @@
       "at": "2026-12-08T06:17:46.120123+03:30"
     },
     "2026-12-08-afternoon-کرمان": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 1346,
       "at": "2026-12-08T17:28:09.564219+03:30"
     }
   }
