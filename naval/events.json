@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T19:31:57+00:00",
+  "updated_at": "2026-12-11T20:44:48+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-679f61dec0d6043711",
+      "date": "2026-12-09",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet"
+    },
+    {
+      "id": "usni-3dced6a19787ea0900",
+      "date": "2026-12-08",
+      "country": "us",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش یک رزمایش دریایی در منبع",
+      "original_title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment"
+    },
     {
       "id": "usni-d578011a30d8fabd3d",
       "date": "2026-12-07",
