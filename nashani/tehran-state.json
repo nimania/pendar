@@ -2,18 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/434929",
-    "https://t.me/isna94/415063",
-    "https://t.me/mehrnews/434930",
-    "https://t.me/mehrnews/434931",
-    "https://t.me/isna94/415065",
-    "https://shahr.ir/news/88891/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB-%DB%B4%DB%B2-%D9%88%D8%A7%D8%AD%D8%AF-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AC%D9%86%DA%AF-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%DB%B2%DB%B1-%D8%A7%D8%AA%D9%85%D8%A7%D9%85",
-    "https://t.me/tehranpress1/133240",
-    "https://t.me/isna94/415066",
-    "https://t.me/mehrnews/434932",
-    "https://t.me/mehrnews/434933",
-    "https://t.me/irna_1313/477641",
-    "https://t.me/isna94/415067",
     "https://t.me/irna_1313/477648",
     "https://t.me/mehrnews/434934",
     "https://t.me/irna_1313/477649",
@@ -5001,124 +4989,21 @@
     "https://t.me/irna_1313/483596",
     "https://t.me/mehrnews/439806",
     "https://t.me/mehrnews/439807",
-    "https://t.me/irna_1313/483597"
+    "https://t.me/irna_1313/483597",
+    "https://t.me/irna_1313/483598",
+    "https://t.me/tehranpress1/134006",
+    "https://t.me/tehranpress1/134007",
+    "https://t.me/irna_1313/483599",
+    "https://t.me/mehrnews/439808",
+    "https://t.me/irna_1313/483600",
+    "https://shahr.ir/news/89536/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%8C%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+    "https://t.me/tehranpress1/134008",
+    "https://t.me/mehrnews/439809",
+    "https://t.me/irna_1313/483601",
+    "https://t.me/irna_1313/483602",
+    "https://t.me/irna_1313/483603"
   ],
   "queue": [
-    {
-      "url": "https://www.mehrnews.com/news/7031730/%D8%B2%D8%A7%DA%A9%D8%A7%D9%86%DB%8C-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%86%D9%82%D8%B4-%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AC%D9%86%DA%AF%DB%8C-%D8%B4%D8%AF",
-      "source_post_id": "%D8%B2%D8%A7%DA%A9%D8%A7%D9%86%DB%8C-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%86%D9%82%D8%B4-%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AC%D9%86%DA%AF%DB%8C-%D8%B4%D8%AF",
-      "title": "زاکانی خواستار تقویت نقش شهرداری‌ها در شرایط جنگی شد",
-      "excerpt": "کرج- شهردار تهران گفت: انتظارات از شهرداری‌ها در شرایط جنگی افزایش یافته و مدیریت شهری باید با تصمیم‌گیری مشترک و هماهنگی بیشتر، به پشتیبانی از مردم بپردازد.",
-      "paragraphs": [
-        "کرج- شهردار تهران گفت: انتظارات از شهرداری‌ها در شرایط جنگی افزایش یافته و مدیریت شهری باید با تصمیم‌گیری مشترک و هماهنگی بیشتر، به پشتیبانی از مردم بپردازد."
-      ],
-      "published_at": "2026-12-04T06:51:03+00:00",
-      "media": null,
-      "source": "مهر ـ تهران",
-      "source_handle": "web_mehr_tehran",
-      "id": "be854eb85394f2a1",
-      "media_repost_allowed": true,
-      "source_hashtag": "مهر_تهران",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-04T07:01:15.076615+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-04T10:16:39.065991+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 615,
-      "sent_at": "2026-12-04T10:16:45.399593+00:00"
-    },
-    {
-      "url": "https://t.me/tehranpress1/133642",
-      "source_post_id": "133642",
-      "title": "ادامه‌ حضور لبنانی‌ها در خیابان‌های بیروت در حمایت از حزب‌الله",
-      "excerpt": "ادامه‌ حضور لبنانی‌ها در خیابان‌های بیروت در حمایت از حزب‌الله طرفداران مقاومت و حزب‌الله لبنان در واکنش به تصمیم‌گیری‌های خصمانه دولت غربگرای این کشور به خیابان‌ها آمدند. مردم با در دست داشتن پرچم‌های حزب‌الله در المشرفیه، منطقه سمعان و بشاره الخوری حمایت خود را از نیروهای مقاومت نشان دادند. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "ادامه‌ حضور لبنانی‌ها در خیابان‌های بیروت در حمایت از حزب‌الله",
-        "طرفداران مقاومت و حزب‌الله لبنان در واکنش به تصمیم‌گیری‌های خصمانه دولت غربگرای این کشور به خیابان‌ها آمدند.",
-        "مردم با در دست داشتن پرچم‌های حزب‌الله در المشرفیه، منطقه سمعان و بشاره الخوری حمایت خود را از نیروهای مقاومت نشان دادند.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/0083a030a6.mp4?token=L8Nixxie-TNqGfZh4qEh26JDXA6ld_6YkWHbF_1x7BhHbg-3BbRChIXznkG7UY-2Yhc7GEVA4NGkW6QggTWdk8wd2e_dVofyp3qaOvNcXI--bYTrM73YGPCTPylGMNwA43JqA5wP8dBQyIamcipAqaYROLSLicDNfgAApXOoSG3VhIIwSnPlWC1P1IRhcq1Ab3Sgb45IxwDqgakaPg7I-RvPWyvexaey8wbzlP4OsN33Yz1ciuOwijNhHJVkE1_Lymnswn3M3vBU6JE22LjYcIDG5-e51bgNz-hNQdOL2Iu4neksmo8mE7c_1H3gogC69Ns6nNU4H4GDhulA1Ei-uw"
-      },
-      "published_at": "2026-12-04T07:04:50+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "627216b4f4efe4a9",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-04T08:15:01.543409+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-04T11:18:15.791975+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 616,
-      "sent_at": "2026-12-04T11:18:18.912819+00:00"
-    },
-    {
-      "url": "https://t.me/tehranpress1/133643",
-      "source_post_id": "133643",
-      "title": "خبرنگار صداوسیما: سالن اجلاس سران تهران پس از ۱۷ سال ساعاتی دیگر میزبان ۹ مقام عالی از کشورهای عضو اکو و نمایندگانی از عراق و عمان خواهد بود.",
-      "excerpt": "خبرنگار صداوسیما: سالن اجلاس سران تهران پس از ۱۷ سال ساعاتی دیگر میزبان ۹ مقام عالی از کشورهای عضو اکو و نمایندگانی از عراق و عمان خواهد بود. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "خبرنگار صداوسیما: سالن اجلاس سران تهران پس از ۱۷ سال ساعاتی دیگر میزبان ۹ مقام عالی از کشورهای عضو اکو و نمایندگانی از عراق و عمان خواهد بود.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/29e2a5e3b8.mp4?token=u_DPecm-aA8W9y78dnMncaCq6gwoq0-5hHQ4rFmfvEpoGEdcBqrYV2EFpAyYBPWPFqPXQ-2evRxR81Ba-U-1o3vO6wti-4LuKKC8VEb9s1sBUTORLC484xGO2ALW07s3DKAAaqLL2NpDsVLdJ4YekxUBP7RMjM2gIZ27-U6kMlVD4w2yj9lsjMBdkro7TjjUbEiyq9WE-t4PRMEaiFAgok4UrGN9Vjgo2j86_3MSq4MgXVRLtbHVutbLW8R0lZ6khKgdE_mAYLy0J9Pknms5mfG5vxx39UoSOz1W2Ui4-pbQfa2EVyTTuSDpS3WsuiqhWrNwft_o4Yg6pw4BFvNAqA"
-      },
-      "published_at": "2026-12-04T07:18:41+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "56aa28b8ea8f495b",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-04T08:15:01.543409+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-04T11:18:15.791975+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 617,
-      "sent_at": "2026-12-04T11:18:20.390752+00:00"
-    },
-    {
-      "url": "https://t.me/tehranpress1/133644",
-      "source_post_id": "133644",
-      "title": "گزارش خبرنگار سی.ان.ان از مدرسه شجره طیبه میناب",
-      "excerpt": "گزارش خبرنگار سی.ان.ان از مدرسه شجره طیبه میناب تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "گزارش خبرنگار سی.ان.ان از مدرسه شجره طیبه میناب",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": null
-      },
-      "published_at": "2026-12-04T07:32:06+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "6d03dba815147baf",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-04T08:15:01.543409+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://shahr.ir/news/89230/%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B1%D8%AF%D9%85-%D9%88-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AA%D8%A7%D8%A8-%D8%A2%D9%88%D8%B1%DB%8C-%D8%B4%D9%87%D8%B1%D9%87%D8%A7",
       "source_post_id": "%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B1%D8%AF%D9%85-%D9%88-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AA%D8%A7%D8%A8-%D8%A2%D9%88%D8%B1%DB%8C-%D8%B4%D9%87%D8%B1%D9%87%D8%A7",
@@ -13535,16 +13420,115 @@
       "delivery_kind": "text",
       "telegram_message_id": 725,
       "sent_at": "2026-12-11T01:38:48.028921+00:00"
+    },
+    {
+      "url": "https://t.me/tehranpress1/134006",
+      "source_post_id": "134006",
+      "title": "زیارت امام زمان علیه السلام در روز جمعه",
+      "excerpt": "زیارت امام زمان علیه السلام در روز جمعه اَلسَّلامُ عَلَيْكَ يا حُجَّةَ اللهِ في اَرْضِهِ، اَلسَّلامُ عَلَيْكَ يا عَيْنَ اللهِ في خَلْقِهِ، اَلسَّلامُ عَلَيْكَ يا نُورَ اللهِ الَّذي يَهْتَدي بِهِ الْمُهْتَدُونَ، وَيُفَرَّجُ بِهِ عَنِ الْمُؤْمِنينَ، اَلسَّلامُ عَلَيْكَ اَيُّهَا الْمُهَذَّبُ الْخآئِفُ، اَلسَّلامُ عَلَيْكَ اَيُّهَا الْوَلِيُّ النّاصِحُ، اَلسَّلامُ عَلَيْكَ يا سَفينَةَ النَّجاةِ، اَلسَّلامُ عَلَيْكَ يا عَيْنَ الْحَيوةِ، اَلسَّلامُ عَلَيْكَ صَلَّي اللهُ عَلَيْكَ وَعَلي آلِ بَيْتِكَ الطَّيِّبينَ الطّاهِرينَ، اَلسَّلامُ عَلَيْكَ عَجَّلَ اللهُ لَكَ ما وَعَدَكَ مِنَ النَّصْرِ وَظُهُورِ الاَْمْرِ، اَلسَّلامُ عَلَيْكَ يامَوْلايَ، اَنـَا مَوْلاكَ عارِفٌ بِاُوليكَ وَاُخْريكَ، اَتَقَرَّبُ اِلَي اللهِ تَعالي بِكَ وَبِآلِ بَيْتِكَ، وَاَنْتَظِرُ ظُهُورَكَ، وَظُهُورَ الْحَقِّ عَلي يَدَيْكَ، وَاَسْئَلُ اللهَ اَنْ يُصَلِّيَ عَلي مُحَمَّد وَآلِ مُحَمَّد، وَاَنْ يَجْعَلَني مِنَ الْمُنْتَظِرينَ لَكَ وَالتّابِعينَ وَالنّاصِرينَ لَكَ عَلي اَعْدآئِكَ، وَالْمُسْتَشْهَدينَ بَيْنَ يَدَيْكَ في جُمْلَةِ اَوْلِيآئِكَ، يا مَوْلايَ يا صاحِبَ الزَّمانِ صَلَواتُ اللهِ عَلَيْكَ وَعَلي آلِ بَيْتِكَ، هذا يَوْمُ الْجُمُعَةِ وَهُوَ يَوْمُكَ، الْمُتَوَقَّعُ فيهِ ظُهُورُكَ، َالْفَرَجُ فيهِ لِلْمُؤْمِنينَ عَلي يَدَيْكَ، وَقَتْلُ الْكافِرينَ بِسَيْفِكَ، وَاَنَا يا مَوْلايَ فيهِ ضَيْفُكَ وَجارُكَ، وَاَنْتَ يا مَوْلايَ كَريمٌ مِنْ اَوْلادِ الْكِرامِ، وَمَأْمُورٌ بِالضِّيافَةِ وَالاِْجارَةِ، فَاَضِفْني وَ اَجِرْني، صَلَواتُ اللهِ عَلَيْكَ وَعَلي اَهْلِ بَيْتِكَ الطّاهِرينَ. تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "زیارت امام زمان علیه السلام در روز جمعه",
+        "اَلسَّلامُ عَلَيْكَ يا حُجَّةَ اللهِ في اَرْضِهِ، اَلسَّلامُ عَلَيْكَ يا عَيْنَ اللهِ في خَلْقِهِ، اَلسَّلامُ عَلَيْكَ يا نُورَ اللهِ الَّذي يَهْتَدي بِهِ الْمُهْتَدُونَ، وَيُفَرَّجُ بِهِ عَنِ الْمُؤْمِنينَ، اَلسَّلامُ عَلَيْكَ اَيُّهَا الْمُهَذَّبُ الْخآئِفُ، اَلسَّلامُ عَلَيْكَ اَيُّهَا الْوَلِيُّ النّاصِحُ، اَلسَّلامُ عَلَيْكَ يا سَفينَةَ النَّجاةِ، اَلسَّلامُ عَلَيْكَ يا عَيْنَ الْحَيوةِ، اَلسَّلامُ عَلَيْكَ صَلَّي اللهُ عَلَيْكَ وَعَلي آلِ بَيْتِكَ الطَّيِّبينَ الطّاهِرينَ، اَلسَّلامُ عَلَيْكَ عَجَّلَ اللهُ لَكَ ما وَعَدَكَ مِنَ النَّصْرِ وَظُهُورِ الاَْمْرِ، اَلسَّلامُ عَلَيْكَ يامَوْلايَ، اَنـَا مَوْلاكَ عارِفٌ بِاُوليكَ وَاُخْريكَ، اَتَقَرَّبُ اِلَي اللهِ تَعالي بِكَ وَبِآلِ بَيْتِكَ، وَاَنْتَظِرُ ظُهُورَكَ، وَظُهُورَ الْحَقِّ عَلي يَدَيْكَ، وَاَسْئَلُ اللهَ اَنْ يُصَلِّيَ عَلي مُحَمَّد وَآلِ مُحَمَّد، وَاَنْ يَجْعَلَني مِنَ الْمُنْتَظِرينَ لَكَ وَالتّابِعينَ وَالنّاصِرينَ لَكَ عَلي اَعْدآئِكَ، وَالْمُسْتَشْهَدينَ بَيْنَ يَدَيْكَ في جُمْلَةِ اَوْلِيآئِكَ، يا مَوْلايَ يا صاحِبَ الزَّمانِ صَلَواتُ اللهِ عَلَيْكَ وَعَلي آلِ بَيْتِكَ، هذا يَوْمُ الْجُمُعَةِ وَهُوَ يَوْمُكَ، الْمُتَوَقَّعُ فيهِ ظُهُورُكَ، َالْفَرَجُ فيهِ لِلْمُؤْمِنينَ عَلي يَدَيْكَ، وَقَتْلُ الْكافِرينَ بِسَيْفِكَ، وَاَنَا يا مَوْلايَ فيهِ ضَيْفُكَ وَجارُكَ، وَاَنْتَ يا مَوْلايَ كَريمٌ مِنْ اَوْلادِ الْكِرامِ، وَمَأْمُورٌ بِالضِّيافَةِ وَالاِْجارَةِ، فَاَضِفْني وَ اَجِرْني، صَلَواتُ اللهِ عَلَيْكَ وَعَلي اَهْلِ بَيْتِكَ الطّاهِرينَ.",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": null,
+      "published_at": "2026-12-11T02:42:16+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "9d91d204f59630b9",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-11T03:53:35.537439+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/134007",
+      "source_post_id": "134007",
+      "title": "فرا رسیدن سالروز ولادت فرخنده امام محمد باقر علیه السلام و حلول ماه پر خیر و برکت رجب را به محضر مبارک امام زمان عجّل الله تعالی فرجه الشریف و همه دوستداران حضرت تبریک و تهنیت عرض می‌نمائیم.",
+      "excerpt": "فرا رسیدن سالروز ولادت فرخنده امام محمد باقر علیه السلام و حلول ماه پر خیر و برکت رجب را به محضر مبارک امام زمان عجّل الله تعالی فرجه الشریف و همه دوستداران حضرت تبریک و تهنیت عرض می‌نمائیم. تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "فرا رسیدن سالروز ولادت فرخنده امام محمد باقر علیه السلام و حلول ماه پر خیر و برکت رجب را به محضر مبارک امام زمان عجّل الله تعالی فرجه الشریف و همه دوستداران حضرت تبریک و تهنیت عرض می‌نمائیم.",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/mdR3IpxORO0ggVHyIfhZabgncfUllESurwbyod6AceGM9I5ntVtUjSkuOrsvlT1a4ZqJ-eq1huq1QEkLZlyhKLXWiDGMvdSgJOC_A2oTxWmYOC0rwHQtpygSOTKlcMXTztUvYjP4f6b1kn5XLfx9xofKkjSoalzifwcNt16ccP_1lAQPPsan8BCWVJCkAYEd0E1NWK_ZKLAh4FhlTklavevlsH9JgDZWn_YCuiEs78bZHA-Vsa6tTo5Ch-pzh8De9onORfQVoIPzbXCADrfZ6Ip435Y9pV1ZPbnGB-mIhWulLOBnEBc62OpGIMN70Ij3YfatpZ-BITrjfM9MYyVQ-w.jpg"
+      },
+      "published_at": "2026-12-11T02:50:37+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "71ede9e6a02d25b8",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-11T03:53:35.537439+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://shahr.ir/news/89536/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%8C%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "source_post_id": "%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%8C%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "title": "آخرین وضعیت پروژه هزار و یک شهر در تهران",
+      "excerpt": "مدیرعامل سازمان سرمایه‌گذاری و مشارکت‌های مردمی شهرداری تهران آخرین وضعیت پروژه هزار و یک شهر در پایتخت را تشریح کرد.",
+      "paragraphs": [
+        "مدیرعامل سازمان سرمایه‌گذاری و مشارکت‌های مردمی شهرداری تهران آخرین وضعیت پروژه هزار و یک شهر در پایتخت را تشریح کرد."
+      ],
+      "published_at": "2026-12-11T03:33:00+00:00",
+      "media": null,
+      "source": "شهر",
+      "source_handle": "web_shahr",
+      "id": "2b2d330a50ffaec6",
+      "media_repost_allowed": false,
+      "source_hashtag": "شهر",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-11T03:53:35.537439+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/134008",
+      "source_post_id": "134008",
+      "title": "نقاشی حسن روح‌الامین با موضوع بزرگداشت امام مجاهد شهید و شهدای خانواده ایشان",
+      "excerpt": "نقاشی حسن روح‌الامین با موضوع بزرگداشت امام مجاهد شهید و شهدای خانواده ایشان این اثر چهارشنبه‌شب در زینبیه مجاور مقتل خانوادهٔ رهبر شهید انقلاب رونمایی و از طرف این هنرمند به خانواده آقای شهید ایران هدیه شد. تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "نقاشی حسن روح‌الامین با موضوع بزرگداشت امام مجاهد شهید و شهدای خانواده ایشان",
+        "این اثر چهارشنبه‌شب در زینبیه مجاور مقتل خانوادهٔ رهبر شهید انقلاب رونمایی و از طرف این هنرمند به خانواده آقای شهید ایران هدیه شد.",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/ZdxhO7jjhg8EeHPYeWsTBzcBAcfdDcjqEHBgzAY-AhzdF3Jgwmihs_bVur8n_pqdoi4usHG_IygC2C-7IYDgph6D4Uzo0QeFyFKHG3d0a9DfgfGQ4Vb1cuTU8A_M_1Gq2IInov7z6m0VkmpaQPGbUwt8ItzfKgNYaOzl2YKIjk6E9tf2tU1gg9CFHcFxhTEl8AeJspikZTVEcN6MOtPRJQ8myczTIZcRU7hcpnJ1n-w0y_ENBSXpXuv-v8hq29969vq5CUyJFOhnl7ktY7qGZBDGmSDYFvNsMQHJgmgww5J5U1sGrFTj5ZLnGN9Lsh1hj9IxOtqm3d0iwjvszuoQwg.jpg"
+      },
+      "published_at": "2026-12-11T03:33:31+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "f32734b8e4dbef72",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "sensitive",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "review",
+      "detected_at": "2026-12-11T03:53:35.537439+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-11T02:01:53.727750+00:00",
+  "saved_at": "2026-12-11T03:54:36.816442+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-11T02:01:12.349752+00:00",
-    "tehran_tel": "2026-12-11T02:01:12.349752+00:00",
-    "irna_1313": "2026-12-11T02:01:12.349752+00:00",
-    "isna94": "2026-12-11T02:01:12.349752+00:00",
-    "mehrnews": "2026-12-11T02:01:12.349752+00:00",
-    "web_shahr": "2026-12-11T01:37:53.923579+00:00",
-    "web_mehr_tehran": "2026-12-11T01:37:53.923579+00:00"
+    "tehranpress1": "2026-12-11T03:53:35.537439+00:00",
+    "tehran_tel": "2026-12-11T03:53:35.537439+00:00",
+    "irna_1313": "2026-12-11T03:53:35.537439+00:00",
+    "isna94": "2026-12-11T03:53:35.537439+00:00",
+    "mehrnews": "2026-12-11T03:53:35.537439+00:00",
+    "web_shahr": "2026-12-11T03:53:35.537439+00:00",
+    "web_mehr_tehran": "2026-12-11T03:53:35.537439+00:00"
   }
 }
