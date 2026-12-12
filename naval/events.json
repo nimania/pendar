@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:44:48+00:00",
+  "updated_at": "2026-12-12T19:29:54+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-f5bb257468bc008213",
+      "date": "2026-12-10",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet"
+    },
     {
       "id": "usni-679f61dec0d6043711",
       "date": "2026-12-09",
