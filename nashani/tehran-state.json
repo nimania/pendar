@@ -2,17 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/435303",
-    "https://t.me/isna94/415268",
-    "https://t.me/tehranpress1/133296",
-    "https://t.me/Tehran_Tel/115250",
-    "https://t.me/irna_1313/478170",
-    "https://t.me/isna94/415269",
-    "https://t.me/irna_1313/478171",
-    "https://t.me/mehrnews/435305",
-    "https://t.me/mehrnews/435306",
-    "https://t.me/Tehran_Tel/115253",
-    "https://t.me/Tehran_Tel/115254",
     "https://t.me/irna_1313/478172",
     "https://t.me/irna_1313/478173",
     "https://t.me/irna_1313/478174",
@@ -5001,7 +4990,18 @@
     "https://t.me/irna_1313/484150",
     "https://t.me/mehrnews/440270",
     "https://t.me/irna_1313/484151",
-    "https://t.me/irna_1313/484152"
+    "https://t.me/irna_1313/484152",
+    "https://t.me/irna_1313/484153",
+    "https://t.me/mehrnews/440271",
+    "https://t.me/irna_1313/484154",
+    "https://t.me/isna94/418060",
+    "https://t.me/irna_1313/484155",
+    "https://t.me/irna_1313/484156",
+    "https://t.me/mehrnews/440272",
+    "https://t.me/irna_1313/484165",
+    "https://t.me/irna_1313/484166",
+    "https://t.me/irna_1313/484167",
+    "https://t.me/mehrnews/440273"
   ],
   "queue": [
     {
@@ -13520,14 +13520,14 @@
       "sent_at": "2026-12-13T00:40:16.937579+00:00"
     }
   ],
-  "saved_at": "2026-12-13T01:36:14.297420+00:00",
+  "saved_at": "2026-12-13T03:20:07.383629+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-13T01:35:31.227615+00:00",
-    "tehran_tel": "2026-12-13T01:35:31.227615+00:00",
-    "irna_1313": "2026-12-13T01:35:31.227615+00:00",
-    "isna94": "2026-12-13T01:35:31.227615+00:00",
-    "mehrnews": "2026-12-13T01:35:31.227615+00:00",
-    "web_shahr": "2026-12-13T01:35:31.227615+00:00",
-    "web_mehr_tehran": "2026-12-13T01:35:31.227615+00:00"
+    "tehranpress1": "2026-12-13T03:19:16.122074+00:00",
+    "tehran_tel": "2026-12-13T03:19:16.122074+00:00",
+    "irna_1313": "2026-12-13T03:19:16.122074+00:00",
+    "isna94": "2026-12-13T03:19:16.122074+00:00",
+    "mehrnews": "2026-12-13T03:19:16.122074+00:00",
+    "web_shahr": "2026-12-13T03:19:16.122074+00:00",
+    "web_mehr_tehran": "2026-12-13T03:19:16.122074+00:00"
   }
 }
