@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:58:49+00:00",
+  "updated_at": "2026-12-16T23:00:16+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-8dab79e6cf44747f8f",
+      "date": "2026-12-14",
+      "country": "us",
+      "region": "global",
+      "type": "گزارش استقرار",
+      "sensitive": true,
+      "title": "انتشار گزارش دوره‌ای ناوگروه‌های آمریکا",
+      "original_title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026"
+    },
+    {
+      "id": "usni-5efa1a1d49594329b4",
+      "date": "2026-12-14",
+      "country": "uk",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway"
+    },
     {
       "id": "usni-aa81d3703d13230b16",
       "date": "2026-12-11",
