@@ -12697,9 +12697,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/isna94/419022",
@@ -12724,9 +12725,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/tehranpress1/134456",
@@ -12752,9 +12754,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/tehranpress1/134457",
@@ -12778,9 +12781,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/tehranpress1/134458",
@@ -12806,9 +12810,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-18T22:35:32.030540+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/134460",
@@ -12832,9 +12837,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-18T22:35:32.030540+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/134461",
@@ -13355,7 +13361,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-18T22:35:29.299050+00:00",
+  "saved_at": "2026-12-18T22:35:32.030559+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-18T22:34:43.014870+00:00",
     "tehran_tel": "2026-12-18T22:34:43.014870+00:00",
