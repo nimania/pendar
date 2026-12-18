@@ -12573,9 +12573,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-18T15:46:07.946720+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/isna94/419013",
@@ -12601,7 +12602,7 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "expired",
       "detected_at": "2026-12-18T15:46:07.946720+00:00",
       "other_sources": [
         {
@@ -12612,7 +12613,8 @@
           "name": "تهران‌پرس",
           "url": "https://t.me/tehranpress1/134452"
         }
-      ]
+      ],
+      "review_reason": "old_news_not_sent"
     },
     {
       "url": "https://t.me/tehranpress1/134451",
@@ -12698,9 +12700,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-18T20:33:36.742544+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/134455",
@@ -12721,9 +12724,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-18T18:51:39.395548+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-18T20:33:36.742544+00:00"
     },
     {
       "url": "https://t.me/irna_1313/486187",
@@ -13350,7 +13354,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-18T20:33:33.420418+00:00",
+  "saved_at": "2026-12-18T20:33:36.742562+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-18T20:31:36.717582+00:00",
     "tehran_tel": "2026-12-18T20:31:36.717582+00:00",
