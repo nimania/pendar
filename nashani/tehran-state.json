@@ -2,15 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/tehranpress1/133526",
-    "https://t.me/isna94/416118",
-    "https://t.me/irna_1313/480084",
-    "https://t.me/irna_1313/480085",
-    "https://t.me/irna_1313/480086",
-    "https://t.me/isna94/416119",
-    "https://www.mehrnews.com/news/7029175/%DA%A9%D8%B4%D9%81-%DB%B3%DB%B4-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%DB%B2-%D9%85%D8%AA%D9%87%D9%85-%D8%AF%D8%B1-%D9%85%D9%84%D8%A7%D8%B1%D8%AF",
-    "https://t.me/tehranpress1/133527",
-    "https://t.me/irna_1313/480087",
     "https://t.me/irna_1313/480088",
     "https://t.me/irna_1313/480089",
     "https://t.me/isna94/416120",
@@ -5001,38 +4992,18 @@
     "https://t.me/mehrnews/442065",
     "https://t.me/mehrnews/442066",
     "https://t.me/mehrnews/442067",
-    "https://t.me/irna_1313/486141"
+    "https://t.me/irna_1313/486141",
+    "https://t.me/isna94/419005",
+    "https://t.me/mehrnews/442068",
+    "https://t.me/irna_1313/486142",
+    "https://t.me/irna_1313/486143",
+    "https://t.me/irna_1313/486144",
+    "https://t.me/irna_1313/486145",
+    "https://t.me/irna_1313/486146",
+    "https://t.me/irna_1313/486147",
+    "https://t.me/irna_1313/486148"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134054",
-      "source_post_id": "134054",
-      "title": "پاسخ حساب ایکس صداوسیما به عکس ساختگی که وزیر خزانه‌داری آمریکا منتشر کرده بود",
-      "excerpt": "پاسخ حساب ایکس صداوسیما به عکس ساختگی که وزیر خزانه‌داری آمریکا منتشر کرده بود تقدیم به وزیر خزانه‌داری آمریکا که علاقه وافری به عکس‌های ساخته شده با هوش مصنوعی دارد. در بلیبورد نوشته شده: مالیات آمریکایی‌ها در راه آبادانی اسرائیل! تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "پاسخ حساب ایکس صداوسیما به عکس ساختگی که وزیر خزانه‌داری آمریکا منتشر کرده بود",
-        "تقدیم به وزیر خزانه‌داری آمریکا که علاقه وافری به عکس‌های ساخته شده با هوش مصنوعی دارد.",
-        "در بلیبورد نوشته شده: مالیات آمریکایی‌ها در راه آبادانی اسرائیل!",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/B1SvP--UdhBuiY83s47SO1tdLXO9h10I4t0tVyDXjb4lYzt8CmgtjPDB9e25bn025n0Pgap3jdd3xDJsxZQxCkQ8ytxvLE-z0sIWCPyZ3mLYdoizloI0l48anK2ieh1U07LhnKSPowzeeg4-ifztORfLyAF0HH44BSSett_qKX8bA2NHL3uDQLbVotst_10nMpsjQwYh062DmJoW2GhhCBz8vM9XYn0Ro1KBUajBE-Ijr4nBYSWEH-CSKDU2LeH2o4E95QU_TC3Dx4-eKbyygzJSxQRTtsK8HbArKnEkUIFu_gDUI6qvuG-sIS8Ey2PeO9eSbmVz5P4dy5dDwEmTRQ.jpg"
-      },
-      "published_at": "2026-12-11T19:33:55+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "67c61909086e8f65",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "review",
-      "review_reason": "visual_report_requires_authorized_media",
-      "detected_at": "2026-12-11T21:27:48.290289+00:00",
-      "other_sources": []
-    },
     {
       "url": "https://t.me/isna94/417919",
       "source_post_id": "417919",
@@ -13311,15 +13282,41 @@
       "status": "ready",
       "detected_at": "2026-12-18T14:06:04.212616+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/486148",
+      "source_post_id": "486148",
+      "title": "ایران در کانون رایزنی‌های دیپلماتیک برلین",
+      "excerpt": "ایران در کانون رایزنی‌های دیپلماتیک برلین پایتخت آلمان امروز (جمعه) در شرایطی به صحنه رایزنی‌های فشرده دوجانبه و چندجانبه وزیران امور خارجه کشورهای اروپایی و منطقه درباره ایران تبدیل شده که تداوم مواضع تنش‌زای برخی طرف‌های اروپایی علیه تهران، چشم‌انداز ثمربخش بودن این تحرکات را با تردید مواجه کرده است.",
+      "paragraphs": [
+        "ایران در کانون رایزنی‌های دیپلماتیک برلین",
+        "پایتخت آلمان امروز (جمعه) در شرایطی به صحنه رایزنی‌های فشرده دوجانبه و چندجانبه وزیران امور خارجه کشورهای اروپایی و منطقه درباره ایران تبدیل شده که تداوم مواضع تنش‌زای برخی طرف‌های اروپایی علیه تهران، چشم‌انداز ثمربخش بودن این تحرکات را با تردید مواجه کرده است."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/MIc_vY1hcWYcM2soZP90JqUneRwb3L3vhcgZuNgj2V7X9rKQCqfTexYRLu00p3JO9rAUEty2RKX0cVfyqipThYAmG5bSHndm8o5-4js4sAZrWf3K0Xi9MNUwRJGNKVzoCrJzr9v5dEaaUlipptrBnOfh3-Nkc7IzpspAkx8Y9I2R9erBq_ZXnI_y0fCZfi3g2Tlf4xJwP8gJ3y00seBiTpHLQAjn07q5yNx22zfISV3jrWSXJgc9yO-X9F8HxmfKrNBj3ZC8dPBmeptoHDoyddar6UkZ71C9kdCO6rj5G257ddOj-EjKhvZ-pxli6YE4Jm3QsFNmmyppHLn0L5F4dA.jpg"
+      },
+      "published_at": "2026-12-18T14:23:56+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "1b70b4ea7243fa57",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-18T14:26:08.084270+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-18T14:07:15.532008+00:00",
+  "saved_at": "2026-12-18T14:26:46.888933+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-18T14:06:04.212616+00:00",
-    "tehran_tel": "2026-12-18T14:06:04.212616+00:00",
-    "irna_1313": "2026-12-18T14:06:04.212616+00:00",
-    "isna94": "2026-12-18T14:06:04.212616+00:00",
-    "mehrnews": "2026-12-18T14:06:04.212616+00:00",
+    "tehranpress1": "2026-12-18T14:26:08.084270+00:00",
+    "tehran_tel": "2026-12-18T14:26:08.084270+00:00",
+    "irna_1313": "2026-12-18T14:26:08.084270+00:00",
+    "isna94": "2026-12-18T14:26:08.084270+00:00",
+    "mehrnews": "2026-12-18T14:26:08.084270+00:00",
     "web_shahr": "2026-12-18T14:06:04.212616+00:00",
     "web_mehr_tehran": "2026-12-18T14:06:04.212616+00:00"
   }
