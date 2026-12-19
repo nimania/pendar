@@ -2,13 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/tehranpress1/133571",
-    "https://t.me/tehranpress1/133572",
-    "https://t.me/tehranpress1/133573",
-    "https://t.me/isna94/416325",
-    "https://t.me/isna94/416326",
-    "https://t.me/isna94/416327",
-    "https://t.me/isna94/416328",
     "https://t.me/tehranpress1/133574",
     "https://t.me/tehranpress1/133575",
     "https://t.me/tehranpress1/133576",
@@ -5001,39 +4994,16 @@
     "https://t.me/irna_1313/486237",
     "https://t.me/irna_1313/486238",
     "https://t.me/irna_1313/486239",
-    "https://t.me/mehrnews/442173"
+    "https://t.me/mehrnews/442173",
+    "https://t.me/irna_1313/486240",
+    "https://t.me/irna_1313/486241",
+    "https://t.me/irna_1313/486242",
+    "https://t.me/mehrnews/442174",
+    "https://t.me/irna_1313/486243",
+    "https://t.me/irna_1313/486253",
+    "https://t.me/irna_1313/486254"
   ],
   "queue": [
-    {
-      "url": "https://t.me/irna_1313/484138",
-      "source_post_id": "484138",
-      "title": "دیدار تیم‌های استقلال و شمس آذر",
-      "excerpt": "دیدار تیم‌های استقلال و شمس آذر تیم فوتبال استقلال عصر شنبه (۲۱ آذر ۱۴۰۵) در دیداری معوقه از هفته یازدهم رقابت‌های لیگ برتر فوتبال، در ورزشگاه شهر قدس تهران میزبان تیم شمس‌آذر قزوین بود که در پایان این مسابقه، استقلال با نتیجه ۲ بر صفر به پیروزی رسید.",
-      "paragraphs": [
-        "دیدار تیم‌های استقلال و شمس آذر",
-        "تیم فوتبال استقلال عصر شنبه (۲۱ آذر ۱۴۰۵) در دیداری معوقه از هفته یازدهم رقابت‌های لیگ برتر فوتبال، در ورزشگاه شهر قدس تهران میزبان تیم شمس‌آذر قزوین بود که در پایان این مسابقه، استقلال با نتیجه ۲ بر صفر به پیروزی رسید."
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/lKMxRxNbUkjO_TGQdkk_n8PkzkzQHK6X-oNm_JBzQ5UWVA3j-u79EjMX83nOKnIy5GUBR6SI-gDQqfMhLWPu0cDjKzpxquqGk8qPzRo_iikKnFHFOJA6WzUm53kBAW0UZEBUfWnGnh9OALBWCi3KTz2AnuzN1UKzteK5ym3irf21mBzrcrvxehAjKZZK8WlXPKbJxSNEd6cJQ40435zHOEgsAjagdhshprcH14XzJ6BEP6Vfheh_Sv0UYbrak131Q8jPNn-I6QhMAPCuRMTP2Gavpm83mkXOKn1o5ohDHZN6OPgxQ04q9272UA2Em5upCM57IErZOzhsage1mhBqBg.jpg"
-      },
-      "published_at": "2026-12-12T23:37:44+00:00",
-      "source": "ایرنا",
-      "source_handle": "irna_1313",
-      "id": "e802a9bb05b3d3bd",
-      "media_repost_allowed": true,
-      "source_hashtag": "ایرنا",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-13T00:39:15.041391+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-13T00:40:11.364081+00:00",
-      "delivery_kind": "photo",
-      "telegram_message_id": 743,
-      "sent_at": "2026-12-13T00:40:16.937579+00:00"
-    },
     {
       "url": "https://t.me/tehranpress1/134120",
       "source_post_id": "134120",
@@ -13385,16 +13355,42 @@
       "status": "ready",
       "detected_at": "2026-12-18T22:34:43.014870+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/mehrnews/442174",
+      "source_post_id": "442174",
+      "title": "حضور دختربچه‌ها در کنار حجت‌الاسلام والمسلمین محمدی گلپایگانی‌ در تجمع میدان انقلاب",
+      "excerpt": "حضور دختربچه‌ها در کنار حجت‌الاسلام والمسلمین محمدی گلپایگانی‌ در تجمع میدان انقلاب جمعه | ۲۷ آذر ماه | ۱۴۰۵",
+      "paragraphs": [
+        "حضور دختربچه‌ها در کنار حجت‌الاسلام والمسلمین محمدی گلپایگانی‌ در تجمع میدان انقلاب",
+        "جمعه | ۲۷ آذر ماه | ۱۴۰۵"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/c39a1f7f7f.mp4?token=h_t2w72K4QtfpA8Ak7q6SBy6kq3DjR9GLMsIETFEcbLmxzZ-z0jlG9m41AElDtsDbOxWhAEbhmwfYZYYG3zOJJ7dlwoY3pjUECvZyZvygi78NRrfuVCEswcquQY-yGWoJsfXoKmFEHXFEaerHNhGUI4K0qOpeQHoK0BkoxxJvzDRg77E1UDJX8YGkVryJs8FjUMH1J7I9Sd8Cu0HxmZNEX6VG6udcwOP3i5h_ybj-CnScdjqlROkVmJWQCsmt-NEUb1cAyLAbRjnpcqV_DXxBmuX_jpiTqqt-lM2aRCH3TItQTX_0i7iAFzq9thkCCgMtcONKhnux9ckM0XB6uWB6g"
+      },
+      "published_at": "2026-12-19T00:35:39+00:00",
+      "source": "مهر",
+      "source_handle": "mehrnews",
+      "id": "eba73be17d462746",
+      "media_repost_allowed": true,
+      "source_hashtag": "مهر",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-19T01:40:16.222211+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-18T23:55:49.769962+00:00",
+  "saved_at": "2026-12-19T01:41:13.543164+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-18T23:54:41.897556+00:00",
-    "tehran_tel": "2026-12-18T23:54:41.897556+00:00",
-    "irna_1313": "2026-12-18T23:54:41.897556+00:00",
-    "isna94": "2026-12-18T23:54:41.897556+00:00",
-    "mehrnews": "2026-12-18T23:54:41.897556+00:00",
-    "web_shahr": "2026-12-18T23:54:41.897556+00:00",
-    "web_mehr_tehran": "2026-12-18T23:54:41.897556+00:00"
+    "tehranpress1": "2026-12-19T01:40:16.222211+00:00",
+    "tehran_tel": "2026-12-19T01:40:16.222211+00:00",
+    "irna_1313": "2026-12-19T01:40:16.222211+00:00",
+    "isna94": "2026-12-19T01:40:16.222211+00:00",
+    "mehrnews": "2026-12-19T01:40:16.222211+00:00",
+    "web_shahr": "2026-12-19T01:40:16.222211+00:00",
+    "web_mehr_tehran": "2026-12-19T01:40:16.222211+00:00"
   }
 }
