@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T23:00:16+00:00",
+  "updated_at": "2026-12-19T09:58:15+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-d92a7cfc7d2d1a3bb2",
+      "date": "2026-12-16",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training"
+    },
     {
       "id": "usni-8dab79e6cf44747f8f",
       "date": "2026-12-14",
