@@ -13393,12 +13393,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-19T01:40:16.222211+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-19T02:42:56.078920+00:00"
     }
   ],
-  "saved_at": "2026-12-19T02:42:52.696215+00:00",
+  "saved_at": "2026-12-19T02:42:56.078942+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-19T02:42:01.586137+00:00",
     "tehran_tel": "2026-12-19T02:42:01.586137+00:00",
