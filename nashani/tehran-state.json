@@ -2,15 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/tehranpress1/133574",
-    "https://t.me/tehranpress1/133575",
-    "https://t.me/tehranpress1/133576",
-    "https://t.me/isna94/416329",
-    "https://t.me/isna94/416330",
-    "https://t.me/Tehran_Tel/115374",
-    "https://t.me/isna94/416332",
-    "https://t.me/Tehran_Tel/115375",
-    "https://t.me/isna94/416333",
     "https://t.me/tehranpress1/133577",
     "https://t.me/isna94/416334",
     "https://t.me/Tehran_Tel/115376",
@@ -5001,7 +4992,16 @@
     "https://t.me/mehrnews/442174",
     "https://t.me/irna_1313/486243",
     "https://t.me/irna_1313/486253",
-    "https://t.me/irna_1313/486254"
+    "https://t.me/irna_1313/486254",
+    "https://t.me/isna94/419058",
+    "https://t.me/mehrnews/442180",
+    "https://t.me/irna_1313/486255",
+    "https://t.me/isna94/419059",
+    "https://t.me/irna_1313/486256",
+    "https://t.me/irna_1313/486257",
+    "https://t.me/irna_1313/486258",
+    "https://t.me/irna_1313/486259",
+    "https://t.me/mehrnews/442181"
   ],
   "queue": [
     {
@@ -13398,14 +13398,14 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-19T01:41:22.428797+00:00",
+  "saved_at": "2026-12-19T02:42:52.696215+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-19T01:40:16.222211+00:00",
-    "tehran_tel": "2026-12-19T01:40:16.222211+00:00",
-    "irna_1313": "2026-12-19T01:40:16.222211+00:00",
-    "isna94": "2026-12-19T01:40:16.222211+00:00",
-    "mehrnews": "2026-12-19T01:40:16.222211+00:00",
-    "web_shahr": "2026-12-19T01:40:16.222211+00:00",
-    "web_mehr_tehran": "2026-12-19T01:40:16.222211+00:00"
+    "tehranpress1": "2026-12-19T02:42:01.586137+00:00",
+    "tehran_tel": "2026-12-19T02:42:01.586137+00:00",
+    "irna_1313": "2026-12-19T02:42:01.586137+00:00",
+    "isna94": "2026-12-19T02:42:01.586137+00:00",
+    "mehrnews": "2026-12-19T02:42:01.586137+00:00",
+    "web_shahr": "2026-12-19T02:42:01.586137+00:00",
+    "web_mehr_tehran": "2026-12-19T02:42:01.586137+00:00"
   }
 }
