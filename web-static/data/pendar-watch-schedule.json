@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:13:56.755051+00:00",
+  "generated_at": "2026-12-20T12:21:54.981817+00:00",
   "channels": [
     {
       "id": "stream-filmnet",
@@ -877,26 +877,6 @@
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     },
     {
-      "channel_id": "tmdb-network-103",
-      "title_fa": "ドラえもん",
-      "start": "2026-12-19T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/65733",
-      "icon": "https://image.tmdb.org/t/p/w500/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1554 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-885",
-      "title_fa": "아는 형님",
-      "start": "2026-12-19T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/70672",
-      "icon": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 556 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
       "channel_id": "digital-world",
       "title_fa": "رقیبان امزیا کینگ",
       "start": "2026-12-27T00:00:00+03:30",
@@ -1605,6 +1585,26 @@
       "icon": "https://image.tmdb.org/t/p/w500/aSthspvVeUdZbPTCXbSoXq8fSnU.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "tmdb-network-885",
+      "title_fa": "아는 형님",
+      "start": "2026-12-26T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/70672",
+      "icon": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 557 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-290",
+      "title_fa": "اینجا همه چیز شروع می‌شود",
+      "start": "2026-12-21T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/112470",
+      "icon": "https://image.tmdb.org/t/p/w500/klq78nWeO12aUVzKIn1Az2vfIAF.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 81 از فصل 3؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     }
   ]
 }
