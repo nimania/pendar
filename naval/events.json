@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T09:58:15+00:00",
+  "updated_at": "2026-12-20T10:02:43+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-9622ebf3e7bf76cd4d",
+      "date": "2026-12-17",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "PLAN’s New Carrier Air Wing Puts on Show for Beijing",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing"
+    },
     {
       "id": "usni-d92a7cfc7d2d1a3bb2",
       "date": "2026-12-16",
