@@ -13215,10 +13215,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-20T07:06:52.419733+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-20T07:07:56.763497+00:00"
+      "reserved_at": "2026-12-20T07:07:56.763497+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 864,
+      "sent_at": "2026-12-20T07:08:00.205228+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/134534",
@@ -13247,10 +13250,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-20T07:06:52.419733+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-20T07:07:56.763497+00:00"
+      "reserved_at": "2026-12-20T07:07:56.763497+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 865,
+      "sent_at": "2026-12-20T07:08:01.864535+00:00"
     },
     {
       "url": "https://shahr.ir/news/89935/%DB%B7%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%A7%D9%88%D8%B7%D9%84%D8%A8-%D8%A2%D8%AA%D8%B4-%D9%86%D8%B4%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D9%86%D8%B5%D8%A8-%D8%B3%D8%A7%D9%84%D8%A7%D9%86%D9%87%DB%B5%DB%B0%DB%B0-%D8%B4%DB%8C%D8%B1",
@@ -13432,7 +13438,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-20T07:07:56.763516+00:00",
+  "saved_at": "2026-12-20T07:08:01.864553+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-20T07:06:52.419733+00:00",
     "tehran_tel": "2026-12-20T07:06:52.419733+00:00",
