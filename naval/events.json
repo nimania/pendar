@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:02:43+00:00",
+  "updated_at": "2026-12-20T19:57:46+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-aaaeff0ffa49dcbfa6",
+      "date": "2026-12-18",
+      "country": "other",
+      "region": "westpac",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "انتشار گزارش تحولات دریایی غرب اقیانوس آرام",
+      "original_title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026"
+    },
+    {
+      "id": "usni-3e0eedcb85fced29d9",
+      "date": "2026-12-18",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test"
+    },
     {
       "id": "usni-9622ebf3e7bf76cd4d",
       "date": "2026-12-17",
