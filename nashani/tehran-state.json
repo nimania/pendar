@@ -2,17 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/438264",
-    "https://t.me/isna94/416964",
-    "https://t.me/mehrnews/438265",
-    "https://t.me/irna_1313/481775",
-    "https://t.me/isna94/416965",
-    "https://t.me/isna94/416966",
-    "https://t.me/isna94/416967",
-    "https://t.me/irna_1313/481782",
-    "https://t.me/isna94/416968",
-    "https://t.me/isna94/416969",
-    "https://t.me/isna94/416970",
     "https://t.me/irna_1313/481783",
     "https://t.me/isna94/416971",
     "https://t.me/isna94/416972",
@@ -5001,39 +4990,20 @@
     "https://t.me/irna_1313/487356",
     "https://t.me/mehrnews/443205",
     "https://t.me/mehrnews/443206",
-    "https://t.me/irna_1313/487357"
+    "https://t.me/irna_1313/487357",
+    "https://t.me/tehranpress1/134595",
+    "https://t.me/irna_1313/487358",
+    "https://t.me/mehrnews/443207",
+    "https://t.me/isna94/419545",
+    "https://t.me/mehrnews/443208",
+    "https://t.me/irna_1313/487359",
+    "https://t.me/mehrnews/443209",
+    "https://t.me/mehrnews/443210",
+    "https://t.me/mehrnews/443211",
+    "https://t.me/mehrnews/443212",
+    "https://t.me/mehrnews/443213"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134363",
-      "source_post_id": "134363",
-      "title": "خاطره بغض‌آلود مرحوم دکتر مرندی از آقای شهید",
-      "excerpt": "خاطره بغض‌آلود مرحوم دکتر مرندی از آقای شهید تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "خاطره بغض‌آلود مرحوم دکتر مرندی از آقای شهید",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/4bd45ffdd2.mp4?token=uWOOcpZtQm2-yOYQjuwfU0pKkcjek_xOHGs0i4ECDlCJ0_F2kRya364EPguOVqgyz1V5VrUQLSj72ciBjfA-YAjViKPDZ5B0sHaQBDtMloxRmbmjiVgWWyZncepj5dLpHu_QjsgdJKVeZ8DUfygZvjuinoqabvCp0w2GKcUkgWaUOQkMW9398cG5pn7XZLXlLGQ-KDi4QUC68OIeRe3l8_yr5NEopUVQoT35eqJwpTIM5unKt4oJgq_7aCnpZBkDSu8sMGBsoL687zz-0As1vOyLFwFMNaE38pVdvqe7RDhiaIUGyoCrG8IeyPmeAuzLnx2YPRLnWAdfqip_pB1ZZA"
-      },
-      "published_at": "2026-12-17T18:28:29+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "2a32d8e074397c68",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-17T18:40:39.090152+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-17T22:32:23.811758+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 802,
-      "sent_at": "2026-12-17T22:32:29.379550+00:00"
-    },
     {
       "url": "https://t.me/isna94/418909",
       "source_post_id": "418909",
@@ -13406,15 +13376,41 @@
       "status": "ready",
       "detected_at": "2026-12-21T17:54:48.776710+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/mehrnews/443209",
+      "source_post_id": "443209",
+      "title": "علی (ع) جانم سر بسته گفته ای غم خود را به گوش چاه...",
+      "excerpt": "علی (ع) جانم سر بسته گفته ای غم خود را به گوش چاه... شعرخوانی سید محمد حسین آل مجتبی شاعر در تجمع شبانه میدان انقلاب",
+      "paragraphs": [
+        "علی (ع) جانم سر بسته گفته ای غم خود را به گوش چاه...",
+        "شعرخوانی سید محمد حسین آل مجتبی شاعر در تجمع شبانه میدان انقلاب"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/8fe65eaee8.mp4?token=m8RMtwsMhgEHmgCKHgBMEhRS75r5NlUpSqVyLcZaX7zUZwR0y_F3Ht1scMTixxTGuVaIeXmQV9dq1yxHteG-cphOHAOWY0mfMeq0N530ALpbV6GSBBu06PGz6hmz4zEV9faboAuKZtHqy65TFG40Ba7IICSsZN810qjvZTSWxWUo0T16SqMbp7geUPnG64dRXOloPRHmj9FEXth4OA07xxjLUMZ6hIWgA88zWJwzVJ5E9TP1LQpaHQvpmKJ3_dfQgVc9wmQZbDAQhE4fztbDcSweoAShmoZTnUBDElYIj7cXejObhdHJ0U4wfkQuybnAbVI7L3-XYkThO-YeF8jvPD-CxJ-ULyLvgL0gVt3o_edqxaA4kSJEqgtTHnd2akbTloLjiFt0-Ts0e31SUwiQNpo54eirLErElpz-pOwr9zp9wVmww6z02q9VryKKpTzG2gWh_q7aYc22AsdbD45v6gfg4sgRBG6OoPDfIZMcmUmXrJRoSQB10z7218-KLX4yGwFFzWbcOdYeiIwklXd5VqWz9pAneOT4iWSICbP8kpLTM424KHydPW5LpHJ_61y_ZvtfX7G4Fo8_cpbpEkMvl0Hg8AbK19Keuj38GrSJJYyhXW9ZlxvEbiHb43WAFOzLH9fuHB1qBQJmKd4pCYBGYP7IrFcKyWunTCl0RwON5lc"
+      },
+      "published_at": "2026-12-21T18:06:36+00:00",
+      "source": "مهر",
+      "source_handle": "mehrnews",
+      "id": "05dc1fa1c45c87ea",
+      "media_repost_allowed": true,
+      "source_hashtag": "مهر",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-21T18:13:45.437996+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-21T17:55:56.133293+00:00",
+  "saved_at": "2026-12-21T18:14:28.424687+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-21T17:54:48.776710+00:00",
-    "tehran_tel": "2026-12-21T17:54:48.776710+00:00",
-    "irna_1313": "2026-12-21T17:54:48.776710+00:00",
-    "isna94": "2026-12-21T17:54:48.776710+00:00",
-    "mehrnews": "2026-12-21T17:54:48.776710+00:00",
+    "tehranpress1": "2026-12-21T18:13:45.437996+00:00",
+    "tehran_tel": "2026-12-21T18:13:45.437996+00:00",
+    "irna_1313": "2026-12-21T18:13:45.437996+00:00",
+    "isna94": "2026-12-21T18:13:45.437996+00:00",
+    "mehrnews": "2026-12-21T18:13:45.437996+00:00",
     "web_shahr": "2026-12-21T17:54:48.776710+00:00",
     "web_mehr_tehran": "2026-12-21T17:54:48.776710+00:00"
   }
