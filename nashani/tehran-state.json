@@ -2,26 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://shahr.ir/news/89316/%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB-%D8%AF%DB%8C%D8%B2%D9%86%DB%8C-%D9%84%D9%86%D8%AF-%D8%A8%D9%88%D9%85%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B2-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86",
-    "https://t.me/isna94/416960",
-    "https://t.me/mehrnews/438257",
-    "https://t.me/isna94/416961",
-    "https://t.me/mehrnews/438258",
-    "https://t.me/Tehran_Tel/115474",
-    "https://t.me/Tehran_Tel/115475",
-    "https://t.me/mehrnews/438259",
-    "https://t.me/mehrnews/438260",
-    "https://t.me/mehrnews/438261",
-    "https://t.me/tehranpress1/133750",
-    "https://t.me/irna_1313/481769",
-    "https://t.me/irna_1313/481770",
-    "https://t.me/irna_1313/481771",
-    "https://t.me/isna94/416962",
-    "https://t.me/mehrnews/438262",
-    "https://t.me/irna_1313/481772",
-    "https://t.me/irna_1313/481773",
-    "https://t.me/mehrnews/438263",
-    "https://t.me/isna94/416963",
     "https://t.me/mehrnews/438264",
     "https://t.me/isna94/416964",
     "https://t.me/mehrnews/438265",
@@ -5001,70 +4981,29 @@
     "https://t.me/tehranpress1/134614",
     "https://t.me/irna_1313/487335",
     "https://t.me/mehrnews/443201",
-    "https://t.me/irna_1313/487345"
+    "https://t.me/irna_1313/487345",
+    "https://t.me/Tehran_Tel/115956",
+    "https://t.me/isna94/419540",
+    "https://t.me/irna_1313/487346",
+    "https://t.me/irna_1313/487347",
+    "https://t.me/mehrnews/443202",
+    "https://t.me/isna94/419541",
+    "https://t.me/irna_1313/487348",
+    "https://t.me/irna_1313/487349",
+    "https://t.me/isna94/419542",
+    "https://t.me/isna94/419543",
+    "https://t.me/irna_1313/487352",
+    "https://t.me/mehrnews/443203",
+    "https://t.me/irna_1313/487353",
+    "https://t.me/irna_1313/487355",
+    "https://t.me/isna94/419544",
+    "https://t.me/mehrnews/443204",
+    "https://t.me/irna_1313/487356",
+    "https://t.me/mehrnews/443205",
+    "https://t.me/mehrnews/443206",
+    "https://t.me/irna_1313/487357"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134361",
-      "source_post_id": "134361",
-      "title": "فرمانده کنترل تردد تنگه هرمز",
-      "excerpt": "فرمانده کنترل تردد تنگه هرمز آمریکایی‌ها برای کشتی‌هایی که از تنگه هرمز عبور کنند، پاداشی چندمیلیون‌دلاری تعیین کرده‌اند. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "فرمانده کنترل تردد تنگه هرمز",
-        "آمریکایی‌ها برای کشتی‌هایی که از تنگه هرمز عبور کنند، پاداشی چندمیلیون‌دلاری تعیین کرده‌اند.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/a0200d4991.mp4?token=TdEWm9YW_cLNun_9YhUeQjQwH4JwBhdzuzK93lx55uOzwodz3Ce_VgrSpuuyzCGsUIxgDXgoquS1Bdz-FxLem660mbgS-u8bMRmIHgnJ3ofib87I3kpwe-m9joCfR2RiZz3W8mwcuqQdwjVzIPuxjphMygMrwokKhzzMpG3AoIod6cAwQfZjI1hMNJbiD5PozzwbaCouNlZZjhZrzEUNJQugfu-j3PuKsrbpLcKcC8FSCAo78Wt38OOY034UAlPtMsxY2N0Im9_OicqKODA0sGt-cyuci4Ut3gcEVyZhAK_eb4Csl5hk3qFQiQZpvwtBL4B1FCJI1uKqQyhFqP1fSQ"
-      },
-      "published_at": "2026-12-17T17:33:59+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "cf148f9f0cb96c33",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-17T18:40:39.090152+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-17T21:32:08.773066+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 800,
-      "sent_at": "2026-12-17T21:32:14.991634+00:00"
-    },
-    {
-      "url": "https://t.me/tehranpress1/134362",
-      "source_post_id": "134362",
-      "title": "لبخند پزشکیان از فضای مجازی به اجتماعات شبانه رسید",
-      "excerpt": "لبخند پزشکیان از فضای مجازی به اجتماعات شبانه رسید تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "لبخند پزشکیان از فضای مجازی به اجتماعات شبانه رسید",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/370113c04a.mp4?token=I1ZkyHS7K_1WKxkImgLaLM1AmZzkbqkxAliInd72pSfzBpUxbL7qBgQE4t9aqQtSfMZ_kda7yo1fzz1V2BzHRiBuIjLujB8t6zK1S8K3HFQcF7bH-ShOTtgYkEMvBgg0dPMHL2yFnj6yvIeU7nwZnJcwxWfB9bRiIeH3YQw9ugUuKVcBYv-nAU_Hn_lmbM5uwFTPEpcM9oyS4auhwa_czfxqfPe_6hMk6_Cf6LLIxODS1XHiY-uxljt12mzOp5ckRSgqipiCetL37lhFqH2Ys2xb98AA48jVzK8P5vjonupa6ANM3GLzGBuSt5qS8qzhZKGFDUC8ceEvpsa0tvI85g"
-      },
-      "published_at": "2026-12-17T17:56:23+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "8014ba92d784c3d0",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-17T18:40:39.090152+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-17T22:32:23.811758+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 801,
-      "sent_at": "2026-12-17T22:32:27.374187+00:00"
-    },
     {
       "url": "https://t.me/tehranpress1/134363",
       "source_post_id": "134363",
@@ -13405,16 +13344,68 @@
       "status": "ready",
       "detected_at": "2026-12-21T17:05:06.364773+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/487347",
+      "source_post_id": "487347",
+      "title": "یلدا؛ رازهای اهورایی در شب تاریک تولد خورشید",
+      "excerpt": "یلدا؛ رازهای اهورایی در شب تاریک تولد خورشید شب یلدا در اسطوره‌های ایرانی، فراتر از جشن پایان پاییز و آغاز زمستان، نمادی از رویارویی روشنایی و تاریکی و نویدبخش زایش دوباره خورشید است؛ آیینی که ایرانیان باستان در آن، با گردهم‌آمدن، افروختن آتش و گستردن سفره میزد، پیروزی اهورا بر اهریمن و نیکی بر بدی را جشن می‌گرفتند.",
+      "paragraphs": [
+        "یلدا؛ رازهای اهورایی در شب تاریک تولد خورشید",
+        "شب یلدا در اسطوره‌های ایرانی، فراتر از جشن پایان پاییز و آغاز زمستان، نمادی از رویارویی روشنایی و تاریکی و نویدبخش زایش دوباره خورشید است؛ آیینی که ایرانیان باستان در آن، با گردهم‌آمدن، افروختن آتش و گستردن سفره میزد، پیروزی اهورا بر اهریمن و نیکی بر بدی را جشن می‌گرفتند."
+      ],
+      "media": {
+        "kind": "video",
+        "url": null
+      },
+      "published_at": "2026-12-21T17:08:38+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "d896ea981dd5a538",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-21T17:54:48.776710+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/487348",
+      "source_post_id": "487348",
+      "title": "جدال مدعیان بسکتبال در بلندترین شب سال",
+      "excerpt": "جدال مدعیان بسکتبال در بلندترین شب سال تیم‌های بسکتبال استقلال تهران، طبیعت اسلامشهر، نفت و گاز گچساران، پاس کردستان، نفت آبادان و کاله مازندران در بلندترین شب سال موفق به کسب پیروزی در هفته ششم لیگ برتر بسکتبال شدند.",
+      "paragraphs": [
+        "جدال مدعیان بسکتبال در بلندترین شب سال",
+        "تیم‌های بسکتبال استقلال تهران، طبیعت اسلامشهر، نفت و گاز گچساران، پاس کردستان، نفت آبادان و کاله مازندران در بلندترین شب سال موفق به کسب پیروزی در هفته ششم لیگ برتر بسکتبال شدند."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/tn0F32XwTU3FaA-_inX2b2o5c_f_yqB0KAFWIhyN3xsqmgtDqb2ha_JR9o49DvwTRys9jq3XmCck4TzuZ8RQ3wCbCvjDMnfkq7Zg_ll_KsJUeEugV_E9fk319QaC2sv-z6LJprwNdDjAp3jrv2EA2pUuhnmJVX_DNKVfG-ASHfbDXtsMd0j-1RmLRr27Ddwf2XDoLELkXhoiFwH236ae3kDvX6Ul8k6pGF57_TbA32wroe4lGLtcnJNnhcGpaP-quqISkUEGyYcul561vOOsfoxr1JPeKr6nk-n3rBYd5fBLn7T7bcWCz0p34h1clJ11re_NDcOHEACrq6PEZGlo3g.jpg"
+      },
+      "published_at": "2026-12-21T17:13:00+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "020e3e14c17ed29a",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-21T17:54:48.776710+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-21T17:06:01.541256+00:00",
+  "saved_at": "2026-12-21T17:55:47.074545+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-21T17:05:06.364773+00:00",
-    "tehran_tel": "2026-12-21T17:05:06.364773+00:00",
-    "irna_1313": "2026-12-21T17:05:06.364773+00:00",
-    "isna94": "2026-12-21T17:05:06.364773+00:00",
-    "mehrnews": "2026-12-21T17:05:06.364773+00:00",
-    "web_shahr": "2026-12-21T17:05:06.364773+00:00",
-    "web_mehr_tehran": "2026-12-21T17:05:06.364773+00:00"
+    "tehranpress1": "2026-12-21T17:54:48.776710+00:00",
+    "tehran_tel": "2026-12-21T17:54:48.776710+00:00",
+    "irna_1313": "2026-12-21T17:54:48.776710+00:00",
+    "isna94": "2026-12-21T17:54:48.776710+00:00",
+    "mehrnews": "2026-12-21T17:54:48.776710+00:00",
+    "web_shahr": "2026-12-21T17:54:48.776710+00:00",
+    "web_mehr_tehran": "2026-12-21T17:54:48.776710+00:00"
   }
 }
