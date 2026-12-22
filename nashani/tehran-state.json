@@ -13386,9 +13386,10 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-21T23:32:47.653402+00:00",
-      "other_sources": []
+      "other_sources": [],
+      "reserved_at": "2026-12-22T01:01:46.395111+00:00"
     },
     {
       "url": "https://t.me/Tehran_Tel/115958",
@@ -13447,7 +13448,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-22T01:01:43.679607+00:00",
+  "saved_at": "2026-12-22T01:01:46.395128+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-22T01:01:13.775001+00:00",
     "tehran_tel": "2026-12-22T01:01:13.775001+00:00",
