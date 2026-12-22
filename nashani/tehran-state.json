@@ -13386,10 +13386,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-21T23:32:47.653402+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-22T01:01:46.395111+00:00"
+      "reserved_at": "2026-12-22T01:01:46.395111+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 902,
+      "sent_at": "2026-12-22T01:01:49.204628+00:00"
     },
     {
       "url": "https://t.me/Tehran_Tel/115958",
@@ -13448,7 +13451,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-22T01:01:46.395128+00:00",
+  "saved_at": "2026-12-22T01:01:49.204647+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-22T01:01:13.775001+00:00",
     "tehran_tel": "2026-12-22T01:01:13.775001+00:00",
