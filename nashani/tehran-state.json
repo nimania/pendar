@@ -2,14 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/isna94/417336",
-    "https://t.me/mehrnews/439034",
-    "https://t.me/mehrnews/439035",
-    "https://t.me/mehrnews/439036",
-    "https://t.me/mehrnews/439037",
-    "https://t.me/isna94/417337",
-    "https://t.me/mehrnews/439038",
-    "https://t.me/irna_1313/482633",
     "https://t.me/irna_1313/482642",
     "https://t.me/isna94/417339",
     "https://t.me/irna_1313/482643",
@@ -5001,60 +4993,17 @@
     "https://t.me/isna94/419785",
     "https://t.me/irna_1313/487912",
     "https://t.me/mehrnews/443723",
-    "https://t.me/irna_1313/487922"
+    "https://t.me/irna_1313/487922",
+    "https://t.me/mehrnews/443724",
+    "https://t.me/irna_1313/487923",
+    "https://t.me/tehranpress1/134725",
+    "https://t.me/mehrnews/443725",
+    "https://t.me/irna_1313/487924",
+    "https://t.me/Tehran_Tel/116000",
+    "https://t.me/isna94/419786",
+    "https://t.me/Tehran_Tel/116001"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134475",
-      "source_post_id": "134475",
-      "title": "حضور رئیس جمهور در مراسم تشییع دکتر مرندی",
-      "excerpt": "حضور رئیس جمهور در مراسم تشییع دکتر مرندی رئیس‌جمهور با حضور در مراسم تشییع پیکر دکتر سیدعلیرضا مرندی در فرهنگستان علوم پزشکی، در کنار جمعی از مسئولان، پزشکان و اعضای جامعه علمی کشور، به این پزشک پیشکسوت ادای احترام کرد. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "حضور رئیس جمهور در مراسم تشییع دکتر مرندی",
-        "رئیس‌جمهور با حضور در مراسم تشییع پیکر دکتر سیدعلیرضا مرندی در فرهنگستان علوم پزشکی، در کنار جمعی از مسئولان، پزشکان و اعضای جامعه علمی کشور، به این پزشک پیشکسوت ادای احترام کرد.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": "https://cdn4.telesco.pe/file/2c59c5b298.mp4?token=F-iT3N6k7XX2wr5IPjdkJRJGRmoTG31N-kSN3dfjaBeoEZvEcaN6sCbpreRVTm7KgogmyqbJvferwlRmUaFsuLWnpneetwuA5Whv7CTBZzUOK-JJPrxtKjv-54MQJEp_4t4Rf7BEJ91AmzN6FicxLkgQxsN2x7rF5j_YAIlxUGlOGN3g821BL4ns0kkq8_7D5GMNuxDor6eVE-LaLHgow_d1Slz6GlfbpAydDozZvVXgjunAhg41wd27WWoMY1XIaiZIx_jnM03G9XRvnKKehiUHiUoy5zGQC_DEBu4tlz17NF8edFk2R-3n3aprFqUfQszsLFQS3g9QDbYUmdfrYw"
-      },
-      "published_at": "2026-12-19T05:14:07+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "b325360752220cfc",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-19T06:59:47.578219+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
-    {
-      "url": "https://shahr.ir/news/89878/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AA%D9%85%D8%A7%DB%8C%D9%84-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%D8%AA%D8%B1%D9%88-%D9%88",
-      "source_post_id": "%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AA%D9%85%D8%A7%DB%8C%D9%84-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%D8%AA%D8%B1%D9%88-%D9%88",
-      "title": "افزایش ۳۰ درصدی تمایل شهروندان در پایتخت به استفاده از مترو و اتوبوس",
-      "excerpt": "نایب رئیس شورای اسلامی شهر تهران از افزایش ۳۰ درصدی تمایل شهروندان به استفاده از مترو و اتوبوس خبر داد و گفت: در خطوط اتوبوس تندرو به ویژه خطوط پرتردد نیز با افزایش ۵۴ درصدی سفر روبه‌رو هستیم.",
-      "paragraphs": [
-        "نایب رئیس شورای اسلامی شهر تهران از افزایش ۳۰ درصدی تمایل شهروندان به استفاده از مترو و اتوبوس خبر داد و گفت: در خطوط اتوبوس تندرو به ویژه خطوط پرتردد نیز با افزایش ۵۴ درصدی سفر روبه‌رو هستیم."
-      ],
-      "published_at": "2026-12-19T05:41:21+00:00",
-      "media": null,
-      "source": "شهر",
-      "source_handle": "web_shahr",
-      "id": "2720f9d1e85cda35",
-      "media_repost_allowed": false,
-      "source_hashtag": "شهر",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-19T06:59:47.578219+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://t.me/tehranpress1/134476",
       "source_post_id": "134476",
@@ -13464,15 +13413,66 @@
       "status": "ready",
       "detected_at": "2026-12-23T15:47:50.350383+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/134725",
+      "source_post_id": "134725",
+      "title": "جدول لیگ برتر پس از پایان روز اول از هفته هفدهم",
+      "excerpt": "جدول لیگ برتر پس از پایان روز اول از هفته هفدهم تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "جدول لیگ برتر پس از پایان روز اول از هفته هفدهم",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/pbsEjfpBS46_I-zgNjKjCYwWchEZwzZLDW7GMdnYqrxhy09CeJx-O1jHxKP968BA8ciMafIFyGSB6dDuxos0UWrmBJPrZs5J6IpyoTQqHd4WyDVg_WOdkpDFe5yuNsXowh9Y3ehAGYC3k9PbDclm5Jm-KnyL99Q4BJcfkvK6rmpvFeZZBitlaM2yx2uahD8ECJmLb_pQmSopQeUPZuahTB0GR-23EXpolRPpLggsGFx7uXYt-tCxVtUzGfZwTu4syOtdeleg2AeLQIf5ECmfoHXAd4iRLfd4udQPDqmDWj6Fn-8KriXjJjzAmQb1Fb5zyQu_C5KwzIaVqHzbPeIXhA.jpg"
+      },
+      "published_at": "2026-12-23T15:54:11+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "c0fd478ad8bc02f4",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-23T16:00:12.229751+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/mehrnews/443725",
+      "source_post_id": "443725",
+      "title": "شوروحال مردم در میدان انقلاب به مناسبت سالروز ولادت امیرالمؤمنین حضرت علی(ع)",
+      "excerpt": "شوروحال مردم در میدان انقلاب به مناسبت سالروز ولادت امیرالمؤمنین حضرت علی(ع)",
+      "paragraphs": [
+        "شوروحال مردم در میدان انقلاب به مناسبت سالروز ولادت امیرالمؤمنین حضرت علی(ع)"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/5349e391b2.mp4?token=WZf-3aLUKBFKdouFLv_D3IoFjxqAzywbRNCYf5Hkra7592MsGNvnD9q5iikJ1tmxdjDxicHWxwvg5bPBMqJ9uj4U_kyCFRn4bkcC9XTEzl81pJrUUpUJ3TCVwHc65mlycPZhwcfBsTDcPLAxrY467dxcisN2MQoM4oRD_dI_ebPOHChu_QYjun0gJTyQSqZjT48iWPnShmJbHgSZFZE7ffKQ9C1pDJs13Xg-vIWFR-tBNb7jZEbltUQJivPjBKYT1c4uVy3nqgCQChOv8M01UkCy2-U11th7sgqE32sjkARcsjSfD97L7_w32UL9esSNx7Tz4hahO4d4kAcMv1FOcQ"
+      },
+      "published_at": "2026-12-23T15:55:24+00:00",
+      "source": "مهر",
+      "source_handle": "mehrnews",
+      "id": "c471da367af8d68e",
+      "media_repost_allowed": true,
+      "source_hashtag": "مهر",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-23T16:00:12.229751+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-23T15:48:54.941839+00:00",
+  "saved_at": "2026-12-23T16:01:08.502497+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-23T15:47:50.350383+00:00",
-    "tehran_tel": "2026-12-23T15:47:50.350383+00:00",
-    "irna_1313": "2026-12-23T15:47:50.350383+00:00",
-    "isna94": "2026-12-23T15:47:50.350383+00:00",
-    "mehrnews": "2026-12-23T15:47:50.350383+00:00",
+    "tehranpress1": "2026-12-23T16:00:12.229751+00:00",
+    "tehran_tel": "2026-12-23T16:00:12.229751+00:00",
+    "irna_1313": "2026-12-23T16:00:12.229751+00:00",
+    "isna94": "2026-12-23T16:00:12.229751+00:00",
+    "mehrnews": "2026-12-23T16:00:12.229751+00:00",
     "web_shahr": "2026-12-23T15:47:50.350383+00:00",
     "web_mehr_tehran": "2026-12-23T10:46:11.441471+00:00"
   }
