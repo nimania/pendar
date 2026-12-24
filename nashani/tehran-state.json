@@ -2,11 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/439553",
-    "https://t.me/mehrnews/439554",
-    "https://t.me/isna94/417629",
-    "https://t.me/isna94/417630",
-    "https://t.me/tehranpress1/133925",
     "https://t.me/isna94/417631",
     "https://t.me/isna94/417632",
     "https://t.me/mehrnews/439555",
@@ -5001,61 +4996,14 @@
     "https://t.me/irna_1313/488196",
     "https://t.me/Tehran_Tel/116027",
     "https://t.me/isna94/419932",
-    "https://t.me/irna_1313/488197"
+    "https://t.me/irna_1313/488197",
+    "https://t.me/irna_1313/488198",
+    "https://t.me/irna_1313/488199",
+    "https://t.me/tehranpress1/134780",
+    "https://t.me/irna_1313/488200",
+    "https://t.me/isna94/419933"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134511",
-      "source_post_id": "134511",
-      "title": "تهران پرس| راهکارهای اصلاح مصرف گاز در محیط کار",
-      "excerpt": "تهران پرس| راهکارهای اصلاح مصرف گاز در محیط کار تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "تهران پرس| راهکارهای اصلاح مصرف گاز در محیط کار",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/VycqAn1g1KEEXOJsEEomua-FG36oxnZYht44jXUe3-wvfG2yHtsWUsNzZvhrMU1B1LFhepOXbXIWFYIxkaVZ6NedwcZWCqlYyeW8H2KS1ZnB0Azvlh66_At6CXx3fZuYKG7y_iSVHiSEtaVoUfB8-OA3axOe-6knFInZDin_zXkDvtx8Zw0nH77D2b0vUFVzc5HilXyN8k18KVsQBj3V0PQL1hhO-YJvHHyiG5TvBghKUD4K6dinRnktTQAhPNdJsgMzVshbmDuGVsa6V_sBX9Xxl_gk7kzArx3TzJd6Nh8mVw20ijTPjybTHksP-V3UP5vVDqkU8wjjxh1cBUjXug.jpg"
-      },
-      "published_at": "2026-12-19T18:50:27+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "5691c80ee4e3fb27",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-19T18:51:47.336989+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
-    {
-      "url": "https://t.me/tehranpress1/134512",
-      "source_post_id": "134512",
-      "title": "ریزش معدن زغال‌سنگ در آزادشهر گلستان یک نفر مبحوس شد",
-      "excerpt": "ریزش معدن زغال‌سنگ در آزادشهر گلستان یک نفر مبحوس شد احمدرضا آدینه فرماندار آزادشهر از ریزش معدن زغال‌سنگ گمانه در حوزه این شهرستان خبر داد و گفت: براثر این حادثه که شنبه شب رخ داد یک معدنکار محبوس شده که نیروهای امدادی درحال نجات وی هستند. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "ریزش معدن زغال‌سنگ در آزادشهر گلستان یک نفر مبحوس شد",
-        "احمدرضا آدینه فرماندار آزادشهر از ریزش معدن زغال‌سنگ گمانه در حوزه این شهرستان خبر داد و گفت: براثر این حادثه که شنبه شب رخ داد یک معدنکار محبوس شده که نیروهای امدادی درحال نجات وی هستند.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": null,
-      "published_at": "2026-12-19T18:51:02+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "2c352a1a5d6960ec",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-19T18:51:47.336989+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://t.me/tehranpress1/134513",
       "source_post_id": "134513",
@@ -13479,15 +13427,69 @@
       "status": "review",
       "detected_at": "2026-12-24T16:29:28.208150+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/488198",
+      "source_post_id": "488198",
+      "title": "بسته خبری ایرنا: مهم‌ترین خبرهای عصر امروز پنجشنبه ۳ دی ۱۴۰۵",
+      "excerpt": "بسته خبری ایرنا: مهم‌ترین خبرهای عصر امروز پنجشنبه ۳ دی ۱۴۰۵ تجهیز تمام یگان های رزم زمینی و دریایی ارتش به جنگ افزاری نوین ثبت‌نام بیش از ۱۱۵ هزار متقاضی شرکت در آزمون کارشناسی ارشد ۱۴۰۶ مرور آخرین وضعیت روابط دوجانبه و مسایل بین المللی در گفتگوی تلفنی پزشکیان و مکرون قالیباف: محور اصلی همه‌ی پیروزی ها ولایت فقیه است پزشکیان: گفت‌وگوی ادیان و تمدن‌ها و مقابله با یکجانبه‌گرایی از مسیرهای تحقق صلح است",
+      "paragraphs": [
+        "بسته خبری ایرنا: مهم‌ترین خبرهای عصر امروز پنجشنبه ۳ دی ۱۴۰۵",
+        "تجهیز تمام یگان های رزم زمینی و دریایی ارتش به جنگ افزاری نوین",
+        "ثبت‌نام بیش از ۱۱۵ هزار متقاضی شرکت در آزمون کارشناسی ارشد ۱۴۰۶",
+        "مرور آخرین وضعیت روابط دوجانبه و مسایل بین المللی در گفتگوی تلفنی پزشکیان و مکرون",
+        "قالیباف: محور اصلی همه‌ی پیروزی ها ولایت فقیه است",
+        "پزشکیان: گفت‌وگوی ادیان و تمدن‌ها و مقابله با یکجانبه‌گرایی از مسیرهای تحقق صلح است"
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/aPft1AmQXka7yeXYa90xAfojP4xO6Dt50ju3ajuH4cAhyVnq4rxlwQ5E2j4bGIs0A5lwlXL_LbkKU8ayXkxxz1w8xAEBIq-e1I8SmXW5QirNQLk7Hw2G4UWQpqAP12Tt_9vou8pUN2-NJecISxpFmXhdtb3yg26IhKi9b3CrFgYHiewiviWb2XnGm5Qtgh1liDIe_nugmGwOwvLU8AGFwm0RNdnpSx7IRbXjdej7sIXpAtgLXIc2_dYcAsN8zv9RQ8U5Ulvu2Nu0Oi7EvdWipGNSkrVac73vkt76Gs7Yia0SABjIPeK8AacQbFaO5WWruvFYsvNz952Irc2Cm4nCwg.jpg"
+      },
+      "published_at": "2026-12-24T16:30:02+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "fcaead6cae120d6c",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-24T16:48:14.632422+00:00",
+      "other_sources": []
+    },
+    {
+      "url": "https://t.me/tehranpress1/134780",
+      "source_post_id": "134780",
+      "title": "پلمب پردیس سینمایی خلیج‌فارس اهواز به دستور دادستان مرکز خوزستان",
+      "excerpt": "پلمب پردیس سینمایی خلیج‌فارس اهواز به دستور دادستان مرکز خوزستان در پی انتشار تصاویری مبنی بر خوانندگی یک زن بدون حجاب در پردیس سینمایی خلیج‌فارس اهواز و حواشی ایجاد شده در فضای مجازی، با دستور دادستان مرکز استان خوزستان محل برگزاری پلمب شد. تهران پرس؛ رسانه تخصصی شهر تهران",
+      "paragraphs": [
+        "پلمب پردیس سینمایی خلیج‌فارس اهواز به دستور دادستان مرکز خوزستان",
+        "در پی انتشار تصاویری مبنی بر خوانندگی یک زن بدون حجاب در پردیس سینمایی خلیج‌فارس اهواز و حواشی ایجاد شده در فضای مجازی، با دستور دادستان مرکز استان خوزستان محل برگزاری پلمب شد.",
+        "تهران پرس؛ رسانه تخصصی شهر تهران"
+      ],
+      "media": null,
+      "published_at": "2026-12-24T16:35:13+00:00",
+      "source": "تهران‌پرس",
+      "source_handle": "tehranpress1",
+      "id": "ea9ffec8f041f419",
+      "media_repost_allowed": false,
+      "source_hashtag": "تهران_پرس",
+      "risk": "sensitive",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "review",
+      "detected_at": "2026-12-24T16:48:14.632422+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-24T16:31:34.112666+00:00",
+  "saved_at": "2026-12-24T16:48:59.941023+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-24T16:29:28.208150+00:00",
-    "tehran_tel": "2026-12-24T16:29:28.208150+00:00",
-    "irna_1313": "2026-12-24T16:29:28.208150+00:00",
-    "isna94": "2026-12-24T16:29:28.208150+00:00",
-    "mehrnews": "2026-12-24T16:29:28.208150+00:00",
+    "tehranpress1": "2026-12-24T16:48:14.632422+00:00",
+    "tehran_tel": "2026-12-24T16:48:14.632422+00:00",
+    "irna_1313": "2026-12-24T16:48:14.632422+00:00",
+    "isna94": "2026-12-24T16:48:14.632422+00:00",
+    "mehrnews": "2026-12-24T16:48:14.632422+00:00",
     "web_shahr": "2026-12-24T16:29:28.208150+00:00",
     "web_mehr_tehran": "2026-12-24T16:29:28.208150+00:00"
   }
