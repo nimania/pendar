@@ -2,14 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/isna94/417674",
-    "https://t.me/mehrnews/439625",
-    "https://t.me/mehrnews/439626",
-    "https://t.me/Tehran_Tel/115596",
-    "https://t.me/isna94/417675",
-    "https://t.me/mehrnews/439627",
-    "https://t.me/isna94/417677",
-    "https://t.me/mehrnews/439628",
     "https://t.me/mehrnews/439629",
     "https://t.me/mehrnews/439630",
     "https://t.me/isna94/417678",
@@ -5001,39 +4993,17 @@
     "https://t.me/isna94/419967",
     "https://t.me/irna_1313/488244",
     "https://t.me/isna94/419968",
-    "https://www.mehrnews.com/news/7048406/%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%DB%B2%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%D8%B9%D8%AA%D8%A7%D8%AF-%D9%85%D8%AA%D8%AC%D8%A7%D9%87%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%DA%A9%D8%B1%D8%AF-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86"
+    "https://www.mehrnews.com/news/7048406/%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%DB%B2%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%D8%B9%D8%AA%D8%A7%D8%AF-%D9%85%D8%AA%D8%AC%D8%A7%D9%87%D8%B1-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%DA%A9%D8%B1%D8%AF-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+    "https://t.me/mehrnews/444049",
+    "https://t.me/irna_1313/488245",
+    "https://t.me/mehrnews/444050",
+    "https://t.me/mehrnews/444052",
+    "https://t.me/isna94/419976",
+    "https://t.me/irna_1313/488246",
+    "https://t.me/mehrnews/444053",
+    "https://t.me/irna_1313/488248"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134533",
-      "source_post_id": "134533",
-      "title": "یکشنبه ۲۹ آذر ۱۴۰۵",
-      "excerpt": "یکشنبه ۲۹ آذر ۱۴۰۵ تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "یکشنبه ۲۹ آذر ۱۴۰۵",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/IkuFEI9cvEvGQRbW7Tbuj-KRy6D9ogOJyrNwaEsjW0GbX4T-VCJNmLk0WylH2Ee5j2c-nnCsV2jc3azII5epm1Z7HTeIP8AB4jezJPJAk_hCII1RRAvbZHTwvRFPVXVNwmF7jDvKXLO55nSyk9dW3IxDLhZZB5tm58pwdhwaMyYPs18lERtlqJPAhGM6JCqB-9Gj3pAoruVAJF8saPWRDZM_B3wzDDCFbWX9YzsgkzU2Q0Bd3-xKllDIIic-6aXDTgak47A592-ROADOdVeX8hMbx1XePvnbpVkVPXs5kvjJXu-OUFYw4dQNRhIP4Z6EDawXFxAio-VthsF0C4ZjJA.jpg"
-      },
-      "published_at": "2026-12-20T03:55:04+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "bc28666873b0f010",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-20T07:06:52.419733+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-20T07:07:56.763497+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 864,
-      "sent_at": "2026-12-20T07:08:00.205228+00:00"
-    },
     {
       "url": "https://t.me/tehranpress1/134534",
       "source_post_id": "134534",
@@ -13490,16 +13460,41 @@
       "status": "ready",
       "detected_at": "2026-12-24T21:34:12.612528+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/mehrnews/444050",
+      "source_post_id": "444050",
+      "title": "دقایقی قبل؛ شعار مردم غیور در تجمع میدان انقلاب در آستانه ۳۰۰ امین شب اجتماعات",
+      "excerpt": "دقایقی قبل؛ شعار مردم غیور در تجمع میدان انقلاب در آستانه ۳۰۰ امین شب اجتماعات",
+      "paragraphs": [
+        "دقایقی قبل؛ شعار مردم غیور در تجمع میدان انقلاب در آستانه ۳۰۰ امین شب اجتماعات"
+      ],
+      "media": {
+        "kind": "video",
+        "url": "https://cdn4.telesco.pe/file/99cc74c317.mp4?token=vIXT02JIQi0DlzWELbDn81u5hZtfFOFH4QlwKVFIcK91JEtRl_o1G931WA2kTgYQU8qadfSjsafWvMVIKM8qlCC6UTjuyBuR1-UNoQJ8UZySA-KJ9ICwChtlKEeneC6lReX3X5f66pu9uoE-JvbdWKJsB9f5lTDMZkiXFs5CtGvfWhAYPnJDeOBylyVELwiho_yMcdEjTf1fHUkfgowJMHmWRmmY-LvPNUk_tDJLRIbIDd0xTfTO4UQISKw3qQU1QzJl1CyHOblYK8FEd3W7GRhGWBi-0b0ilBUGZRod7mDnIUXmT9yWCXgKVWlqJC1_08iGgfTadA6D9cyXsUKQITjifla8uMaPMnbzq-4l5q2vDWyHI1MmUyvrkzhOo1nRbPwG44eZeX5oErxURsjftmOdu4dWjluhe2-TdbLq-R8RJ-wn5CoGY3jjqnd20ozVb-P74ivK1fTzbKIlEZyqcOt6Cr-ceRlDS7B9tj22pujWZXUY1Lru5yT1AFv7aUe8acy_vXXCDcBk25S80maAUBd1RoRNzQI56piPjBMiCOtbH9w6ScUIQSd3JbBMTyFGRxhu1SOK7ZvqW2DrB8eH4li1kPGWBj-XQeRBtixhewx3b7UFaRACGl-fAslgXagvvjA3uTAloeY7uIwAyzQqgfNfc87ZQa9fHfO6-H-3H8A"
+      },
+      "published_at": "2026-12-24T21:48:31+00:00",
+      "source": "مهر",
+      "source_handle": "mehrnews",
+      "id": "2c6168308c694116",
+      "media_repost_allowed": true,
+      "source_hashtag": "مهر",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-24T22:12:37.113265+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-24T21:44:37.027579+00:00",
+  "saved_at": "2026-12-24T22:13:41.568289+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-24T21:41:23.142331+00:00",
-    "tehran_tel": "2026-12-24T21:41:23.142331+00:00",
-    "irna_1313": "2026-12-24T21:41:23.142331+00:00",
-    "isna94": "2026-12-24T21:41:23.142331+00:00",
-    "mehrnews": "2026-12-24T21:41:23.142331+00:00",
-    "web_shahr": "2026-12-24T21:34:12.612528+00:00",
+    "tehranpress1": "2026-12-24T22:12:37.113265+00:00",
+    "tehran_tel": "2026-12-24T22:12:37.113265+00:00",
+    "irna_1313": "2026-12-24T22:12:37.113265+00:00",
+    "isna94": "2026-12-24T22:12:37.113265+00:00",
+    "mehrnews": "2026-12-24T22:12:37.113265+00:00",
+    "web_shahr": "2026-12-24T22:12:37.113265+00:00",
     "web_mehr_tehran": "2026-12-24T21:41:23.142331+00:00"
   }
 }
