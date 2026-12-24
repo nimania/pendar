@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T11:23:29+00:00",
+  "updated_at": "2026-12-24T21:15:05+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-e4bb5438c9323283b6",
+      "date": "2026-12-22",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "Taiwanese Frigate Displays New Domestic Vertical Launching System",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system"
+    },
     {
       "id": "usni-60833c073903314d5b",
       "date": "2026-12-21",
