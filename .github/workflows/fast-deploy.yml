@@ -1,67 +1,11 @@
 name: Fast Deploy Pendar UI
 # Manual homepage refresh requested on 2026-10-22; retain scheduled and collector-triggered publication.
 # Lightweight news + figures publication. Heavy catalog rebuilding is manual-only.
+# TEMPORARY database incident hold (2026-12-25). Manual recovery remains available.
+# Restore original triggers from eca6fb841c2ab257ca373d23647e01f6bd3c7cc2 only after verified recovery.
 on:
   workflow_dispatch:
-  schedule:
-    # Rebuild the vetted homepage at :05 and :35 UTC; GitHub can delay schedules.
-    - cron: "5,35 * * * *"
-  workflow_run:
-    workflows: ["Collect Pendar News (independent)", "Collect Pendar Figures (independent)", "Refresh weather and air quality", "Google Trends Iran Collector"]
-    types: [completed]
-  push:
-    branches: [main]
-    paths:
-      - "web-static/**"
-      - "backend/data/editorial-recaps.json"
-      - "backend/data/karname.json"
-      - "karname/daftar.md"
-      - "backend/scripts/build_karname.py"
-      - "karname/imports/**"
-      - ".github/workflows/fast-deploy.yml"
-      - "backend/tests/test_editorial_report_ui.js"
-      - "backend/tests/test_karname_publish.py"
-      - "backend/tests/test_karname_scenarios.js"
-      - "backend/scripts/publish_karname_data.py"
-      - "backend/scripts/prepare_priority_site.py"
-      - "backend/tests/test_front_page_desk.js"
-      - "backend/tests/test_home_feature_categories.js"
-      - "backend/tests/test_home_pulse_and_thumbnails.js"
-      - "backend/tests/test_trends_home_cards.py"
-      - "backend/tests/test_story_shell_refresh.py"
-      - "backend/scripts/refresh_story_shells.py"
-      - "backend/scripts/refresh_figure_shells.py"
-      - "backend/scripts/publish_story_permalinks.py"
-      - "backend/tests/test_story_permalink_publishing.py"
-      - "backend/tests/test_figure_shell_refresh.py"
-      - "backend/scripts/prepare_priority_site.py"
-      - "backend/scripts/verify_direct_routes.py"
-      - "backend/scripts/publish_editorial_story_sitemap.py"
-      - "backend/scripts/prerender_editorial_story_shells.py"
-      - "backend/tests/test_prerender_editorial_story_shells.py"
-      - "backend/tests/test_editorial_story_sitemap.py"
-      - "backend/tests/test_verify_direct_routes.py"
-      - "backend/scripts/audit_pages_size.py"
-      - "backend/scripts/build_iran_scenario_radar.py"
-      - "backend/scripts/build_iran_scenario_pages.py"
-      - "backend/scripts/publish_iran_radar_live.py"
-      - "backend/scripts/configure_iran_radar_live.py"
-      - "backend/scripts/restore_core_site_data.py"
-      - "backend/scripts/validate_site_integrity.py"
-      - "backend/scripts/trends_seo.py"
-      - "backend/scripts/publish_google_trends.py"
-      - "backend/scripts/publish_statement_recaps.py"
-      - "backend/tests/test_statement_recaps.py"
-      - "backend/scripts/publish_editorial_handles.py"
-      - "backend/scripts/trends_magazine.py"
-      - "backend/scripts/trends_media.py"
-      - "backend/scripts/trends_topics.py"
-      - "backend/scripts/trends_context.py"
-      - "backend/scripts/trends_enrichment.py"
-      - "backend/tests/test_trends_enrichment.py"
-      - "backend/tests/test_trends_topics.py"
-      - "backend/tests/test_google_trends_presentation.py"
-      - "backend/tests/test_trends_home_cards.py"
+
 permissions:
   actions: read
   contents: read

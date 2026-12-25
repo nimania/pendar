@@ -1,9 +1,9 @@
 name: Pendar Safe Collector Recovery
 
+# TEMPORARY database incident hold (2026-12-25). Manual recovery remains available.
+# Restore original triggers from eca6fb841c2ab257ca373d23647e01f6bd3c7cc2 only after verified recovery.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "49 * * * *"
 
 permissions:
   actions: write

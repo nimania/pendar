@@ -1,11 +1,9 @@
 name: Collect Pendar Figures (independent)
+# TEMPORARY database incident hold (2026-12-25). Manual recovery remains available.
+# Restore original triggers from eca6fb841c2ab257ca373d23647e01f6bd3c7cc2 only after verified recovery.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/workflows/figures-refresh.yml", "backend/scripts/collect_figure_sources.py", "backend/scripts/collect_external_figures.py", "backend/tests/test_videos_consumer.py"]
-  schedule:
-    - cron: "11,41 * * * *"
+
 permissions:
   contents: read
   actions: read
@@ -49,6 +47,17 @@ jobs:
           restore-keys: |
             pendar-figure-history-
             jankalam-extfig-
+      - name: Verify restored historical database before writes
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          db = Path('backend/build.db')
+          assert db.is_file() and db.stat().st_size>0, 'Missing historic SQLite database; do not initialize an empty replacement'
+          with sqlite3.connect(db.resolve().as_uri()+'?mode=ro', uri=True) as con:
+              assert con.execute('PRAGMA integrity_check').fetchall()==[('ok',)], 'Malformed SQLite archive; do not modify or create a new cache'
+              assert con.execute("select count(*) from stories where status='published'").fetchone()[0]>=10000, 'Historical archive below 10000-story minimum'
+          PY
       - name: Collect and export figure statements
         working-directory: backend
         env:
@@ -65,6 +74,21 @@ jobs:
           python -m scripts.collect_figure_sources
           python -m scripts.collect_external_figures
           python -m scripts.export_static
+      - name: Verify SQLite integrity before cache save or publication
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          db = Path('backend/build.db')
+          assert db.is_file() and db.stat().st_size>0, 'Missing historic SQLite database'
+          # All collector writer processes have exited. Refuse an uncheckpointed WAL,
+          # since the existing cache path intentionally contains only the main file.
+          wal = db.with_name(db.name + '-wal')
+          assert not wal.exists() or wal.stat().st_size == 0, 'Uncheckpointed SQLite WAL; do not cache main database alone'
+          with sqlite3.connect(db.resolve().as_uri()+'?mode=ro', uri=True) as con:
+              assert con.execute('PRAGMA integrity_check').fetchall()==[('ok',)], 'Malformed SQLite database; refusing cache/publication'
+              assert con.execute("select count(*) from stories where status='published'").fetchone()[0]>=10000, 'Historical archive below 10000-story minimum'
+          PY
       - name: Validate and package figures
         run: |
           python - <<'PY'
@@ -99,13 +123,13 @@ jobs:
           print(meta,flush=True)
           PY
       - name: Save independent figure database
-        if: always()
+        if: success()
         uses: actions/cache/save@v4
         with:
           path: backend/build.db
           key: pendar-figures-db-${{ github.run_id }}
       - name: Save figure history for next run
-        if: always()
+        if: success()
         uses: actions/cache/save@v4
         with:
           path: |

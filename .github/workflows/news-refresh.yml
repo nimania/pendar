@@ -1,14 +1,9 @@
 name: Collect Pendar News (independent)
 
+# TEMPORARY database incident hold (2026-12-25). Manual recovery remains available.
+# Restore original triggers from eca6fb841c2ab257ca373d23647e01f6bd3c7cc2 only after verified recovery.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "7,22,37,52 * * * *"
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/news-refresh.yml"
-      - "backend/scripts/build_editorial_reports.py"
 
 # 2026-10-10 Gemini API billing retry; preserve existing pipeline.
 # Manual recovery request 2026-10-12: push only to trigger the existing independent collector.
@@ -42,6 +37,17 @@ jobs:
           restore-keys: |
             pendar-news-db-
             jankalam-db-
+      - name: Verify restored historical database before writes
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          db = Path('backend/build.db')
+          assert db.is_file() and db.stat().st_size>0, 'Missing historic SQLite database; do not initialize an empty replacement'
+          with sqlite3.connect(db.resolve().as_uri()+'?mode=ro', uri=True) as con:
+              assert con.execute('PRAGMA integrity_check').fetchall()==[('ok',)], 'Malformed SQLite archive; do not modify or create a new cache'
+              assert con.execute("select count(*) from stories where status='published'").fetchone()[0]>=10000, 'Historical archive below 10000-story minimum'
+          PY
       - name: Collect, cluster, synthesize and export news
         working-directory: backend
         env:
@@ -58,6 +64,21 @@ jobs:
           python -m scripts.export_static
           python -m scripts.build_editorial_reports
           NEWS_DB_PATH=build.db NEWS_HEALTH_OUT=public/data/news-health.json python scripts/export_news_health.py
+      - name: Verify SQLite integrity before cache save or publication
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          db = Path('backend/build.db')
+          assert db.is_file() and db.stat().st_size>0, 'Missing historic SQLite database'
+          # All collector writer processes have exited. Refuse an uncheckpointed WAL,
+          # since the existing cache path intentionally contains only the main file.
+          wal = db.with_name(db.name + '-wal')
+          assert not wal.exists() or wal.stat().st_size == 0, 'Uncheckpointed SQLite WAL; do not cache main database alone'
+          with sqlite3.connect(db.resolve().as_uri()+'?mode=ro', uri=True) as con:
+              assert con.execute('PRAGMA integrity_check').fetchall()==[('ok',)], 'Malformed SQLite database; refusing cache/publication'
+              assert con.execute("select count(*) from stories where status='published'").fetchone()[0]>=10000, 'Historical archive below 10000-story minimum'
+          PY
       - name: Validate independently generated news
         run: |
           python - <<'PY'
@@ -75,7 +96,7 @@ jobs:
           print(f"Validated {len(stories)} stories at {meta['built_iso']}")
           PY
       - name: Save independent news database
-        if: always()
+        if: success()
         uses: actions/cache/save@v4
         with:
           path: backend/build.db
