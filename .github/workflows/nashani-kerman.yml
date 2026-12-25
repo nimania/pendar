@@ -1,28 +1,6 @@
 name: Nashani Kerman city-news radar
 
 on:
-  schedule:
-    # Offset from minute zero to reduce collisions with high-volume scheduled workflows.
-    # GitHub cron is best-effort, not a hard five-minute timer.
-    - cron: '2-59/5 * * * *'
-  workflow_run:
-    # Independent fallback wake-ups from existing Pendar workflows.
-    # No reverse dependency and no workflow in this list is triggered by Nashani.
-    workflows:
-      - "Collect Pendar News (independent)"
-      - "Pendar Safe Collector Recovery"
-      - "Fast Deploy Pendar UI"
-      - "Google Trends Iran Collector"
-    types: [completed]
-  push:
-    paths:
-      - '.github/workflows/nashani-kerman.yml'
-      - 'nashani/runner.py'
-      - 'nashani/sources.json'
-  pull_request:
-    paths:
-      - 'nashani/**'
-      - '.github/workflows/nashani-kerman.yml'
   workflow_dispatch:
     inputs:
       approve_id:
