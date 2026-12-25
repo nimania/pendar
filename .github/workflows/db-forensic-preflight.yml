@@ -1,0 +1,30 @@
+name: Pendar database forensic preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [repair/pendar-db-20261225]
+    paths:
+      - ".github/workflows/db-forensic-preflight.yml"
+      - "backend/scripts/db_forensic_preflight.py"
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Test read-only inventory logic
+        run: python backend/scripts/db_forensic_preflight.py --self-test
+      - name: Restore exact known original cache, read only
+        uses: actions/cache/restore@v4
+        with:
+          path: backend/build.db
+          key: pendar-news-db-51710838143
+          fail-on-cache-miss: true
+      - name: Inspect archive and try REINDEX only on separate copy
+        run: python backend/scripts/db_forensic_preflight.py
+# This preflight has no deployment, external services, secrets, cache save, or artifact upload.
