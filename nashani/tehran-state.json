@@ -12885,10 +12885,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-25T16:34:58.792512+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-25T21:16:35.128453+00:00"
+      "reserved_at": "2026-12-25T21:16:35.128453+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 973,
+      "sent_at": "2026-12-25T21:16:39.545287+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/134870",
@@ -12915,10 +12918,13 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-25T16:34:58.792512+00:00",
       "other_sources": [],
-      "reserved_at": "2026-12-25T21:16:35.128453+00:00"
+      "reserved_at": "2026-12-25T21:16:35.128453+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 974,
+      "sent_at": "2026-12-25T21:16:41.596251+00:00"
     },
     {
       "url": "https://t.me/tehranpress1/134872",
@@ -13520,7 +13526,7 @@
       "other_sources": []
     }
   ],
-  "saved_at": "2026-12-25T21:16:35.128503+00:00",
+  "saved_at": "2026-12-25T21:16:41.596268+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-25T21:15:28.335701+00:00",
     "tehran_tel": "2026-12-25T21:15:28.335701+00:00",
