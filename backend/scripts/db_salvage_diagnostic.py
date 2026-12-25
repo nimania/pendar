@@ -6,6 +6,8 @@ import shutil
 import sqlite3
 import subprocess
 import tempfile
+import gzip
+from urllib.request import Request, urlopen
 
 def report(check, **kwargs):
     print(json.dumps({'check':check, **kwargs},sort_keys=True),flush=True)
@@ -50,6 +52,7 @@ def describe(label, value, source=None):
                     compared_tables=len(counts),
                     lost_and_found_rows=value['counts'].get('lost_and_found',0))
     report(label,**data)
+    report(label+'_table_counts',counts=value['counts'],unreadable=value['unreadable'])
 
 original=pathlib.Path('backend/build.db')
 if not original.is_file():
@@ -102,6 +105,44 @@ with tempfile.TemporaryDirectory(prefix='pendar-repair-') as name:
         try:
             salvaged=inventory(recovered)
             describe('salvage_candidate',salvaged,before)
+            with ro(original) as src:
+                # Root page names are schema metadata, not record contents.
+                roots={r[0]:r[1] for r in src.execute("select rootpage,name from sqlite_schema where rootpage>0")}
+            with ro(recovered) as con:
+                if salvaged['counts'].get('lost_and_found'):
+                    columns=[row[1] for row in con.execute('pragma table_info(lost_and_found)')]
+                    if 'rootpgno' in columns and 'nfield' in columns:
+                        groups=[{'rootpgno':root,'schema_name':roots.get(root),'nfield':fields,'rows':n} for root,fields,n in con.execute('select rootpgno,nfield,count(*) from lost_and_found group by rootpgno,nfield order by rootpgno,nfield')]
+                        report('orphan_row_groups',groups=groups)
+                story_ids={str(row[0]) for row in con.execute("select id from stories where status='published'")}
+            def get_json(url):
+                req=Request(url,headers={'User-Agent':'PendarArchiveRepair/1.0','Cache-Control':'no-cache'})
+                with urlopen(req,timeout=45) as response:
+                    data=response.read(100*1024*1024+1)
+                if len(data)>100*1024*1024:
+                    raise ValueError('compressed snapshot beyond bounded limit')
+                if data.startswith(b'\x1f\x8b'):
+                    import io
+                    with gzip.GzipFile(fileobj=io.BytesIO(data)) as g:
+                        data=g.read(300*1024*1024+1)
+                    if len(data)>300*1024*1024:
+                        raise ValueError('snapshot beyond bounded limit')
+                return json.loads(data)
+            for label,url in (
+                ('pendar_live_export','https://pendar.io/data/news-export.json.gz'),
+                ('jankalam_pinned_snapshot','https://raw.githubusercontent.com/nimania/jan-kalam/46710ea57115348c539b9d842c5ccd6604858f59/data/snapshot.json.gz')
+            ):
+                try:
+                    data=get_json(url)
+                    if label=='pendar_live_export':
+                        assert data.get('version')==1 and isinstance(data.get('stories'),dict)
+                        ids={str(i) for i in data['stories']}
+                    else:
+                        excluded=set(data.get('pendar-reports.json',{}))
+                        ids={str(row['id']) for key,row in data.items() if key.startswith('story/') and key.endswith('.json') and isinstance(row,dict) and row.get('id')} - excluded
+                    report(label,stories_in_baseline=len(ids),in_recovered=len(ids&story_ids),missing_from_recovered=len(ids-story_ids),recovered_only=len(story_ids-ids))
+                except Exception as exc:
+                    report(label,available=False,error_type=type(exc).__name__)
         except sqlite3.Error as exc:
             report('salvage_candidate_unreadable',error_type=type(exc).__name__)
     with original.open('rb') as f:
