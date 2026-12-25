@@ -2,20 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/mehrnews/439789",
-    "https://t.me/mehrnews/439790",
-    "https://t.me/isna94/417779",
-    "https://t.me/isna94/417780",
-    "https://t.me/tehranpress1/133995",
-    "https://t.me/isna94/417781",
-    "https://t.me/Tehran_Tel/115633",
-    "https://t.me/mehrnews/439791",
-    "https://t.me/mehrnews/439792",
-    "https://t.me/tehranpress1/133996",
-    "https://t.me/mehrnews/439793",
-    "https://t.me/mehrnews/439794",
-    "https://t.me/isna94/417782",
-    "https://t.me/isna94/417783",
     "https://t.me/tehranpress1/133997",
     "https://t.me/mehrnews/439795",
     "https://t.me/isna94/417784",
@@ -5001,36 +4987,23 @@
     "https://t.me/irna_1313/488319",
     "https://t.me/mehrnews/444099",
     "https://t.me/mehrnews/444106",
-    "https://t.me/irna_1313/488320"
+    "https://t.me/irna_1313/488320",
+    "https://www.mehrnews.com/news/7051293/%D8%A7%D9%86%D8%A8%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D8%B2-%D8%B4%D9%86%D8%A7%D8%B3%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86-%D8%AA%D8%A7-%D8%B4%D9%85%D8%A7%D8%B1%D8%B4-%D9%88%D8%A7%D9%82%D8%B9%DB%8C",
+    "https://t.me/mehrnews/444107",
+    "https://t.me/mehrnews/444108",
+    "https://t.me/isna94/420013",
+    "https://t.me/isna94/420014",
+    "https://t.me/irna_1313/488321",
+    "https://t.me/irna_1313/488322",
+    "https://t.me/mehrnews/444109",
+    "https://t.me/mehrnews/444110",
+    "https://t.me/mehrnews/444111",
+    "https://t.me/mehrnews/444112",
+    "https://t.me/isna94/420015",
+    "https://t.me/irna_1313/488323",
+    "https://www.mehrnews.com/news/7052774/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D8%B4%D8%AF"
   ],
   "queue": [
-    {
-      "url": "https://t.me/irna_1313/486742",
-      "source_post_id": "486742",
-      "title": "چمران برای ششمین سال، رییس شورای شهر تهران ماند",
-      "excerpt": "چمران برای ششمین سال، رییس شورای شهر تهران ماند با برگزاری انتخابات هیات رییسه شورای شهر تهران، مهدی چمران به عنوان رییس شهر تهران با ۲۱ رای و پرویز سروری بعنوان نایب رییس با ۱۵ رای انتحاب شدند.",
-      "paragraphs": [
-        "چمران برای ششمین سال، رییس شورای شهر تهران ماند",
-        "با برگزاری انتخابات هیات رییسه شورای شهر تهران، مهدی چمران به عنوان رییس شهر تهران با ۲۱ رای و پرویز سروری بعنوان نایب رییس با ۱۵ رای انتحاب شدند."
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/r8s0LeKbBV4amLipalkwBUGZB1_RaupkfFNTFArwBTam6PteJAY6XiegKFS3lqeVVoOe3fAQYYWV2_RZSjUu7MDE3cZ2A8TiLtl-e-KT4SRakkplwaI2UsikQDKnrdOdpROTbOcd1LoHBw_PHqWxmZbqIYONQLPFWsAe_36wgzzbW1hUHxjjkpqu7Gh_Lc_gXfNtZIfReuHECV6xZidm8LduAcgXzhtSU58E8S4eAFwZzTeQHfsIJXMDd0JRpbKv1vkYXuqBr3N09i2U9CCd0NAQzleHHjjz9TpBYxxto7NSD7B11y-D6EERabcIfg3iiKlAuniuy6VhJo3KIgvHHw.jpg"
-      },
-      "published_at": "2026-12-20T07:59:15+00:00",
-      "source": "ایرنا",
-      "source_handle": "irna_1313",
-      "id": "b9446f02d8c3ec7a",
-      "media_repost_allowed": true,
-      "source_hashtag": "ایرنا",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "expired",
-      "detected_at": "2026-12-20T08:08:38.633477+00:00",
-      "other_sources": [],
-      "review_reason": "old_news_not_sent"
-    },
     {
       "url": "https://t.me/mehrnews/442644",
       "source_post_id": "442644",
@@ -13506,16 +13479,45 @@
       "status": "review",
       "detected_at": "2026-12-25T08:38:27.638940+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/isna94/420013",
+      "source_post_id": "420013",
+      "title": "ماندگاری آلودگی هوا در شهرهای صنعتی تا یکشنبه",
+      "excerpt": "ماندگاری آلودگی هوا در شهرهای صنعتی تا یکشنبه رئیس مرکز ملی پیش‌بینی هوا در گفت‌و‌گو با ایسنا تا روز یکشنبه، افزایش غلظت آلاینده‌های جوی و کاهش کیفیت هوا در شهرهای پرجمعیت و صنعتی همچون تهران، کرج، اصفهان، اراک و تبریز پیش‌بینی می‌شود. بعدازظهر دوشنبه سامانه بارشی جدید وارد می‌شود.",
+      "paragraphs": [
+        "ماندگاری آلودگی هوا در شهرهای صنعتی تا یکشنبه",
+        "رئیس مرکز ملی پیش‌بینی هوا",
+        "در گفت‌و‌گو با ایسنا",
+        "تا روز یکشنبه، افزایش غلظت آلاینده‌های جوی و کاهش کیفیت هوا در شهرهای پرجمعیت و صنعتی همچون تهران، کرج، اصفهان، اراک و تبریز پیش‌بینی می‌شود.",
+        "بعدازظهر دوشنبه سامانه بارشی جدید وارد می‌شود."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/terAG3CyUou5VseNo_PYutf0a493Y5jABLF27mMnVYGBuoslt5z3aa98VxppFRALdlb5g5LketQVsJBlxGBNdDHKHaO2ZbBhrm3XgNgt4Wgg6qLwTEgZ_j6C_MZiZCuaRf--uDlisKwp93qBnpxCbw34lgtKKe7zLzr7_1VXW3F8VywYPFRKga_SjCredRvgNY8zJn-Z9_FBdfTei5dlNvlAt7X2Nb4Os0c88BEsoCrxEivXHfqWFe4kFhvaEUi_tEfrRcEh59nurSZNxLTv6be7T6b8Ky_ODgRp_5nUAiJOLymhhA65Cu_tnUBF3AmzJGqzQerOaIcSEWBSEmzPZA.jpg"
+      },
+      "published_at": "2026-12-25T08:45:09+00:00",
+      "source": "ایسنا",
+      "source_handle": "isna94",
+      "id": "4e68370500dcfc85",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایسنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-25T09:00:14.706461+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-25T08:40:51.636804+00:00",
+  "saved_at": "2026-12-25T09:01:45.003376+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-25T08:38:27.638940+00:00",
-    "tehran_tel": "2026-12-25T08:38:27.638940+00:00",
-    "irna_1313": "2026-12-25T08:38:27.638940+00:00",
-    "isna94": "2026-12-25T08:38:27.638940+00:00",
-    "mehrnews": "2026-12-25T08:38:27.638940+00:00",
+    "tehranpress1": "2026-12-25T09:00:14.706461+00:00",
+    "tehran_tel": "2026-12-25T09:00:14.706461+00:00",
+    "irna_1313": "2026-12-25T09:00:14.706461+00:00",
+    "isna94": "2026-12-25T09:00:14.706461+00:00",
+    "mehrnews": "2026-12-25T09:00:14.706461+00:00",
     "web_shahr": "2026-12-25T08:38:27.638940+00:00",
-    "web_mehr_tehran": "2026-12-25T02:46:56.867277+00:00"
+    "web_mehr_tehran": "2026-12-25T09:00:14.706461+00:00"
   }
 }
