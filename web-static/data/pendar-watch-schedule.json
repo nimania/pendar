@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:08:40.925895+00:00",
+  "generated_at": "2026-12-27T13:21:52.673263+00:00",
   "channels": [
     {
       "id": "stream-filmnet",
@@ -807,7 +807,7 @@
       "platform_type": "world_stream",
       "group": "series",
       "confidence": "aggregated",
-      "logo": "https://image.tmdb.org/t/p/w185/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png"
+      "logo": "https://image.tmdb.org/t/p/w185/fiSyxN8dz0ICDkXOIhgInwHTYIC.png"
     },
     {
       "id": "tmdb-network-60",
@@ -872,16 +872,6 @@
       "date_only": true,
       "source_url": "https://www.themoviedb.org/movie/931285",
       "icon": "https://image.tmdb.org/t/p/w500/u61XP1KBX34uLLYXq9qnO4V75xa.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
-      "title_fa": "Forbidden Fruits",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1450527",
-      "icon": "https://image.tmdb.org/t/p/w500/nSlKzxvXWOeDC9qZiwkhGuTAKkq.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     },
@@ -966,16 +956,6 @@
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     },
     {
-      "channel_id": "tmdb-network-885",
-      "title_fa": "아는 형님",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/70672",
-      "icon": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 557 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
       "channel_id": "tmdb-network-156",
       "title_fa": "런닝맨",
       "start": "2026-12-27T00:00:00+03:30",
@@ -984,16 +964,6 @@
       "icon": "https://image.tmdb.org/t/p/w500/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
       "quality_score": 85,
       "desc_fa": "قسمت 833 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-103",
-      "title_fa": "ドラえもん",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/65733",
-      "icon": "https://image.tmdb.org/t/p/w500/9YqdMXlPTQGLIG67vqZdsPdPC4T.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1555 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
       "channel_id": "tmdb-network-103",
@@ -1044,26 +1014,6 @@
       "icon": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "quality_score": 85,
       "desc_fa": "قسمت 13 از فصل 38؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-4",
-      "title_fa": "Match of the Day",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/224",
-      "icon": "https://image.tmdb.org/t/p/w500/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 34 از فصل 63؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-332",
-      "title_fa": "Match of the Day",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/224",
-      "icon": "https://image.tmdb.org/t/p/w500/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 34 از فصل 63؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
       "channel_id": "digital-world",
@@ -1556,26 +1506,6 @@
       "desc_fa": "قسمت 86 از فصل 3؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
-      "channel_id": "tmdb-network-60",
-      "title_fa": "Jornal Nacional",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/16807",
-      "icon": "https://image.tmdb.org/t/p/w500/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 309 از فصل 58؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-4",
-      "title_fa": "ایست‌اندرز",
-      "start": "2026-12-26T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/1871",
-      "icon": "https://image.tmdb.org/t/p/w500/ETFWCToRFx45vNAsNexh31ufSE.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 208 از فصل 42؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
       "channel_id": "tmdb-network-249",
       "title_fa": "Un si grand soleil",
       "start": "2026-12-28T00:00:00+03:30",
@@ -1642,6 +1572,106 @@
       "date_only": true,
       "source_url": "https://www.themoviedb.org/movie/1226699",
       "icon": "https://image.tmdb.org/t/p/w500/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "tmdb-network-49",
+      "title_fa": "هری پاتر",
+      "start": "2027-01-03T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/224377",
+      "icon": "https://image.tmdb.org/t/p/w500/g6serUsKfSDgsIt3m64zTK6ktr7.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 3 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-103",
+      "title_fa": "相棒",
+      "start": "2027-01-01T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/40663",
+      "icon": "https://image.tmdb.org/t/p/w500/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 9 از فصل 25؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-885",
+      "title_fa": "아는 형님",
+      "start": "2027-01-02T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/70672",
+      "icon": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 558 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-189",
+      "title_fa": "صحنه جرم",
+      "start": "2026-12-27T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/3034",
+      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 30 از فصل 57؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-308",
+      "title_fa": "صحنه جرم",
+      "start": "2026-12-27T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/3034",
+      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 30 از فصل 57؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-571",
+      "title_fa": "صحنه جرم",
+      "start": "2026-12-27T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/3034",
+      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 30 از فصل 57؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-2118",
+      "title_fa": "صحنه جرم",
+      "start": "2026-12-27T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/3034",
+      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 30 از فصل 57؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-60",
+      "title_fa": "Jornal Nacional",
+      "start": "2026-12-28T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/16807",
+      "icon": "https://image.tmdb.org/t/p/w500/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 310 از فصل 58؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-184",
+      "title_fa": "Jeopardy!",
+      "start": "2026-12-28T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/2912",
+      "icon": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 76 از فصل 43؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "Drury Lane",
+      "start": "2026-12-30T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/1780420",
+      "icon": "https://image.tmdb.org/t/p/w500/uvzQLdrIOtlcMve80LdfFdqFazF.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     }
