@@ -644,7 +644,8 @@
       "at": "2026-12-27T21:51:17.129036+03:30"
     },
     "2026-12-28-afternoon-کرمان": {
-      "status": "sending_uncertain",
+      "status": "published",
+      "message_id": 1382,
       "at": "2026-12-28T14:23:48.605206+03:30"
     }
   }
