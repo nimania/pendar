@@ -3,6 +3,23 @@
   "description": "Editorial review queue only; publication requires independent verification and explicit approval.",
   "leads": [
     {
+      "id": "e49ea576ed46c91b7aeb",
+      "channel": "@simorghdata369",
+      "source_url": "https://t.me/simorghdata369/6133",
+      "source_published_at": "2026-12-29T05:32:14+00:00",
+      "headline_hint": "🔴ادعای روزنامه کویتی: محسن رضایی خواستار تغییر فرمانده نیروی قدس شده است",
+      "source_excerpt": "🔴ادعای روزنامه کویتی: محسن رضایی خواستار تغییر فرمانده نیروی قدس شده است روزنامه کویتی «الجریده» به نقل از یک منبع ناشناس در شورای عالی امنیت ملی ایران مدعی شد محسن رضایی، دبیر این شورا، در نامه‌ای به رهبر جمهوری اسلامی خواستار تغییر اسماعیل قاآنی، فرمانده نیروی قدس سپاه، شده است. #️⃣به ادعای این روزنامه، درخواست مذکور پس از دیدار هیئت عراقی به ریاست هادی العامری و با حضور فالح الفیاض مطرح شده و به اعتراض هیئت عراقی به نحوه مدیریت پرونده عراق مربوط است. ⚠️این گزارش هنوز به‌طور مستقل تأیید نشده و هیچ حکم رسمی درباره برکناری یا جایگزینی قاآنی منتشر نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🔋🔋 👉👍👍👍",
+      "first_seen_at": "2026-12-29T07:36:35.967112+00:00",
+      "review_status": "pending",
+      "reviewed_by": "",
+      "approved_at": null,
+      "approved_headline_fa": "",
+      "approved_summary_fa": "",
+      "why_it_matters_fa": "",
+      "independent_sources": [],
+      "review_note": ""
+    },
+    {
       "id": "69f7915c9f7b3a0aa064",
       "channel": "@simorghdata369",
       "source_url": "https://t.me/simorghdata369/6129",
