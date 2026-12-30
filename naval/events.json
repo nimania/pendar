@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:35:33+00:00",
+  "updated_at": "2026-12-30T21:59:37+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-6244dccae8cb9869b5",
+      "date": "2026-12-28",
+      "country": "us",
+      "region": "global",
+      "type": "گزارش استقرار",
+      "sensitive": true,
+      "title": "انتشار گزارش دوره‌ای ناوگروه‌های آمریکا",
+      "original_title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026"
+    },
     {
       "id": "usni-4390306f0ae884cb12",
       "date": "2026-12-25",
