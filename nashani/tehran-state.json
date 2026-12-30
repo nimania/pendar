@@ -13422,7 +13422,7 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "sending_uncertain",
+      "status": "published",
       "detected_at": "2026-12-30T01:40:46.675533+00:00",
       "other_sources": [
         {
@@ -13430,10 +13430,13 @@
           "url": "https://t.me/tehranpress1/135166"
         }
       ],
-      "reserved_at": "2026-12-30T03:45:49.112821+00:00"
+      "reserved_at": "2026-12-30T03:45:49.112821+00:00",
+      "delivery_kind": "text",
+      "telegram_message_id": 1036,
+      "sent_at": "2026-12-30T03:45:52.030058+00:00"
     }
   ],
-  "saved_at": "2026-12-30T03:45:49.112838+00:00",
+  "saved_at": "2026-12-30T03:45:52.030076+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-30T03:44:49.443126+00:00",
     "tehran_tel": "2026-12-30T03:44:49.443126+00:00",
