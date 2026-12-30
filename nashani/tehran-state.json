@@ -13422,17 +13422,18 @@
       "risk": "ordinary",
       "city_confidence": "high",
       "geography": "tehran_city",
-      "status": "ready",
+      "status": "sending_uncertain",
       "detected_at": "2026-12-30T01:40:46.675533+00:00",
       "other_sources": [
         {
           "name": "تهران‌پرس",
           "url": "https://t.me/tehranpress1/135166"
         }
-      ]
+      ],
+      "reserved_at": "2026-12-30T03:45:49.112821+00:00"
     }
   ],
-  "saved_at": "2026-12-30T03:45:46.473525+00:00",
+  "saved_at": "2026-12-30T03:45:49.112838+00:00",
   "source_last_checked": {
     "tehranpress1": "2026-12-30T03:44:49.443126+00:00",
     "tehran_tel": "2026-12-30T03:44:49.443126+00:00",
