@@ -2,21 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/isna94/418941",
-    "https://t.me/irna_1313/485959",
-    "https://t.me/irna_1313/485960",
-    "https://t.me/irna_1313/485961",
-    "https://t.me/mehrnews/441910",
-    "https://t.me/mehrnews/441911",
-    "https://t.me/mehrnews/441912",
-    "https://t.me/mehrnews/441913",
-    "https://t.me/irna_1313/485962",
-    "https://t.me/irna_1313/485963",
-    "https://t.me/irna_1313/485964",
-    "https://t.me/mehrnews/441914",
-    "https://t.me/mehrnews/441915",
-    "https://t.me/isna94/418942",
-    "https://t.me/mehrnews/441916",
     "https://t.me/irna_1313/485965",
     "https://t.me/mehrnews/441917",
     "https://t.me/Tehran_Tel/115831",
@@ -5001,42 +4986,24 @@
     "https://t.me/irna_1313/490585",
     "https://t.me/mehrnews/446145",
     "https://t.me/irna_1313/490586",
-    "https://t.me/irna_1313/490587"
+    "https://t.me/irna_1313/490587",
+    "https://t.me/irna_1313/490591",
+    "https://t.me/irna_1313/490592",
+    "https://t.me/irna_1313/490593",
+    "https://t.me/irna_1313/490594",
+    "https://t.me/irna_1313/490595",
+    "https://t.me/irna_1313/490596",
+    "https://t.me/irna_1313/490597",
+    "https://t.me/irna_1313/490598",
+    "https://t.me/irna_1313/490599",
+    "https://t.me/irna_1313/490600",
+    "https://t.me/irna_1313/490601",
+    "https://t.me/irna_1313/490609",
+    "https://t.me/mehrnews/446146",
+    "https://t.me/irna_1313/490610",
+    "https://t.me/isna94/421101"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134923",
-      "source_post_id": "134923",
-      "title": "تهران از دوشنبه بارانی می‌شود",
-      "excerpt": "تهران از دوشنبه بارانی می‌شود هواشناسی استان تهران سامانۀ بارشی از اواخر وقت روز دوشنبه وارد استان می‌شود. در روزهای آینده به دلیل پایداری شرایط جوی، غلظت آلاینده‌های هوا افزایش می‌یابد و این وضعیت در مناطق پرتردد شهری محسوس‌تر خواهد بود. تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "تهران از دوشنبه بارانی می‌شود",
-        "هواشناسی استان تهران",
-        "سامانۀ بارشی از اواخر وقت روز دوشنبه وارد استان می‌شود.",
-        "در روزهای آینده به دلیل پایداری شرایط جوی، غلظت آلاینده‌های هوا افزایش می‌یابد و این وضعیت در مناطق پرتردد شهری محسوس‌تر خواهد بود.",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "photo",
-        "url": "https://cdn4.telesco.pe/file/PYzMWrfkIRvYD9MaSw5xrp48E0GYExrx1SH4RtCYu9HVw0bvE3TsXwRGOufPbD9VWlSzDfZSjwevmyAhJ1W6tZ-vk_pUFpgtIP-tPHv27keUIOYdPzUwkOtxlij5hY32MVG--euY42PJn1tV4vrsED2i6KVy_RfOEFDCyqTZxiXXaCnQBwEcw7KOwPfwuek2NZkaGqrJMwfs9owidrQqcaLRVnFEP47jwZYZhNXVgRTIPaR1PD1qYJohZtrwEwydOTEAorwXjofzHjU0E3CzGjK4vGfKX4N3-moyW2LjNwdFoU-zCbcm3qNLxFRxFG9MEMJY2azhTXExcuh4rDEWaA.jpg"
-      },
-      "published_at": "2026-12-26T15:24:25+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "25c84706da59ab32",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-26T19:01:36.670971+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-26T19:44:52.171919+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 991,
-      "sent_at": "2026-12-26T19:44:56.712313+00:00"
-    },
     {
       "url": "https://t.me/tehranpress1/134924",
       "source_post_id": "134924",
@@ -13363,16 +13330,42 @@
       "status": "ready",
       "detected_at": "2026-12-31T00:40:42.394498+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/490600",
+      "source_post_id": "490600",
+      "title": "خانه‌های حاشیه راه‌آهن گرمدره پس از سالها بلاتکلیفی نوسازی می شوند",
+      "excerpt": "خانه‌های حاشیه راه‌آهن گرمدره پس از سالها بلاتکلیفی نوسازی می شوند شهردار گرمدره کرج از تصویب صدور پروانه نوسازی و بازسازی منازل مسکونی واقع در حاشیه راه‌آهن تهران ـ تبریز، حدفاصل محله ناصری تا بلوار امیرکبیر این شهر خبر داد و گفت: این طرح برای نخستین بار در کشور با دستور وزیر راه و شهرسازی و پیگیری استاندار البرز و نمایندگان مردم استان در مجلس و شهرداری تصویب شد.",
+      "paragraphs": [
+        "خانه‌های حاشیه راه‌آهن گرمدره پس از سالها بلاتکلیفی نوسازی می شوند",
+        "شهردار گرمدره کرج از تصویب صدور پروانه نوسازی و بازسازی منازل مسکونی واقع در حاشیه راه‌آهن تهران ـ تبریز، حدفاصل محله ناصری تا بلوار امیرکبیر این شهر خبر داد و گفت: این طرح برای نخستین بار در کشور با دستور وزیر راه و شهرسازی و پیگیری استاندار البرز و نمایندگان مردم استان در مجلس و شهرداری تصویب شد."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/C24I1L3R35vzj6hT3v_2S7wotz_4t-9IMxabaCYx6Wsl9jWbYQCtJfJP2XW3u03GqHS8q2mtHuKrN1etV7Mha2SeYukcdwajKDpqAClxMht0qZ2FejZ65W50yI9PAj2B66iiOBaxomuN-rquOd3w2r--4rAHEhtI0qMlHCgaUvoQtpGrBjYnCzhStTTKOzxsBLxqKzamP8DO4roJUw60mObhWICNO_qa9-yPRqxugnKFxH9lCU46EmTgqj9dCozUUbCIioO_p4jSP7jrlIRfJHzHzpMA-S3pUMjNW5b-kWOphc5xpVNTKh18HrbyL-OOhfTZjPGYb3Of7FXwh84B4A.jpg"
+      },
+      "published_at": "2026-12-31T02:20:19+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "7e34833dd8db145f",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-31T02:59:26.960503+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-31T00:42:20.521512+00:00",
+  "saved_at": "2026-12-31T03:00:25.002845+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-31T00:40:42.394498+00:00",
-    "tehran_tel": "2026-12-31T00:40:42.394498+00:00",
-    "irna_1313": "2026-12-31T00:40:42.394498+00:00",
-    "isna94": "2026-12-31T00:40:42.394498+00:00",
-    "mehrnews": "2026-12-31T00:40:42.394498+00:00",
-    "web_shahr": "2026-12-31T00:40:42.394498+00:00",
-    "web_mehr_tehran": "2026-12-31T00:40:42.394498+00:00"
+    "tehranpress1": "2026-12-31T02:59:26.960503+00:00",
+    "tehran_tel": "2026-12-31T02:59:26.960503+00:00",
+    "irna_1313": "2026-12-31T02:59:26.960503+00:00",
+    "isna94": "2026-12-31T02:59:26.960503+00:00",
+    "mehrnews": "2026-12-31T02:59:26.960503+00:00",
+    "web_shahr": "2026-12-31T02:59:26.960503+00:00",
+    "web_mehr_tehran": "2026-12-31T02:59:26.960503+00:00"
   }
 }
