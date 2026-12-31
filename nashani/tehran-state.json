@@ -2,22 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "https://t.me/tehranpress1/134399",
-    "https://t.me/irna_1313/485954",
-    "https://t.me/mehrnews/441905",
-    "https://t.me/isna94/418939",
-    "https://t.me/tehranpress1/134400",
-    "https://t.me/irna_1313/485955",
-    "https://t.me/mehrnews/441907",
-    "https://t.me/mehrnews/441908",
-    "https://t.me/tehranpress1/134401",
-    "https://t.me/tehranpress1/134402",
-    "https://t.me/irna_1313/485956",
-    "https://t.me/tehranpress1/134403",
-    "https://t.me/mehrnews/441909",
-    "https://t.me/irna_1313/485957",
-    "https://t.me/isna94/418940",
-    "https://t.me/irna_1313/485958",
     "https://t.me/isna94/418941",
     "https://t.me/irna_1313/485959",
     "https://t.me/irna_1313/485960",
@@ -5001,39 +4985,25 @@
     "https://t.me/isna94/421098",
     "https://t.me/irna_1313/490577",
     "https://t.me/irna_1313/490578",
-    "https://t.me/mehrnews/446140"
+    "https://t.me/mehrnews/446140",
+    "https://t.me/irna_1313/490579",
+    "https://t.me/mehrnews/446141",
+    "https://t.me/irna_1313/490580",
+    "https://t.me/irna_1313/490581",
+    "https://t.me/isna94/421099",
+    "https://t.me/mehrnews/446142",
+    "https://t.me/irna_1313/490582",
+    "https://t.me/isna94/421100",
+    "https://t.me/mehrnews/446143",
+    "https://t.me/mehrnews/446144",
+    "https://t.me/irna_1313/490583",
+    "https://t.me/irna_1313/490584",
+    "https://t.me/irna_1313/490585",
+    "https://t.me/mehrnews/446145",
+    "https://t.me/irna_1313/490586",
+    "https://t.me/irna_1313/490587"
   ],
   "queue": [
-    {
-      "url": "https://t.me/tehranpress1/134922",
-      "source_post_id": "134922",
-      "title": "تازه عروس و دامادها در اعتکاف",
-      "excerpt": "تازه عروس و دامادها در اعتکاف تهران پرس؛ رسانه تخصصی شهر تهران",
-      "paragraphs": [
-        "تازه عروس و دامادها در اعتکاف",
-        "تهران پرس؛ رسانه تخصصی شهر تهران"
-      ],
-      "media": {
-        "kind": "video",
-        "url": null
-      },
-      "published_at": "2026-12-26T14:56:06+00:00",
-      "source": "تهران‌پرس",
-      "source_handle": "tehranpress1",
-      "id": "73fcc2d8e217fba9",
-      "media_repost_allowed": false,
-      "source_hashtag": "تهران_پرس",
-      "risk": "ordinary",
-      "city_confidence": "high",
-      "geography": "tehran_city",
-      "status": "published",
-      "detected_at": "2026-12-26T15:17:26.841535+00:00",
-      "other_sources": [],
-      "reserved_at": "2026-12-26T19:44:52.171919+00:00",
-      "delivery_kind": "text",
-      "telegram_message_id": 990,
-      "sent_at": "2026-12-26T19:44:55.479636+00:00"
-    },
     {
       "url": "https://t.me/tehranpress1/134923",
       "source_post_id": "134923",
@@ -13367,16 +13337,42 @@
       "status": "ready",
       "detected_at": "2026-12-30T22:29:14.778777+00:00",
       "other_sources": []
+    },
+    {
+      "url": "https://t.me/irna_1313/490584",
+      "source_post_id": "490584",
+      "title": "سفیر جمهوری اسلامی ایران در آلمان : ادعای پیروزی ترامپ ظرف یک روز به اعتراف به ناکامی رسید",
+      "excerpt": "سفیر جمهوری اسلامی ایران در آلمان : ادعای پیروزی ترامپ ظرف یک روز به اعتراف به ناکامی رسید سفیر جمهوری اسلامی ایران در آلمان با اشاره به تناقض‌گویی دونالد ترامپ رئیس‌جمهوری آمریکا درباره جنگ علیه ایران گفت که او تنها ظرف یک روز از ادعای پیروزی فوری به اعتراف به ناکامی رسید.",
+      "paragraphs": [
+        "سفیر جمهوری اسلامی ایران در آلمان : ادعای پیروزی ترامپ ظرف یک روز به اعتراف به ناکامی رسید",
+        "سفیر جمهوری اسلامی ایران در آلمان با اشاره به تناقض‌گویی دونالد ترامپ رئیس‌جمهوری آمریکا درباره جنگ علیه ایران گفت که او تنها ظرف یک روز از ادعای پیروزی فوری به اعتراف به ناکامی رسید."
+      ],
+      "media": {
+        "kind": "photo",
+        "url": "https://cdn4.telesco.pe/file/hRkrsHiKFFrTagDOCZQIY9xcXxhBg0LBLwteqSL-aoHs2-qTWqD533-8C7xmEubLT3moh7KeJU2yD6q52shYQ_OymVe9JJMwyFPlArsk-MqBI7qs2kJWDNFobCKacGHfO3amMqYb3k-g766BsHxAbqKkFGyRjH8BeskpbMrxd4obkl89DSnOA7U_QXOPL6vLfGPLqOOpPT9XSkkfIMKJ1wu2SLgN0pKvp97F7aPhnN5SgUC3JjjhYd5X7uy1u5TdQ9D_NQqtZTiPtHHE_SU1WH1r6PqAhGL4relUW6iwh0TyRhN9Wjpbru4hk8ABdGlsA3OfyYdGHAmlN4igJ0s6vA.jpg"
+      },
+      "published_at": "2026-12-30T23:52:31+00:00",
+      "source": "ایرنا",
+      "source_handle": "irna_1313",
+      "id": "2dcebc92643edc42",
+      "media_repost_allowed": true,
+      "source_hashtag": "ایرنا",
+      "risk": "ordinary",
+      "city_confidence": "high",
+      "geography": "tehran_city",
+      "status": "ready",
+      "detected_at": "2026-12-31T00:40:42.394498+00:00",
+      "other_sources": []
     }
   ],
-  "saved_at": "2026-12-30T22:30:05.394067+00:00",
+  "saved_at": "2026-12-31T00:42:20.521512+00:00",
   "source_last_checked": {
-    "tehranpress1": "2026-12-30T22:29:14.778777+00:00",
-    "tehran_tel": "2026-12-30T22:29:14.778777+00:00",
-    "irna_1313": "2026-12-30T22:29:14.778777+00:00",
-    "isna94": "2026-12-30T22:29:14.778777+00:00",
-    "mehrnews": "2026-12-30T22:29:14.778777+00:00",
-    "web_shahr": "2026-12-30T22:29:14.778777+00:00",
-    "web_mehr_tehran": "2026-12-30T22:29:14.778777+00:00"
+    "tehranpress1": "2026-12-31T00:40:42.394498+00:00",
+    "tehran_tel": "2026-12-31T00:40:42.394498+00:00",
+    "irna_1313": "2026-12-31T00:40:42.394498+00:00",
+    "isna94": "2026-12-31T00:40:42.394498+00:00",
+    "mehrnews": "2026-12-31T00:40:42.394498+00:00",
+    "web_shahr": "2026-12-31T00:40:42.394498+00:00",
+    "web_mehr_tehran": "2026-12-31T00:40:42.394498+00:00"
   }
 }
