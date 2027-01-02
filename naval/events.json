@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:59:37+00:00",
+  "updated_at": "2027-01-02T11:20:54+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-832e9e6d93528415cd",
+      "date": "2026-12-30",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon"
+    },
     {
       "id": "usni-6244dccae8cb9869b5",
       "date": "2026-12-28",
