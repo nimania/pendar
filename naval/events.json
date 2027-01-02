@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:20:54+00:00",
+  "updated_at": "2027-01-02T20:41:30+00:00",
   "scope": "Public regional reports only; no vessel coordinates, routes or live tracking.",
   "events": [
+    {
+      "id": "usni-d8dc5760175adf19b7",
+      "date": "2026-12-31",
+      "country": "other",
+      "region": "global",
+      "type": "خبر دریایی",
+      "sensitive": false,
+      "title": "گزارش تازه منبع درباره تحولات دریایی",
+      "original_title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
+      "description": "این مدخل صرفاً به متن منبع پیوند می‌دهد و موقعیت یا مسیر هیچ ناوی را نمایش نمی‌دهد.",
+      "source": "USNI News",
+      "url": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program"
+    },
     {
       "id": "usni-832e9e6d93528415cd",
       "date": "2026-12-30",
