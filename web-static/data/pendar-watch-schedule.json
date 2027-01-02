@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:59:27.147301+00:00",
+  "generated_at": "2027-01-02T13:46:42.865117+00:00",
   "channels": [
     {
       "id": "stream-filmnet",
@@ -869,51 +869,11 @@
   "programmes": [
     {
       "channel_id": "digital-world",
-      "title_fa": "فرانکنشتاین",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1062722",
-      "icon": "https://image.tmdb.org/t/p/w500/6mtkw0Iz2ajVrKLmM04KW2x5rP8.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
-      "title_fa": "جزیره فراموش‌شده",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1465063",
-      "icon": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
-      "title_fa": "رفیق",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1514026",
-      "icon": "https://image.tmdb.org/t/p/w500/u7w4yizH2mjRo0K9otQzFWCrxd4.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
       "title_fa": "بروتالیست",
       "start": "2027-01-02T00:00:00+03:30",
       "date_only": true,
       "source_url": "https://www.themoviedb.org/movie/549509",
       "icon": "https://image.tmdb.org/t/p/w500/hi6XLa4SfYsXYaflfbc2CD1pqVZ.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
-      "title_fa": "موازنه‌ساز ۳",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/926393",
-      "icon": "https://image.tmdb.org/t/p/w500/aSthspvVeUdZbPTCXbSoXq8fSnU.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     },
@@ -939,16 +899,6 @@
     },
     {
       "channel_id": "digital-world",
-      "title_fa": "The Last Kiss",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1318467",
-      "icon": "https://image.tmdb.org/t/p/w500/cLZ7iFZc25vluSIKt3XtdSTait4.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
       "title_fa": "The Wrong Girls",
       "start": "2027-01-02T00:00:00+03:30",
       "date_only": true,
@@ -966,16 +916,6 @@
       "icon": "https://image.tmdb.org/t/p/w500/g6serUsKfSDgsIt3m64zTK6ktr7.jpg",
       "quality_score": 85,
       "desc_fa": "قسمت 3 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-103",
-      "title_fa": "相棒",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/40663",
-      "icon": "https://image.tmdb.org/t/p/w500/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 9 از فصل 25؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
       "channel_id": "tmdb-network-885",
@@ -1066,56 +1006,6 @@
       "icon": "https://image.tmdb.org/t/p/w500/eu8z2h33F4Tf26agyBno8NSUntk.jpg",
       "quality_score": 85,
       "desc_fa": "قسمت 10 از فصل 2؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-189",
-      "title_fa": "صحنه جرم",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/3034",
-      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1 از فصل 58؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-308",
-      "title_fa": "صحنه جرم",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/3034",
-      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1 از فصل 58؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-571",
-      "title_fa": "صحنه جرم",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/3034",
-      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1 از فصل 58؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-2118",
-      "title_fa": "صحنه جرم",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/3034",
-      "icon": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 1 از فصل 58؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-97",
-      "title_fa": "나 혼자 산다",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/65282",
-      "icon": "https://image.tmdb.org/t/p/w500/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 680 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
       "channel_id": "tmdb-network-156",
@@ -1244,16 +1134,6 @@
       "date_only": true,
       "source_url": "https://www.themoviedb.org/movie/1437511",
       "icon": "https://image.tmdb.org/t/p/w500/oN7RBrk1jgjvv4e9hqImjPlnuEN.jpg",
-      "quality_score": 85,
-      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
-    },
-    {
-      "channel_id": "digital-world",
-      "title_fa": "Lilo & Scratch",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/movie/1720486",
-      "icon": "https://image.tmdb.org/t/p/w500/xCpiWEUyP7bXDwvGj67He77kfTG.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     },
@@ -1388,26 +1268,6 @@
       "desc_fa": "قسمت 996 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
     },
     {
-      "channel_id": "tmdb-network-952",
-      "title_fa": "美顺与长生",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/286160",
-      "icon": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 11 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
-      "channel_id": "tmdb-network-1631",
-      "title_fa": "美顺与长生",
-      "start": "2027-01-01T00:00:00+03:30",
-      "date_only": true,
-      "source_url": "https://www.themoviedb.org/tv/286160",
-      "icon": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
-      "quality_score": 85,
-      "desc_fa": "قسمت 11 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
-    },
-    {
       "channel_id": "tmdb-network-2552",
       "title_fa": "میمون بد",
       "start": "2027-01-05T00:00:00+03:30",
@@ -1464,6 +1324,96 @@
       "date_only": true,
       "source_url": "https://www.themoviedb.org/movie/1378760",
       "icon": "https://image.tmdb.org/t/p/w500/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "tmdb-network-569",
+      "title_fa": "کاراگاه کونان",
+      "start": "2027-01-09T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/30983",
+      "icon": "https://image.tmdb.org/t/p/w500/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 1226 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-952",
+      "title_fa": "美顺与长生",
+      "start": "2027-01-02T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/286160",
+      "icon": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 13 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-1631",
+      "title_fa": "美顺与长生",
+      "start": "2027-01-02T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/286160",
+      "icon": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 13 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "tmdb-network-97",
+      "title_fa": "나 혼자 산다",
+      "start": "2027-01-08T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/tv/65282",
+      "icon": "https://image.tmdb.org/t/p/w500/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg",
+      "quality_score": 85,
+      "desc_fa": "قسمت 681 از فصل 1؛ تاریخ پخش طبق TMDB، ساعت اعلام نشده."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "Josephine",
+      "start": "2027-01-12T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/1299329",
+      "icon": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "Идентификация",
+      "start": "2027-01-05T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/586378",
+      "icon": "https://image.tmdb.org/t/p/w500/kZc15rlqnNp7CPVNSGhzhyyPO1V.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "Tempête",
+      "start": "2027-01-15T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/1761856",
+      "icon": "https://image.tmdb.org/t/p/w500/CPh8etSqsoNAEEaY5C57ROQwju.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "Senza volto",
+      "start": "2027-01-06T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/1620665",
+      "icon": "https://image.tmdb.org/t/p/w500/rIpoPqKAmZfJjRW1qKoE462UcAe.jpg",
+      "quality_score": 85,
+      "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
+    },
+    {
+      "channel_id": "digital-world",
+      "title_fa": "The Stunt Driver",
+      "start": "2027-01-15T00:00:00+03:30",
+      "date_only": true,
+      "source_url": "https://www.themoviedb.org/movie/1562777",
+      "icon": "https://image.tmdb.org/t/p/w500/jFiMdTG8Hw41A3VxrzLEWtMFIYX.jpg",
       "quality_score": 85,
       "desc_fa": "عرضهٔ دیجیتال در آمریکا طبق TMDB؛ این تاریخ تضمین موجودی در یک پلتفرم مشخص نیست."
     }
